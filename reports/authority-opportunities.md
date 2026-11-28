@@ -1,5 +1,15 @@
 # Authority opportunities
 
+## 2026-11-28 — vinyl damage matrix, Woodville fact/current card and two-boat separation matrix
+
+No outreach was sent. Today’s citation-worthy assets are an eight-class vinyl damage-to-authority matrix, a Woodville durable-fact versus current-confirmation card and a six-gate two-boat separation matrix. Six established pages now link back into the three clusters.
+
+| Target | Contact route | Asset match | Honest pitch angle | Status |
+|---|---|---|---|---|
+| 3M Product Support | https://www.3m.com/3M/en_US/company-us/help-center/ | `marine-vinyl-boat-seat-repair-tape-compound-upholstery-guide.html` | Invite correction of the product-specific tape and repair-kit boundaries while keeping seat-maker compatibility controlling. | Qualified manufacturer-review opportunity; not contacted |
+| New York DEC Region 8 | https://dec.ny.gov/about/contact-us/statewide-office-information/regional-office-8 | `woodville-canandaigua-lake-family-boat-launch-guide.html` | Invite correction of the Woodville baseline/current distinction and ask readers to keep DEC’s live information controlling. | Qualified government-resource opportunity; not contacted |
+| U.S. Coast Guard Float Plan Central | https://floatplancentral.cgaux.org/ | `two-family-boats-rendezvous-lost-contact-separation-plan.html` | Invite safety feedback on the two-vessel float-plan and overdue-action matrix without implying Coast Guard endorsement. | Qualified boating-safety opportunity; not contacted |
+
 ## 2026-11-27 — registration-display proof, Pine Lake hand-launch card and two-layer kids’ logbook
 
 No outreach was sent. Today’s citation-worthy assets are a fourteen-field registration-lettering proof, an eight-layer Pine Lake hand-launch card and a twelve-box child/adult logbook spread. Six established pages now link back into the three clusters.
