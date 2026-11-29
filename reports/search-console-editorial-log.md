@@ -1,5 +1,13 @@
 # Search Console editorial decisions
 
+## 2026-11-29
+
+- Report checked: `LOKWOD/site-analytics` generated 2026-11-25, covering 2026-10-26 through 2026-11-22. It is four days old and usable.
+- Site signal: 22 impressions, 1 click, 4.5% CTR and average position 8.4; the homepage had the only meaningful page volume, while the principal hubs each showed one impression at position 12.
+- Signal used: the homepage concentration supported a fresh homepage module, three appropriate hubs, sitemap/feed/catalog updates and six reciprocal contextual links. It did not justify a query-targeted article.
+- Weak signals deliberately ignored: “nautical dreams” (3 impressions, 1 click, average position 8.3) was tiny branded navigation. `nauticaladvice.com` (4 impressions, position 27.2) and `www.lakecomoboatfinder.com` (2 impressions, position 12.5) were irrelevant domain noise. One-impression hub rows were too small to select a subject.
+- Editorial effect: no item is labeled Data-led because no supported nonbranded cluster exists. The batch expands storage-fit and Cayuga access authority, then explores the underserved two-household guest-child handoff.
+
 ## 2026-11-28
 
 - Report checked: `LOKWOD/site-analytics` generated 2026-11-25, covering 2026-10-26 through 2026-11-22. It is three days old and usable.

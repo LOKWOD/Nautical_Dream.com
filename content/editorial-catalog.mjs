@@ -1,5 +1,6 @@
 export const catalog = {
   destinations: [
+    ["deans-cove-cayuga-lake-family-boat-launch-guide.html", "Dean's Cove Boat Launch With a Family Boat: Verify the Route 89 Ramp, West-Shore Wind and an Easy Return"],
     ["woodville-canandaigua-lake-family-boat-launch-guide.html", "Woodville Boat Launch With a Family Boat: Confirm the DEC Ramp, South-End Weather and a Short Proof Loop"],
     ["pine-lake-hand-launch-family-paddling-guide.html", "Pine Lake Hand Launch With Kids: Carry-In Access, Northshore Road and a Short Reversible Paddle"],
     ["point-au-roche-state-park-family-boat-launch-guide.html", "Point Au Roche State Park With a Family Boat: Two Launch Records, Broad-Water Weather and a Shore Backup"],
@@ -89,6 +90,7 @@ export const catalog = {
     ["erie-canal-guide.html", "Erie Canal Boating Guide"],
   ],
   guides: [
+    ["boat-storage-net-gear-hammock-pocket-fit-buying-guide.html", "Boat Storage Nets and Gear Hammocks: Match the Load, Mount, Reach, Drainage and Escape Path Before Buying"],
     ["marine-vinyl-boat-seat-repair-tape-compound-upholstery-guide.html", "Marine Vinyl Boat-Seat Repairs: Match the Damage, Backing, Flex, Color and Cure Before Choosing Tape, Compound or Upholstery Work"],
     ["boat-registration-number-lettering-decal-display-buying-guide.html", "Boat Registration Numbers and Decals: Prove Size, Spacing, Contrast and Hull-Surface Fit Before You Buy"],
     ["boat-fuel-deck-fill-cap-neck-hose-vent-fit-guide.html", "Boat Fuel Deck Fills: Match the Cap, Neck, Hose, Vent and Emissions System Before Replacement"],
@@ -177,6 +179,7 @@ export const catalog = {
     ["best-life-jackets.html", "Best Life Jackets for Boating"],
   ],
   journal: [
+    ["taking-another-familys-child-boating-parent-handoff-plan.html", "Taking Another Family’s Child Boating: Build the Parent Handoff, PFD Fit, Crew Limits and Return Plan Before Departure"],
     ["two-family-boats-rendezvous-lost-contact-separation-plan.html", "Two Family Boats, One Rendezvous Plan: What to Do When Weather, Delay or Lost Contact Splits the Day"],
     ["kids-family-boat-logbook-weather-wildlife-maintenance-guide.html", "A Kids’ Boat Logbook That Adults Will Keep: Weather, Wildlife, Crew Jobs and Maintenance Clues"],
     ["boat-stop-use-tag-defect-return-to-service-record.html", "Stop-Use Tags for Family Boats: Control a Suspected Defect Until Repair and Return-to-Service Release"],

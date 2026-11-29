@@ -1,5 +1,15 @@
 # Authority opportunities
 
+## 2026-11-29 — storage-net fit card, Dean’s Cove verification matrix and guest-child handoff card
+
+No outreach was sent. Today’s citation-worthy assets are a nine-field storage-net fit card, a Dean’s Cove durable-fact versus live-confirmation matrix and a twelve-field two-household handoff card. Six established pages now link back into the three clusters.
+
+| Target | Contact route | Asset match | Honest pitch angle | Status |
+|---|---|---|---|---|
+| Sea-Dog product support | https://sea-dog.com/pages/contact-us | `boat-storage-net-gear-hammock-pocket-fit-buying-guide.html` | Invite correction of the model-specific hammock dimensions and hook boundary while keeping boat structure and installation authority separate. | Qualified manufacturer-review opportunity; not contacted |
+| New York State Parks Finger Lakes region | https://parks.ny.gov/about/contact-us | `deans-cove-cayuga-lake-family-boat-launch-guide.html` | Invite correction of the durable Dean’s Cove baseline and direct readers to controlling live facility notices without implying current ramp status. | Qualified government-resource opportunity; not contacted |
+| U.S. Coast Guard Boating Safety Division | https://www.uscgboating.org/content/contact-us.php | `taking-another-familys-child-boating-parent-handoff-plan.html` | Invite safety feedback on the PFD, capacity and float-plan boundaries while clearly describing the handoff card as editorial communication—not legal or medical authority. | Qualified boating-safety opportunity; not contacted |
+
 ## 2026-11-28 — vinyl damage matrix, Woodville fact/current card and two-boat separation matrix
 
 No outreach was sent. Today’s citation-worthy assets are an eight-class vinyl damage-to-authority matrix, a Woodville durable-fact versus current-confirmation card and a six-gate two-boat separation matrix. Six established pages now link back into the three clusters.

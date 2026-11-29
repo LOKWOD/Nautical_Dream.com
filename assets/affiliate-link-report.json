@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-11-28T16:23:05.094Z",
+  "generatedAt": "2026-11-29T16:24:16.698Z",
   "amazonConfigured": true,
   "amazonAssociateTag": "nauticaldr087-20",
   "totals": {
-    "eligiblePages": 314,
-    "commercialLinks": 520,
-    "activeAffiliateLinks": 520,
+    "eligiblePages": 316,
+    "commercialLinks": 523,
+    "activeAffiliateLinks": 523,
     "directAffiliateLinks": 0,
-    "amazonAffiliateLinks": 520,
+    "amazonAffiliateLinks": 523,
     "fallbackLinks": 0,
-    "changedPages": 163
+    "changedPages": 164
   },
   "links": [
     {
@@ -2571,6 +2571,39 @@
       "visibleText": "Compare portable dehumidifiers by published low-temperature range, continuous-drain instructions and grounded-power requirements",
       "originalUrl": "https://www.amazon.com/s?k=portable+dehumidifier+continuous+drain+low+temperature",
       "destinationUrl": "https://www.amazon.com/s?k=Choose+an+active+dehumidifier+only+with+temperature+and+drainage+proof&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-storage-net-gear-hammock-pocket-fit-buying-guide.html",
+      "key": "boat-storage-net-gear-hammock-pocket-fit-buying-guide.html::framed-marine-elastic-storage-net-pocket-with-published-outside-storage-opening-depth-moun",
+      "product": "framed marine elastic storage-net pocket with published outside storage opening depth mounting pattern and fastener instructions",
+      "visibleText": "Compare framed marine storage-net pockets",
+      "originalUrl": "https://www.amazon.com/s?k=marine+boat+elastic+storage+net+pocket+frame",
+      "destinationUrl": "https://www.amazon.com/s?k=framed+marine+elastic+storage-net+pocket+with+published+outside+storage+opening+depth+mounting+pattern+and+fastener+instructions&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-storage-net-gear-hammock-pocket-fit-buying-guide.html",
+      "key": "boat-storage-net-gear-hammock-pocket-fit-buying-guide.html::marine-nylon-gear-hammock-with-published-length-material-compatible-hooks-and-installation",
+      "product": "marine nylon gear hammock with published length material compatible hooks and installation instructions for light ventilated cabin storage",
+      "visibleText": "Compare marine gear hammocks",
+      "originalUrl": "https://www.amazon.com/s?k=marine+boat+gear+hammock+nylon+storage",
+      "destinationUrl": "https://www.amazon.com/s?k=marine+nylon+gear+hammock+with+published+length+material+compatible+hooks+and+installation+instructions+for+light+ventilated+cabin+storage&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-storage-net-gear-hammock-pocket-fit-buying-guide.html",
+      "key": "boat-storage-net-gear-hammock-pocket-fit-buying-guide.html::trim-to-fit-boat-storage-net-kit-with-published-net-dimensions-opening-size-hook-count-fas",
+      "product": "trim-to-fit boat storage net kit with published net dimensions opening size hook count fastener requirements and installation drawing",
+      "visibleText": "Compare trim-to-fit storage-net kits",
+      "originalUrl": "https://www.amazon.com/s?k=boat+storage+net+kit+lashing+hooks+trim+to+fit",
+      "destinationUrl": "https://www.amazon.com/s?k=trim-to-fit+boat+storage+net+kit+with+published+net+dimensions+opening+size+hook+count+fastener+requirements+and+installation+drawing&tag=nauticaldr087-20",
       "retailer": "Amazon",
       "active": true,
       "source": "amazon-search"

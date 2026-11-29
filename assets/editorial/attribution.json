@@ -7678,5 +7678,83 @@
     "query": "Generic two-boat primary, fallback and safe-return decision card; not a chart or radio procedure",
     "width": 1200,
     "height": 900
+  },
+  "boat-storage-net-fit-hero": {
+    "localPath": "assets/editorial/boat-storage-net-fit-hero.webp",
+    "title": "Boat storage-net fit decision board",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic framed pocket, hammock and retention-net categories; not a product, load test, structure approval or installation drawing",
+    "width": 1600,
+    "height": 900
+  },
+  "boat-storage-net-fit-card": {
+    "localPath": "assets/editorial/boat-storage-net-fit-card.webp",
+    "title": "Boat storage-net fit card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic pocket and hammock category card; not a product or mounting approval",
+    "width": 1200,
+    "height": 900
+  },
+  "deans-cove-launch-hero": {
+    "localPath": "assets/editorial/deans-cove-launch-hero.webp",
+    "title": "Conceptual Dean’s Cove family launch plan",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Abstract hard-surface ramp, family boat, verification gate and proof-loop board; not a destination photograph, chart, route, ramp diagram or current condition",
+    "width": 1600,
+    "height": 900
+  },
+  "deans-cove-launch-card": {
+    "localPath": "assets/editorial/deans-cove-launch-card.webp",
+    "title": "Dean’s Cove launch-planning card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Abstract launch, current-condition gate and return concept; not a destination photograph, map or current facility view",
+    "width": 1200,
+    "height": 900
+  },
+  "guest-child-handoff-hero": {
+    "localPath": "assets/editorial/guest-child-handoff-hero.webp",
+    "title": "Conceptual guest-child boating handoff plan",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic parent/operator handoff, life-jacket fit and positive-return board; not a waiver, medical form, real child or jurisdiction-specific legal instruction",
+    "width": 1600,
+    "height": 900
+  },
+  "guest-child-handoff-card": {
+    "localPath": "assets/editorial/guest-child-handoff-card.webp",
+    "title": "Guest-child boating handoff card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic handoff, life-jacket and easy-return decision card; not a waiver, medical authorization or real child",
+    "width": 1200,
+    "height": 900
   }
 }
