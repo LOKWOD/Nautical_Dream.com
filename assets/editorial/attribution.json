@@ -7756,5 +7756,83 @@
     "query": "Generic handoff, life-jacket and easy-return decision card; not a waiver, medical authorization or real child",
     "width": 1200,
     "height": 900
+  },
+  "boat-grab-handle-fit-hero": {
+    "localPath": "assets/editorial/boat-grab-handle-fit-hero.webp",
+    "title": "Boat grab-handle fit decision board",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic fixed, stud-mount and removable boarding-assist handle categories; not a product, load test, approved structure or installation drawing",
+    "width": 1600,
+    "height": 900
+  },
+  "boat-grab-handle-fit-card": {
+    "localPath": "assets/editorial/boat-grab-handle-fit-card.webp",
+    "title": "Boat grab-handle fit card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic handle-category card; not a product, support rating or mounting approval",
+    "width": 1200,
+    "height": 900
+  },
+  "deep-creek-state-park-launch-hero": {
+    "localPath": "assets/editorial/deep-creek-state-park-launch-hero.webp",
+    "title": "Conceptual Deep Creek Lake State Park family launch plan",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Abstract mountain-lake ramp, four-vehicle staging, Maryland rule gate and proof-loop board; not a destination photograph, chart, route, ramp diagram or current condition",
+    "width": 1600,
+    "height": 900
+  },
+  "deep-creek-state-park-launch-card": {
+    "localPath": "assets/editorial/deep-creek-state-park-launch-card.webp",
+    "title": "Deep Creek Lake launch-planning card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Abstract launch, rule and easy-return concept; not a destination photograph, map or current facility view",
+    "width": 1200,
+    "height": 900
+  },
+  "boat-manual-library-hero": {
+    "localPath": "assets/editorial/boat-manual-library-hero.webp",
+    "title": "Conceptual boat equipment manual library",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic hull, outboard and electronics component register; not real serial numbers, manufacturer documents, diagrams or instructions",
+    "width": 1600,
+    "height": 900
+  },
+  "boat-manual-library-card": {
+    "localPath": "assets/editorial/boat-manual-library-card.webp",
+    "title": "Boat manual-library card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic component-to-document source-control card; not a manual page, serial record or service instruction",
+    "width": 1200,
+    "height": 900
   }
 }

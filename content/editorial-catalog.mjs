@@ -1,5 +1,6 @@
 export const catalog = {
   destinations: [
+    ["deep-creek-lake-state-park-family-boat-launch-guide.html", "Deep Creek Lake State Park With a Family Boat: Four-Boat Launch Staging, Lake-Specific Rules and a Short Proof Loop"],
     ["deans-cove-cayuga-lake-family-boat-launch-guide.html", "Dean's Cove Boat Launch With a Family Boat: Verify the Route 89 Ramp, West-Shore Wind and an Easy Return"],
     ["woodville-canandaigua-lake-family-boat-launch-guide.html", "Woodville Boat Launch With a Family Boat: Confirm the DEC Ramp, South-End Weather and a Short Proof Loop"],
     ["pine-lake-hand-launch-family-paddling-guide.html", "Pine Lake Hand Launch With Kids: Carry-In Access, Northshore Road and a Short Reversible Paddle"],
@@ -90,6 +91,7 @@ export const catalog = {
     ["erie-canal-guide.html", "Erie Canal Boating Guide"],
   ],
   guides: [
+    ["boat-grab-handle-handrail-folding-boarding-assist-fit-guide.html", "Boat Grab Handles and Handrails: Match the Grip, Mount, Structure, Clearance and Intended Support Before Buying"],
     ["boat-storage-net-gear-hammock-pocket-fit-buying-guide.html", "Boat Storage Nets and Gear Hammocks: Match the Load, Mount, Reach, Drainage and Escape Path Before Buying"],
     ["marine-vinyl-boat-seat-repair-tape-compound-upholstery-guide.html", "Marine Vinyl Boat-Seat Repairs: Match the Damage, Backing, Flex, Color and Cure Before Choosing Tape, Compound or Upholstery Work"],
     ["boat-registration-number-lettering-decal-display-buying-guide.html", "Boat Registration Numbers and Decals: Prove Size, Spacing, Contrast and Hull-Surface Fit Before You Buy"],
@@ -179,6 +181,7 @@ export const catalog = {
     ["best-life-jackets.html", "Best Life Jackets for Boating"],
   ],
   journal: [
+    ["boat-equipment-manual-library-model-serial-revision-guide.html", "Build a Boat Manual Library: Match Every Hull, Engine and Installed System to the Exact Model, Serial and Revision"],
     ["taking-another-familys-child-boating-parent-handoff-plan.html", "Taking Another Family’s Child Boating: Build the Parent Handoff, PFD Fit, Crew Limits and Return Plan Before Departure"],
     ["two-family-boats-rendezvous-lost-contact-separation-plan.html", "Two Family Boats, One Rendezvous Plan: What to Do When Weather, Delay or Lost Contact Splits the Day"],
     ["kids-family-boat-logbook-weather-wildlife-maintenance-guide.html", "A Kids’ Boat Logbook That Adults Will Keep: Weather, Wildlife, Crew Jobs and Maintenance Clues"],

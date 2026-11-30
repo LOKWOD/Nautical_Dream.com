@@ -1,5 +1,15 @@
 # Authority opportunities
 
+## 2026-11-30 — exact manual-library register and reciprocal ownership cluster
+
+No outreach was sent. Today’s main authority asset is a twelve-field component-to-document register that preserves exact model/serial identity, official source, revision, retrieval date, offline copy, superseded state and recall route. Six established pages now link reciprocally into the three new clusters.
+
+| Target | Contact route | Asset match | Honest pitch angle | Status |
+|---|---|---|---|---|
+| Mercury Marine owner support | https://www.mercurymarine.com/us/en/contact-us | `boat-equipment-manual-library-model-serial-revision-guide.html` | Invite correction of the serial-to-manual workflow and help owners reach the official document rather than an unverified mirror. | Qualified manufacturer-review opportunity; not contacted |
+| Maryland DNR Deep Creek Lake NRMA | https://dnr.maryland.gov/publiclands/Pages/western/deepcreeknrma.aspx | `deep-creek-lake-state-park-family-boat-launch-guide.html` | Invite correction of durable ramp and rule facts while directing live-status questions to the agency. | Qualified government-resource opportunity; not contacted |
+| TACO Marine support | https://tacomarine.com/contact-us | `boat-grab-handle-handrail-folding-boarding-assist-fit-guide.html` | Invite correction of the model-specific boarding-assist boundary and drainage/storage facts without implying universal structural approval. | Qualified manufacturer-review opportunity; not contacted |
+
 ## 2026-11-29 — storage-net fit card, Dean’s Cove verification matrix and guest-child handoff card
 
 No outreach was sent. Today’s citation-worthy assets are a nine-field storage-net fit card, a Dean’s Cove durable-fact versus live-confirmation matrix and a twelve-field two-household handoff card. Six established pages now link back into the three clusters.

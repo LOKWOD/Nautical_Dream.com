@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-11-29T16:24:16.698Z",
+  "generatedAt": "2026-11-30T16:57:23.098Z",
   "amazonConfigured": true,
   "amazonAssociateTag": "nauticaldr087-20",
   "totals": {
-    "eligiblePages": 316,
-    "commercialLinks": 523,
-    "activeAffiliateLinks": 523,
+    "eligiblePages": 319,
+    "commercialLinks": 526,
+    "activeAffiliateLinks": 526,
     "directAffiliateLinks": 0,
-    "amazonAffiliateLinks": 523,
+    "amazonAffiliateLinks": 526,
     "fallbackLinks": 0,
     "changedPages": 164
   },
@@ -1812,6 +1812,39 @@
       "visibleText": "View marine fuel-filter service tools on Amazon",
       "originalUrl": "https://www.amazon.com/s?k=marine+fuel+filter+wrench+spill+absorbent+kit",
       "destinationUrl": "https://www.amazon.com/s?k=marine+fuel+filter+service+wrench+and+fuel+compatible+absorbent+supplies&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-grab-handle-handrail-folding-boarding-assist-fit-guide.html",
+      "key": "boat-grab-handle-handrail-folding-boarding-assist-fit-guide.html::fixed-marine-grab-handle-with-published-grip-clearance-mounting-centers-fastener-requireme",
+      "product": "fixed marine grab handle with published grip clearance mounting centers fastener requirements material and intended-use instructions",
+      "visibleText": "Compare fixed marine grab handles",
+      "originalUrl": "https://www.amazon.com/s?k=marine+boat+fixed+grab+handle+published+mounting+dimensions",
+      "destinationUrl": "https://www.amazon.com/s?k=fixed+marine+grab+handle+with+published+grip+clearance+mounting+centers+fastener+requirements+material+and+intended-use+instructions&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-grab-handle-handrail-folding-boarding-assist-fit-guide.html",
+      "key": "boat-grab-handle-handrail-folding-boarding-assist-fit-guide.html::marine-stud-mount-handrail-with-published-stud-spacing-thread-length-grip-clearance-materi",
+      "product": "marine stud-mount handrail with published stud spacing thread length grip clearance material and installation instructions",
+      "visibleText": "Compare stud-mount marine handrails",
+      "originalUrl": "https://www.amazon.com/s?k=marine+stainless+stud+mount+handrail+published+stud+spacing",
+      "destinationUrl": "https://www.amazon.com/s?k=marine+stud-mount+handrail+with+published+stud+spacing+thread+length+grip+clearance+material+and+installation+instructions&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-grab-handle-handrail-folding-boarding-assist-fit-guide.html",
+      "key": "boat-grab-handle-handrail-folding-boarding-assist-fit-guide.html::removable-boat-boarding-assist-handle-with-published-base-dimensions-drainage-storage-inst",
+      "product": "removable boat boarding-assist handle with published base dimensions drainage storage instructions and documented intended use",
+      "visibleText": "Compare removable boarding-assist handles",
+      "originalUrl": "https://www.amazon.com/s?k=boat+boarding+assist+handle+removable+base+installation+instructions",
+      "destinationUrl": "https://www.amazon.com/s?k=removable+boat+boarding-assist+handle+with+published+base+dimensions+drainage+storage+instructions+and+documented+intended+use&tag=nauticaldr087-20",
       "retailer": "Amazon",
       "active": true,
       "source": "amazon-search"
