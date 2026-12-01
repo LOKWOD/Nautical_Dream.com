@@ -1,5 +1,15 @@
 # Authority opportunities
 
+## 2026-12-01 — fifteen-field post-loss claim register and reciprocal ownership cluster
+
+No outreach was sent. Today’s main authority asset is a fifteen-field post-loss control sheet separating safety, notice, authority reporting, original evidence, emergency mitigation, custody, costs and written repair authorization. Six established pages now link reciprocally into the three new clusters.
+
+| Target | Contact route | Asset match | Honest pitch angle | Status |
+|---|---|---|---|---|
+| U.S. Army Corps of Engineers, Raystown Lake | https://www.nab.usace.army.mil/Missions/Dams-Recreation/Raystown-Lake/ | `raystown-lake-seven-points-family-boat-launch-guide.html` | Invite correction of durable parking, staging and pack-it-out facts while directing live-status decisions back to USACE. | Qualified government-resource opportunity; not contacted |
+| Taylor Made customer support | https://www.taylormadeproducts.com/support/contact-us/ | `boat-dock-line-snubber-shock-absorber-fit-buying-guide.html` | Invite correction of the model-specific line-fit boundary without implying a universal boat-size or load rating. | Qualified manufacturer-review opportunity; not contacted |
+| National Association of Insurance Commissioners consumer team | https://content.naic.org/contact | `boat-insurance-claim-file-damage-loss-evidence-guide.html` | Invite review of the general evidence workflow while preserving the clear boundary that exact marine policies and state duties control. | Qualified regulator-resource opportunity; not contacted |
+
 ## 2026-11-30 — exact manual-library register and reciprocal ownership cluster
 
 No outreach was sent. Today’s main authority asset is a twelve-field component-to-document register that preserves exact model/serial identity, official source, revision, retrieval date, offline copy, superseded state and recall route. Six established pages now link reciprocally into the three new clusters.
