@@ -1,5 +1,13 @@
 # Search Console editorial decisions
 
+## 2026-12-02
+
+- Report checked: `LOKWOD/site-analytics` generated 2026-11-25, covering 2026-10-26 through 2026-11-22. It is seven days old and usable.
+- Site signal: 22 impressions, 1 click, 4.5% CTR and average position 8.36; the homepage held all meaningful volume, while the principal hubs each had only one impression.
+- Signal used: homepage concentration supported a mixed-subject homepage module, all three appropriate hubs, sitemap/feed/catalog updates and six reciprocal contextual links. It did not support a query-targeted article.
+- Weak signals deliberately ignored: “nautical dreams” (3 impressions, 1 click) was tiny branded navigation; `nauticaladvice.com` (4 impressions) and `www.lakecomoboatfinder.com` (2 impressions) were irrelevant domain noise.
+- Editorial effect: no page is labeled Data-led because no credible nonbranded query or page cluster exists. The batch explores a high-intent cargo-restraint problem and new western Pennsylvania geography, while expanding ownership authority with a source-linked renewal register.
+
 ## 2026-12-01
 
 - Report checked: `LOKWOD/site-analytics` generated 2026-11-25, covering 2026-10-26 through 2026-11-22. It is six days old and usable.

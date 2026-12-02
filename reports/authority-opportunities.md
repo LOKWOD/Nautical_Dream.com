@@ -1,5 +1,15 @@
 # Authority opportunities
 
+## 2026-12-02 — eighteen-field ownership renewal register and reciprocal ownership cluster
+
+No outreach was sent. Today’s main authority asset is an eighteen-field renewal register separating controlling source, official deadline, internal workflow, submission receipt, issued proof, change triggers and stop-use consequences. Six established pages now link reciprocally into the three new clusters.
+
+| Target | Contact route | Asset match | Honest pitch angle | Status |
+|---|---|---|---|---|
+| Pennsylvania DCNR, Moraine State Park | https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/moraine-state-park | `lake-arthur-moraine-state-park-family-boat-launch-guide.html` | Invite correction of durable launch, horsepower, permit and prohibited-zone facts while directing live decisions to DCNR. | Qualified government-resource opportunity; not contacted |
+| YETI customer support | https://www.yeti.com/contact-us.html | `boat-cooler-tie-down-chock-strap-mount-fit-guide.html` | Invite correction of model-specific kit dimensions and compatibility without implying a universal deck installation or load rating. | Qualified manufacturer-review opportunity; not contacted |
+| U.S. Coast Guard National Vessel Documentation Center | https://www.dco.uscg.mil/Our-Organization/Assistant-Commandant-for-Prevention-Policy-CG-5P/Inspections-Compliance-CG-5PC-/National-Vessel-Documentation-Center/ | `annual-boat-ownership-renewal-compliance-calendar-guide.html` | Invite review of the source-linked renewal workflow and official-source warning without representing the register as legal advice. | Qualified government-resource opportunity; not contacted |
+
 ## 2026-12-01 — fifteen-field post-loss claim register and reciprocal ownership cluster
 
 No outreach was sent. Today’s main authority asset is a fifteen-field post-loss control sheet separating safety, notice, authority reporting, original evidence, emergency mitigation, custody, costs and written repair authorization. Six established pages now link reciprocally into the three new clusters.

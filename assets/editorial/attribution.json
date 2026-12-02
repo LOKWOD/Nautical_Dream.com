@@ -7912,5 +7912,83 @@
     "query": "Generic safety, notice, evidence, custody, mitigation and authorization record; not policy, damage, coverage or repair advice",
     "width": 1200,
     "height": 900
+  },
+  "boat-cooler-tie-down-fit-hero": {
+    "localPath": "assets/editorial/boat-cooler-tie-down-fit-hero.webp",
+    "title": "Boat cooler restraint fit decision board",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic cooler, chocks, strap, deck fittings and clearance checks; not a product, load rating, deck structure or installation",
+    "width": 1600,
+    "height": 900
+  },
+  "boat-cooler-tie-down-fit-card": {
+    "localPath": "assets/editorial/boat-cooler-tie-down-fit-card.webp",
+    "title": "Boat cooler restraint fit card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic cooler-restraint fields; not a product, load rating or installation",
+    "width": 1200,
+    "height": 900
+  },
+  "lake-arthur-moraine-family-launch-hero": {
+    "localPath": "assets/editorial/lake-arthur-moraine-family-launch-hero.webp",
+    "title": "Conceptual Lake Arthur family launch plan",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Abstract forested reservoir, ramp, 20-hp card, offline map and return route; not a destination photograph, chart, map or current condition",
+    "width": 1600,
+    "height": 900
+  },
+  "lake-arthur-moraine-family-launch-card": {
+    "localPath": "assets/editorial/lake-arthur-moraine-family-launch-card.webp",
+    "title": "Lake Arthur family launch-planning card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Abstract reservoir, ramp and planning checks; not a destination photograph, map, route or current condition",
+    "width": 1200,
+    "height": 900
+  },
+  "annual-boat-renewal-calendar-hero": {
+    "localPath": "assets/editorial/annual-boat-renewal-calendar-hero.webp",
+    "title": "Annual boat ownership renewal calendar",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic hull, trailer, registration, documentation, policy, permit and source workflow; not a government form, policy, credential or universal deadline",
+    "width": 1600,
+    "height": 900
+  },
+  "annual-boat-renewal-calendar-card": {
+    "localPath": "assets/editorial/annual-boat-renewal-calendar-card.webp",
+    "title": "Boat ownership renewal register card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic authority, deadline, submission and issued-proof fields; not a credential, policy or universal deadline",
+    "width": 1200,
+    "height": 900
   }
 }

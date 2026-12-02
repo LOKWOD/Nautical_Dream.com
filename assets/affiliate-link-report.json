@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-01T16:30:18.954Z",
+  "generatedAt": "2026-12-02T16:59:46.028Z",
   "amazonConfigured": true,
   "amazonAssociateTag": "nauticaldr087-20",
   "totals": {
-    "eligiblePages": 322,
-    "commercialLinks": 529,
-    "activeAffiliateLinks": 529,
+    "eligiblePages": 325,
+    "commercialLinks": 532,
+    "activeAffiliateLinks": 532,
     "directAffiliateLinks": 0,
-    "amazonAffiliateLinks": 529,
+    "amazonAffiliateLinks": 532,
     "fallbackLinks": 0,
-    "changedPages": 164
+    "changedPages": 165
   },
   "links": [
     {
@@ -1086,6 +1086,39 @@
       "visibleText": "Compare marine table pedestal bases and tabletop mounts only by exact system family, cutout, bolt pattern, deck range, backing and installation instructions",
       "originalUrl": "https://www.amazon.com/s?k=marine+table+pedestal+base+mount+exact+system+family",
       "destinationUrl": "https://www.amazon.com/s?k=marine+table+pedestal+deck+base+and+tabletop+mount&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-cooler-tie-down-chock-strap-mount-fit-guide.html",
+      "key": "boat-cooler-tie-down-chock-strap-mount-fit-guide.html::model-matched-marine-hard-cooler-tie-down-kit-with-published-chock-strap-deck-plate-dimens",
+      "product": "model-matched marine hard-cooler tie-down kit with published chock strap deck-plate dimensions and installation instructions",
+      "visibleText": "Compare model-matched cooler chock and strap kits",
+      "originalUrl": "https://www.amazon.com/s?k=marine+cooler+tie+down+kit+model+matched+chocks+straps+instructions",
+      "destinationUrl": "https://www.amazon.com/s?k=model-matched+marine+hard-cooler+tie-down+kit+with+published+chock+strap+deck-plate+dimensions+and+installation+instructions&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-cooler-tie-down-chock-strap-mount-fit-guide.html",
+      "key": "boat-cooler-tie-down-chock-strap-mount-fit-guide.html::marine-cooler-restraint-strap-matched-to-an-existing-documented-track-rail-or-hard-point-w",
+      "product": "marine cooler restraint strap matched to an existing documented track rail or hard point with published dimensions and instructions",
+      "visibleText": "Compare straps for an existing documented hard point",
+      "originalUrl": "https://www.amazon.com/s?k=marine+cooler+tie+down+strap+existing+track+rail+hard+point+published+working+load",
+      "destinationUrl": "https://www.amazon.com/s?k=marine+cooler+restraint+strap+matched+to+an+existing+documented+track+rail+or+hard+point+with+published+dimensions+and+instructions&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-cooler-tie-down-chock-strap-mount-fit-guide.html",
+      "key": "boat-cooler-tie-down-chock-strap-mount-fit-guide.html::removable-marine-cooler-quick-release-mount-with-published-base-footprint-fastener-backing",
+      "product": "removable marine cooler quick-release mount with published base footprint fastener backing and release instructions",
+      "visibleText": "Compare removable cooler quick-release mounts",
+      "originalUrl": "https://www.amazon.com/s?k=removable+marine+cooler+mount+quick+release+base+published+footprint+instructions",
+      "destinationUrl": "https://www.amazon.com/s?k=removable+marine+cooler+quick-release+mount+with+published+base+footprint+fastener+backing+and+release+instructions&tag=nauticaldr087-20",
       "retailer": "Amazon",
       "active": true,
       "source": "amazon-search"

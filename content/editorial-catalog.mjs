@@ -1,5 +1,6 @@
 export const catalog = {
   destinations: [
+    ["lake-arthur-moraine-state-park-family-boat-launch-guide.html", "Lake Arthur at Moraine State Park With a Family Boat: Pick a Launch, Respect the 20-HP Limit and Download the Map"],
     ["raystown-lake-seven-points-family-boat-launch-guide.html", "Seven Points at Raystown Lake With a Family Boat: Parking Rules, No-Wake Coves and a Pack-It-Out Return Plan"],
     ["deep-creek-lake-state-park-family-boat-launch-guide.html", "Deep Creek Lake State Park With a Family Boat: Four-Boat Launch Staging, Lake-Specific Rules and a Short Proof Loop"],
     ["deans-cove-cayuga-lake-family-boat-launch-guide.html", "Dean's Cove Boat Launch With a Family Boat: Verify the Route 89 Ramp, West-Shore Wind and an Easy Return"],
@@ -92,6 +93,7 @@ export const catalog = {
     ["erie-canal-guide.html", "Erie Canal Boating Guide"],
   ],
   guides: [
+    ["boat-cooler-tie-down-chock-strap-mount-fit-guide.html", "Boat Cooler Tie-Downs: Match the Chocks, Strap Path, Deck Mount and Quick Release Before Buying"],
     ["boat-dock-line-snubber-shock-absorber-fit-buying-guide.html", "Boat Dock-Line Snubbers and Shock Absorbers: Match Line Size, Working Travel, Bypass and Exposure Before Buying"],
     ["boat-grab-handle-handrail-folding-boarding-assist-fit-guide.html", "Boat Grab Handles and Handrails: Match the Grip, Mount, Structure, Clearance and Intended Support Before Buying"],
     ["boat-storage-net-gear-hammock-pocket-fit-buying-guide.html", "Boat Storage Nets and Gear Hammocks: Match the Load, Mount, Reach, Drainage and Escape Path Before Buying"],
@@ -183,6 +185,7 @@ export const catalog = {
     ["best-life-jackets.html", "Best Life Jackets for Boating"],
   ],
   journal: [
+    ["annual-boat-ownership-renewal-compliance-calendar-guide.html", "Build an Annual Boat Ownership Renewal Calendar: Registration, Documentation, Insurance, Trailer and Permit Deadlines"],
     ["boat-insurance-claim-file-damage-loss-evidence-guide.html", "Build a Boat Insurance Claim File After Damage or Loss: Safety, Notice, Evidence, Mitigation and Repair Authorization"],
     ["boat-equipment-manual-library-model-serial-revision-guide.html", "Build a Boat Manual Library: Match Every Hull, Engine and Installed System to the Exact Model, Serial and Revision"],
     ["taking-another-familys-child-boating-parent-handoff-plan.html", "Taking Another Family’s Child Boating: Build the Parent Handoff, PFD Fit, Crew Limits and Return Plan Before Departure"],
