@@ -1,5 +1,15 @@
 # Authority opportunities
 
+## 2026-12-03 — fourteen-field diabetes-aware boat-day card and reciprocal family-health cluster
+
+No outreach was sent. Today’s main authority asset is a person-owned fourteen-field boat-day card that separates clinician instructions, monitoring, approved quick carbohydrate, medication and device storage, consented helper duties, water-entry checks, return triggers and responder handoff. Six established pages now link reciprocally into the three new clusters.
+
+| Target | Contact route | Asset match | Honest pitch angle | Status |
+|---|---|---|---|---|
+| Pennsylvania Fish and Boat Commission, Northeast Region | https://www.pa.gov/agencies/fishandboat/about-us/contact-us | `lake-wallenpaupack-mangan-cove-family-boat-launch-guide.html` | Invite correction of durable Mangan Cove access and Lake Wallenpaupack special-rule facts while directing live decisions to PFBC. | Qualified government-resource opportunity; not contacted |
+| Fulton customer support | https://www.fultonperformance.com/ContactUs | `boat-trailer-hand-winch-capacity-gear-ratio-mount-fit-guide.html` | Invite correction of model-specific manual-winch selection, mount and road-restraint boundaries without implying universal capacity. | Qualified manufacturer-review opportunity; not contacted |
+| American Diabetes Association community resources | https://diabetes.org/contact-us | `family-boat-day-diabetes-glucose-heat-emergency-plan.html` | Offer a boating-specific planning card that points medical decisions back to clinicians, labels, CDC/FDA guidance and the person’s consent. | Qualified health-resource opportunity; not contacted |
+
 ## 2026-12-02 — eighteen-field ownership renewal register and reciprocal ownership cluster
 
 No outreach was sent. Today’s main authority asset is an eighteen-field renewal register separating controlling source, official deadline, internal workflow, submission receipt, issued proof, change triggers and stop-use consequences. Six established pages now link reciprocally into the three new clusters.

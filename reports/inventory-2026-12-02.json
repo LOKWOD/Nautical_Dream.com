@@ -14,8 +14,8 @@
     "commercial categories"
   ],
   "completeInventoryHashes": {
-    "pages": "74c7640de88b0a5f7b2434dd6be217cf22de79b0fc9bcd4c8cf8bf58baa7b44f",
-    "titleSlugSubjectIntent": "e3aefd8a4153c27ade16c51b71cf13d81139e4aef196e6ba77336b1878fc4cc3",
+    "pages": "eeb2ec50a560ba75c5afbb58eb5eb218e987d4c7f7a35355133f95237bf7d5f2",
+    "titleSlugSubjectIntent": "b40826dbaeb95e45619f9b057fef8208f34960ed763b39b205d370a50f11adb9",
     "imageAssociations": "f2b3d943a6a66b529a8557a7fcc35979c3b3a662903194e8dcb73f14d5029395",
     "commercialCategories": "9a12e642455d72a87d8a50b2b615de9a6e3aab7c4cc84f8767dc824886a5e80a",
     "creditedAssets": "57059fe20c26a118c3d551e9726e678188b177bef7231efe7efdf8b9371e8101"
@@ -26,7 +26,7 @@
       "title": "Annual Boat Ownership Renewal Calendar: 18-Field Guide",
       "heading": "Build an Annual Boat Ownership Renewal Calendar: Registration, Documentation, Insurance, Trailer and Permit Deadlines",
       "datePublished": "2026-12-02",
-      "description": "Build one source-linked boat ownership calendar for state registration, federal documentation, insurance, trailer, permits, inspections, training and recurring.",
+      "description": "Build one source-linked boat ownership calendar for registration, documentation, insurance, trailer, permits, inspections, training and service.",
       "commercialCategories": []
     },
     {
@@ -54,7 +54,7 @@
       "title": "Boat Cooler Tie-Downs: Chock, Strap and Mount Fit Guide",
       "heading": "Boat Cooler Tie-Downs: Match the Chocks, Strap Path, Deck Mount and Quick Release Before Buying",
       "datePublished": "2026-12-02",
-      "description": "Choose a boat cooler restraint by loaded footprint, strap path, deck structure, lid and drain access, trip hazards, release method and exact manufacturer.",
+      "description": "Choose a boat cooler restraint by loaded footprint, strap path, deck structure, lid and drain access, clear routes, quick release and exact instructions.",
       "commercialCategories": [
         "model-matched marine hard-cooler tie-down kit with published chock strap deck-plate dimensions and installation instructions",
         "marine cooler restraint strap matched to an existing documented track rail or hard point with published dimensions and instructions",
@@ -475,7 +475,7 @@
       "slug": "annual-boat-ownership-renewal-compliance-calendar-guide.html",
       "title": "Annual Boat Ownership Renewal Calendar: 18-Field Guide",
       "heading": "Build an Annual Boat Ownership Renewal Calendar: Registration, Documentation, Insurance, Trailer and Permit Deadlines",
-      "description": "Build one source-linked boat ownership calendar for state registration, federal documentation, insurance, trailer, permits, inspections, training and recurring.",
+      "description": "Build one source-linked boat ownership calendar for registration, documentation, insurance, trailer, permits, inspections, training and service.",
       "angles": [
         "Inventory identities before collecting deadlines",
         "Use the eighteen-field renewal register",
@@ -506,7 +506,7 @@
       "slug": "boat-cooler-tie-down-chock-strap-mount-fit-guide.html",
       "title": "Boat Cooler Tie-Downs: Chock, Strap and Mount Fit Guide",
       "heading": "Boat Cooler Tie-Downs: Match the Chocks, Strap Path, Deck Mount and Quick Release Before Buying",
-      "description": "Choose a boat cooler restraint by loaded footprint, strap path, deck structure, lid and drain access, trip hazards, release method and exact manufacturer.",
+      "description": "Choose a boat cooler restraint by loaded footprint, strap path, deck structure, lid and drain access, clear routes, quick release and exact instructions.",
       "angles": [
         "Choose the location before the hardware",
         "Build a twelve-field restraint card",
