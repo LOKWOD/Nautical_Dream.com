@@ -1,5 +1,15 @@
 # Authority opportunities
 
+## 2026-12-04 — sixteen-field anchor-roller fit card and reciprocal anchoring cluster
+
+No outreach was sent. Today’s main authority asset is a sixteen-field compatibility card that separates exact anchor geometry, rode/windlass lead, launch and recovery envelopes, stowage, mounting structure and independent underway restraint. Six established pages now link reciprocally into the three new clusters.
+
+| Target | Contact route | Asset match | Honest pitch angle | Status |
+|---|---|---|---|---|
+| U.S. Coast Guard Auxiliary public education | https://www.cgaux.org/contact.php | `boat-anchor-bow-roller-anchor-geometry-mount-fit-guide.html` | Offer the manufacturer-sourced fit card as a companion to anchoring education, with installation and structure left to exact manuals and qualified professionals. | Qualified boating-education opportunity; not contacted |
+| New Jersey DEP Hopatcong State Park | https://dep.nj.gov/parksandforests/contact/ | `lake-hopatcong-state-park-family-boat-launch-guide.html` | Invite correction of durable park-hour, fee and ramp facts while directing live decisions to NJDEP and NJSP. | Qualified government-resource opportunity; not contacted |
+| Yamaha Outboards owner resources | https://yamahaoutboards.com/contact-us | `boat-keys-spare-key-code-fob-cutoff-lanyard-custody-guide.html` | Invite correction of key-number and owner-manual boundaries without requesting endorsement or exposing any actual code. | Qualified manufacturer-review opportunity; not contacted |
+
 ## 2026-12-03 — fourteen-field diabetes-aware boat-day card and reciprocal family-health cluster
 
 No outreach was sent. Today’s main authority asset is a person-owned fourteen-field boat-day card that separates clinician instructions, monitoring, approved quick carbohydrate, medication and device storage, consented helper duties, water-entry checks, return triggers and responder handoff. Six established pages now link reciprocally into the three new clusters.

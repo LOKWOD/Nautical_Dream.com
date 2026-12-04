@@ -1,5 +1,6 @@
 export const catalog = {
   destinations: [
+    ["lake-hopatcong-state-park-family-boat-launch-guide.html", "Lake Hopatcong State Park With a Family Boat: Launch Hours, Seasonal Fees and Lake-Specific Speed Rules"],
     ["lake-wallenpaupack-mangan-cove-family-boat-launch-guide.html", "Lake Wallenpaupack From Mangan Cove With a Family Boat: Free Launch, Speed Rules and a Short First Route"],
     ["lake-arthur-moraine-state-park-family-boat-launch-guide.html", "Lake Arthur at Moraine State Park With a Family Boat: Pick a Launch, Respect the 20-HP Limit and Download the Map"],
     ["raystown-lake-seven-points-family-boat-launch-guide.html", "Seven Points at Raystown Lake With a Family Boat: Parking Rules, No-Wake Coves and a Pack-It-Out Return Plan"],
@@ -94,6 +95,7 @@ export const catalog = {
     ["erie-canal-guide.html", "Erie Canal Boating Guide"],
   ],
   guides: [
+    ["boat-anchor-bow-roller-anchor-geometry-mount-fit-guide.html", "Boat Anchor Bow Rollers: Match Anchor Geometry, Rode Lead, Pivot, Mount and Stowage Before Buying"],
     ["boat-trailer-hand-winch-capacity-gear-ratio-mount-fit-guide.html", "Boat-Trailer Hand Winches: Match Pulling Capacity, Gear Ratio, Drum, Strap and Mount Before Buying"],
     ["boat-cooler-tie-down-chock-strap-mount-fit-guide.html", "Boat Cooler Tie-Downs: Match the Chocks, Strap Path, Deck Mount and Quick Release Before Buying"],
     ["boat-dock-line-snubber-shock-absorber-fit-buying-guide.html", "Boat Dock-Line Snubbers and Shock Absorbers: Match Line Size, Working Travel, Bypass and Exposure Before Buying"],
@@ -187,6 +189,7 @@ export const catalog = {
     ["best-life-jackets.html", "Best Life Jackets for Boating"],
   ],
   journal: [
+    ["boat-keys-spare-key-code-fob-cutoff-lanyard-custody-guide.html", "Boat Keys and Spares: Build a Key-Code, Fob, Lock and Engine-Cutoff-Link Custody Plan"],
     ["family-boat-day-diabetes-glucose-heat-emergency-plan.html", "Family Boat Day With Diabetes: Build a Glucose, Heat, Supply and Emergency Handoff Plan"],
     ["annual-boat-ownership-renewal-compliance-calendar-guide.html", "Build an Annual Boat Ownership Renewal Calendar: Registration, Documentation, Insurance, Trailer and Permit Deadlines"],
     ["boat-insurance-claim-file-damage-loss-evidence-guide.html", "Build a Boat Insurance Claim File After Damage or Loss: Safety, Notice, Evidence, Mitigation and Repair Authorization"],

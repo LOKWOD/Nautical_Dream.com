@@ -8068,5 +8068,83 @@
     "query": "Generic supply, storage, helper and return checks; not a medical device, label, treatment order or dose",
     "width": 1200,
     "height": 900
+  },
+  "anchor-bow-roller-fit-hero": {
+    "localPath": "assets/editorial/anchor-bow-roller-fit-hero.webp",
+    "title": "Anchor bow-roller system fit board",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic anchor geometry, roller pivot, rode lead, bow clearance, mounting footprint and independent restraint; not a product or installation drawing",
+    "width": 1600,
+    "height": 900
+  },
+  "anchor-bow-roller-fit-card": {
+    "localPath": "assets/editorial/anchor-bow-roller-fit-card.webp",
+    "title": "Anchor bow-roller fit card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic anchor, roller, rode, clearance, mount and restraint fields; not a product or installation drawing",
+    "width": 1200,
+    "height": 900
+  },
+  "lake-hopatcong-state-park-hero": {
+    "localPath": "assets/editorial/lake-hopatcong-state-park-hero.webp",
+    "title": "Conceptual Lake Hopatcong State Park launch plan",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Abstract inland lake, park clock, seasonal fee, rule boundary and return route; not a destination photograph, map, chart or current condition",
+    "width": 1600,
+    "height": 900
+  },
+  "lake-hopatcong-state-park-card": {
+    "localPath": "assets/editorial/lake-hopatcong-state-park-card.webp",
+    "title": "Lake Hopatcong State Park planning card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Abstract inland lake, park access, fee, rule and return checks; not a destination photograph, map, chart or current condition",
+    "width": 1200,
+    "height": 900
+  },
+  "boat-key-custody-plan-hero": {
+    "localPath": "assets/editorial/boat-key-custody-plan-hero.webp",
+    "title": "Boat key and spare-key custody planning board",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic ignition key, private code record, fob, cutoff link, separated spares and loss response; not a real key, code, credential or bypass instruction",
+    "width": 1600,
+    "height": 900
+  },
+  "boat-key-custody-plan-card": {
+    "localPath": "assets/editorial/boat-key-custody-plan-card.webp",
+    "title": "Boat key custody plan card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic key, code, fob, cutoff link, reserve and loss-response fields; not a real key, code, credential or bypass instruction",
+    "width": 1200,
+    "height": 900
   }
 }

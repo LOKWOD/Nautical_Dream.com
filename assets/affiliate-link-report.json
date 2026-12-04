@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-03T17:07:04.714Z",
+  "generatedAt": "2026-12-04T16:31:39.840Z",
   "amazonConfigured": true,
   "amazonAssociateTag": "nauticaldr087-20",
   "totals": {
-    "eligiblePages": 327,
-    "commercialLinks": 535,
-    "activeAffiliateLinks": 535,
+    "eligiblePages": 330,
+    "commercialLinks": 538,
+    "activeAffiliateLinks": 538,
     "directAffiliateLinks": 0,
-    "amazonAffiliateLinks": 535,
+    "amazonAffiliateLinks": 538,
     "fallbackLinks": 0,
-    "changedPages": 164
+    "changedPages": 169
   },
   "links": [
     {
@@ -481,6 +481,39 @@
       "visibleText": "Check current price",
       "originalUrl": "https://www.bluesea.com/products/5026",
       "destinationUrl": "https://www.amazon.com/s?k=Blue+Sea+Systems+5026+ST+Blade+Fuse+Block&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-anchor-bow-roller-anchor-geometry-mount-fit-guide.html",
+      "key": "boat-anchor-bow-roller-anchor-geometry-mount-fit-guide.html::fixed-marine-anchor-bow-roller-assembly-with-published-dimensions-exact-anchor-compatibili",
+      "product": "fixed marine anchor bow-roller assembly with published dimensions exact anchor compatibility mounting footprint roller specification and installation instructions",
+      "visibleText": "Compare documented fixed marine bow rollers",
+      "originalUrl": "https://www.amazon.com/s?k=marine+fixed+anchor+bow+roller+published+dimensions+anchor+compatibility+mounting+instructions",
+      "destinationUrl": "https://www.amazon.com/s?k=fixed+marine+anchor+bow-roller+assembly+with+published+dimensions+exact+anchor+compatibility+mounting+footprint+roller+specification+and+installation+instructions&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-anchor-bow-roller-anchor-geometry-mount-fit-guide.html",
+      "key": "boat-anchor-bow-roller-anchor-geometry-mount-fit-guide.html::hinged-self-launching-marine-anchor-bow-roller-with-published-anchor-compatibility-pivot-g",
+      "product": "hinged self-launching marine anchor bow roller with published anchor compatibility pivot geometry dimensions mounting footprint locking and installation instructions",
+      "visibleText": "Compare documented hinged self-launching rollers",
+      "originalUrl": "https://www.amazon.com/s?k=marine+hinged+self+launching+anchor+bow+roller+published+dimensions+pivot+anchor+compatibility+instructions",
+      "destinationUrl": "https://www.amazon.com/s?k=hinged+self-launching+marine+anchor+bow+roller+with+published+anchor+compatibility+pivot+geometry+dimensions+mounting+footprint+locking+and+installation+instructions&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-anchor-bow-roller-anchor-geometry-mount-fit-guide.html",
+      "key": "boat-anchor-bow-roller-anchor-geometry-mount-fit-guide.html::extendable-or-pulpit-style-marine-anchor-bow-roller-system-with-published-dimensions-exact",
+      "product": "extendable or pulpit-style marine anchor bow-roller system with published dimensions exact anchor fit mounting structure restraint and installation instructions",
+      "visibleText": "Compare documented extendable or pulpit-style systems",
+      "originalUrl": "https://www.amazon.com/s?k=marine+extendable+pulpit+anchor+bow+roller+published+dimensions+anchor+fit+mounting+instructions",
+      "destinationUrl": "https://www.amazon.com/s?k=extendable+or+pulpit-style+marine+anchor+bow-roller+system+with+published+dimensions+exact+anchor+fit+mounting+structure+restraint+and+installation+instructions&tag=nauticaldr087-20",
       "retailer": "Amazon",
       "active": true,
       "source": "amazon-search"

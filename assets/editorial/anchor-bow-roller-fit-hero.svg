@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900" role="img" aria-labelledby="t d">
+<title id="t">Conceptual anchor bow-roller fit board</title><desc id="d">Generic anchor geometry, roller pivot, rode lead, bow clearance, mount and independent restraint fields.</desc>
+<defs><linearGradient id="bg" x2="1" y2="1"><stop stop-color="#071a2b"/><stop offset="1" stop-color="#123f4d"/></linearGradient><filter id="sh"><feDropShadow dx="0" dy="12" stdDeviation="14" flood-opacity=".28"/></filter></defs>
+<rect width="1600" height="900" fill="url(#bg)"/><path d="M0 720Q310 650 600 726T1160 702T1600 730V900H0Z" fill="#0b7180" opacity=".38"/>
+<text x="90" y="94" fill="#f2c879" font-family="Arial,sans-serif" font-size="25" font-weight="700" letter-spacing="4">ANCHOR SYSTEM FIT</text>
+<text x="88" y="152" fill="#fff" font-family="Arial,sans-serif" font-size="48" font-weight="700">Prove the whole path—not just the tray</text>
+<g transform="translate(85 215)"><rect width="880" height="510" rx="28" fill="#f5f1e8"/>
+ <path d="M88 379H804L760 452H126Z" fill="#d7e2df" stroke="#183849" stroke-width="8"/>
+ <path d="M515 110h230l48 62-80 47-114-19-70 83-37-23 60-102-61-27z" fill="#e97056" stroke="#183849" stroke-width="9" stroke-linejoin="round"/>
+ <path d="M505 159H337L224 300" fill="none" stroke="#34495e" stroke-width="18" stroke-linecap="round"/>
+ <circle cx="508" cy="159" r="48" fill="#f2c879" stroke="#183849" stroke-width="9"/><circle cx="508" cy="159" r="17" fill="#183849"/>
+ <path d="M337 159H165" stroke="#1c8794" stroke-width="14" stroke-dasharray="22 12"/><path d="m166 159 42-25v50z" fill="#1c8794"/>
+ <rect x="155" y="303" width="305" height="72" rx="16" fill="#fff" stroke="#9fb4b1" stroke-width="5"/>
+ <circle cx="205" cy="339" r="12" fill="#183849"/><circle cx="410" cy="339" r="12" fill="#183849"/>
+ <path d="M642 245q80 45 109 134" fill="none" stroke="#e97056" stroke-width="8" stroke-dasharray="15 12"/>
+ <text x="69" y="54" fill="#183849" font-family="Arial" font-size="22" font-weight="700">GENERIC SIDE PROFILE</text>
+ <g font-family="Arial" font-size="20" fill="#183849"><text x="92" y="115">RODE LEAD</text><text x="484" y="96">PIVOT</text><text x="676" y="280">FLUKE CLEARANCE</text><text x="166" y="410">MOUNT + BACKING</text><text x="590" y="472">INDEPENDENT RESTRAINT</text></g>
+ <path d="M618 430h145" stroke="#183849" stroke-width="8"/><rect x="624" y="414" width="24" height="32" rx="6" fill="#f2c879"/>
+</g>
+<g transform="translate(1010 216)" font-family="Arial,sans-serif"><rect width="505" height="510" rx="28" fill="#092334" stroke="#2c7181" stroke-width="3"/>
+ <text x="42" y="68" fill="#fff" font-size="28" font-weight="700">16-field fit card</text>
+ <g font-size="22"><g fill="#f2c879"><circle cx="55" cy="121" r="8"/><circle cx="55" cy="171" r="8"/><circle cx="55" cy="221" r="8"/><circle cx="55" cy="271" r="8"/><circle cx="55" cy="321" r="8"/><circle cx="55" cy="371" r="8"/></g><g fill="#d8edf0"><text x="82" y="129">Exact anchor drawing</text><text x="82" y="179">Launch + recovery envelopes</text><text x="82" y="229">Rode / windlass centerline</text><text x="82" y="279">Footprint + backing</text><text x="82" y="329">Stowed contact points</text><text x="82" y="379">Separate underway restraint</text></g></g>
+ <rect x="42" y="421" width="421" height="55" rx="14" fill="#e97056"/><text x="252" y="457" fill="#fff" font-size="20" text-anchor="middle" font-weight="700">STOP AT ANY UNKNOWN INTERFACE</text>
+</g>
+<text x="89" y="820" fill="#d8edf0" font-family="Arial" font-size="22">Conceptual editorial illustration · not a product, structural approval or installation diagram</text>
+</svg>
