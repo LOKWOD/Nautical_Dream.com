@@ -1,5 +1,6 @@
 export const catalog = {
   destinations: [
+    ["pymatuning-state-park-jamestown-family-boat-launch-guide.html", "Pymatuning From Jamestown With a Family Boat: Resolve the 20-HP Limit, Seasonal Ramp and Two-State Plan"],
     ["lake-hopatcong-state-park-family-boat-launch-guide.html", "Lake Hopatcong State Park With a Family Boat: Launch Hours, Seasonal Fees and Lake-Specific Speed Rules"],
     ["lake-wallenpaupack-mangan-cove-family-boat-launch-guide.html", "Lake Wallenpaupack From Mangan Cove With a Family Boat: Free Launch, Speed Rules and a Short First Route"],
     ["lake-arthur-moraine-state-park-family-boat-launch-guide.html", "Lake Arthur at Moraine State Park With a Family Boat: Pick a Launch, Respect the 20-HP Limit and Download the Map"],
@@ -95,6 +96,7 @@ export const catalog = {
     ["erie-canal-guide.html", "Erie Canal Boating Guide"],
   ],
   guides: [
+    ["marine-fuse-block-bus-bar-circuit-count-rating-cover-fit-guide.html", "Marine Fuse Blocks and Bus Bars: Match Circuit Count, Ratings, Feed Protection, Cover and Service Access"],
     ["boat-anchor-bow-roller-anchor-geometry-mount-fit-guide.html", "Boat Anchor Bow Rollers: Match Anchor Geometry, Rode Lead, Pivot, Mount and Stowage Before Buying"],
     ["boat-trailer-hand-winch-capacity-gear-ratio-mount-fit-guide.html", "Boat-Trailer Hand Winches: Match Pulling Capacity, Gear Ratio, Drum, Strap and Mount Before Buying"],
     ["boat-cooler-tie-down-chock-strap-mount-fit-guide.html", "Boat Cooler Tie-Downs: Match the Chocks, Strap Path, Deck Mount and Quick Release Before Buying"],
@@ -189,6 +191,7 @@ export const catalog = {
     ["best-life-jackets.html", "Best Life Jackets for Boating"],
   ],
   journal: [
+    ["first-boat-day-with-infant-life-jacket-shade-holder-return-plan.html", "A First Boat Day With an Infant: Six Gates for Life-Jacket Fit, a Dedicated Holder, Shade and a Fast Return"],
     ["boat-keys-spare-key-code-fob-cutoff-lanyard-custody-guide.html", "Boat Keys and Spares: Build a Key-Code, Fob, Lock and Engine-Cutoff-Link Custody Plan"],
     ["family-boat-day-diabetes-glucose-heat-emergency-plan.html", "Family Boat Day With Diabetes: Build a Glucose, Heat, Supply and Emergency Handoff Plan"],
     ["annual-boat-ownership-renewal-compliance-calendar-guide.html", "Build an Annual Boat Ownership Renewal Calendar: Registration, Documentation, Insurance, Trailer and Permit Deadlines"],

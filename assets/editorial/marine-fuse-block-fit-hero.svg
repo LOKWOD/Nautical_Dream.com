@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#06283c"/>
+  <rect x="90" y="70" width="1420" height="760" rx="38" fill="#f5ecd9"/>
+  <text x="145" y="145" font-family="Arial,sans-serif" font-size="44" font-weight="700" fill="#06283c">MARINE FUSE-BLOCK FIT RECORD</text>
+  <text x="145" y="190" font-family="Arial,sans-serif" font-size="24" fill="#48616d">architecture • source protection • branch limits • enclosure • service access</text>
+  <rect x="145" y="245" width="600" height="475" rx="28" fill="#dcebea" stroke="#1b7b7d" stroke-width="6"/>
+  <text x="190" y="305" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#06283c">GENERIC COVERED BLOCK</text>
+  <rect x="210" y="350" width="470" height="280" rx="22" fill="#ffffff" stroke="#06283c" stroke-width="8"/>
+  <rect x="250" y="390" width="95" height="190" rx="12" fill="#ef6a4c"/><rect x="365" y="390" width="95" height="190" rx="12" fill="#f3b34c"/>
+  <rect x="480" y="390" width="95" height="190" rx="12" fill="#1b7b7d"/><rect x="595" y="390" width="45" height="190" rx="12" fill="#9eb9bf"/>
+  <circle cx="235" cy="680" r="22" fill="#ef6a4c"/><text x="270" y="690" font-family="Arial,sans-serif" font-size="24" fill="#06283c">feed stud</text>
+  <rect x="810" y="245" width="645" height="475" rx="28" fill="#ffffff" stroke="#9eb9bf" stroke-width="4"/>
+  <g font-family="Arial,sans-serif" fill="#06283c">
+    <text x="855" y="305" font-size="30" font-weight="700">BUY ONLY AFTER THESE PASS</text>
+    <text x="875" y="370" font-size="26">1  Exact circuit map and load purpose</text>
+    <text x="875" y="425" font-size="26">2  Feed conductor and upstream protection</text>
+    <text x="875" y="480" font-size="26">3  Per-circuit and block ratings</text>
+    <text x="875" y="535" font-size="26">4  Location and ignition-protection evidence</text>
+    <text x="875" y="590" font-size="26">5  Terminals, cover, labels and spare capacity</text>
+    <text x="875" y="645" font-size="26">6  Qualified installation and commissioning</text>
+  </g>
+  <rect x="145" y="755" width="1310" height="42" rx="21" fill="#ef6a4c"/>
+  <text x="800" y="785" text-anchor="middle" font-family="Arial,sans-serif" font-size="23" font-weight="700" fill="#ffffff">CONCEPTUAL EDITORIAL ILLUSTRATION — NOT A WIRING DIAGRAM OR INSTALLATION INSTRUCTION</text>
+</svg>

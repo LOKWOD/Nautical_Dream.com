@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-04T16:31:39.840Z",
+  "generatedAt": "2026-12-05T16:42:40.124Z",
   "amazonConfigured": true,
   "amazonAssociateTag": "nauticaldr087-20",
   "totals": {
-    "eligiblePages": 330,
-    "commercialLinks": 538,
-    "activeAffiliateLinks": 538,
+    "eligiblePages": 333,
+    "commercialLinks": 541,
+    "activeAffiliateLinks": 541,
     "directAffiliateLinks": 0,
-    "amazonAffiliateLinks": 538,
+    "amazonAffiliateLinks": 541,
     "fallbackLinks": 0,
-    "changedPages": 169
+    "changedPages": 170
   },
   "links": [
     {
@@ -4980,6 +4980,39 @@
       "visibleText": "Check current price",
       "originalUrl": "https://mityvacstore.com/mityvac-7201/",
       "destinationUrl": "https://www.amazon.com/s?k=Mityvac+7201+Fluid+Evacuator+Plus&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "marine-fuse-block-bus-bar-circuit-count-rating-cover-fit-guide.html",
+      "key": "marine-fuse-block-bus-bar-circuit-count-rating-cover-fit-guide.html::covered-marine-branch-fuse-block-with-integrated-negative-bus-published-voltage-block-and-",
+      "product": "covered marine branch fuse block with integrated negative bus published voltage block and circuit ratings terminal specifications cover and installation instructions",
+      "visibleText": "Compare documented covered fuse blocks with a negative bus",
+      "originalUrl": "https://www.amazon.com/s?k=marine+covered+fuse+block+positive+negative+bus+published+ratings+instructions",
+      "destinationUrl": "https://www.amazon.com/s?k=covered+marine+branch+fuse+block+with+integrated+negative+bus+published+voltage+block+and+circuit+ratings+terminal+specifications+cover+and+installation+instructions&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "marine-fuse-block-bus-bar-circuit-count-rating-cover-fit-guide.html",
+      "key": "marine-fuse-block-bus-bar-circuit-count-rating-cover-fit-guide.html::compact-marine-branch-fuse-block-with-published-voltage-total-and-per-circuit-ratings-secu",
+      "product": "compact marine branch fuse block with published voltage total and per-circuit ratings secure cover terminal specifications environmental approvals and installation instructions",
+      "visibleText": "Compare documented compact marine fuse blocks",
+      "originalUrl": "https://www.amazon.com/s?k=compact+marine+fuse+block+published+ratings+cover+ignition+protection+instructions",
+      "destinationUrl": "https://www.amazon.com/s?k=compact+marine+branch+fuse+block+with+published+voltage+total+and+per-circuit+ratings+secure+cover+terminal+specifications+environmental+approvals+and+installation+instructions&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "marine-fuse-block-bus-bar-circuit-count-rating-cover-fit-guide.html",
+      "key": "marine-fuse-block-bus-bar-circuit-count-rating-cover-fit-guide.html::marine-branch-fuse-block-and-separate-negative-bus-bar-with-published-current-voltage-term",
+      "product": "marine branch fuse block and separate negative bus bar with published current voltage terminal cover mounting and installation specifications",
+      "visibleText": "Compare documented fuse-block and separate negative-bus arrangements",
+      "originalUrl": "https://www.amazon.com/s?k=marine+fuse+block+separate+negative+bus+bar+published+ratings+terminal+cover+instructions",
+      "destinationUrl": "https://www.amazon.com/s?k=marine+branch+fuse+block+and+separate+negative+bus+bar+with+published+current+voltage+terminal+cover+mounting+and+installation+specifications&tag=nauticaldr087-20",
       "retailer": "Amazon",
       "active": true,
       "source": "amazon-search"

@@ -1,0 +1,20 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#06283c"/>
+  <rect x="70" y="70" width="1060" height="760" rx="34" fill="#f5ecd9"/>
+  <text x="115" y="145" font-family="Arial,sans-serif" font-size="39" font-weight="700" fill="#06283c">THE INFANT SETS THE LIMIT</text>
+  <text x="115" y="190" font-family="Arial,sans-serif" font-size="23" fill="#48616d">A short boat day begins with six pass/fail gates.</text>
+  <path d="M205 320 Q310 215 415 320 L465 580 Q310 675 155 580 Z" fill="#ef6a4c" stroke="#06283c" stroke-width="8"/>
+  <path d="M235 335 L310 435 L385 335 M310 435 V565" fill="none" stroke="#ffffff" stroke-width="19" stroke-linecap="round"/>
+  <g font-family="Arial,sans-serif" fill="#06283c" font-size="25">
+    <text x="555" y="305" font-weight="700">PASS / HOLD</text>
+    <text x="555" y="360">□ life-jacket label + fit</text>
+    <text x="555" y="410">□ dedicated seated holder</text>
+    <text x="555" y="460">□ shade + airflow</text>
+    <text x="555" y="510">□ feeding + changing</text>
+    <text x="555" y="560">□ protected short route</text>
+    <text x="555" y="610">□ immediate return</text>
+  </g>
+  <rect x="115" y="690" width="970" height="85" rx="20" fill="#1b7b7d"/>
+  <text x="600" y="727" text-anchor="middle" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#ffffff">IF ONE GATE FAILS, CHOOSE THE SHORE DAY</text>
+  <text x="600" y="758" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#ffffff">Conceptual image — verify fit, law, weather and medical needs.</text>
+</svg>

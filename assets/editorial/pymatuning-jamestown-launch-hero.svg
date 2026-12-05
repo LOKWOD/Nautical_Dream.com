@@ -1,0 +1,21 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+  <rect width="1600" height="900" fill="#06283c"/>
+  <rect x="75" y="65" width="1450" height="770" rx="40" fill="#eef2df"/>
+  <text x="130" y="145" font-family="Arial,sans-serif" font-size="42" font-weight="700" fill="#06283c">PYMATUNING • JAMESTOWN FAMILY LAUNCH PLAN</text>
+  <text x="130" y="190" font-family="Arial,sans-serif" font-size="24" fill="#48616d">one reservoir • two states • one conservative first loop</text>
+  <path d="M145 620 C260 370 420 320 585 415 C760 515 890 280 1080 355 C1240 420 1350 360 1460 270 L1460 705 L145 705 Z" fill="#83c5c7"/>
+  <path d="M145 560 C270 330 430 285 600 390 C770 480 900 250 1095 325 C1240 380 1355 330 1460 235" fill="none" stroke="#1b7b7d" stroke-width="18"/>
+  <path d="M780 245 V720" stroke="#ffffff" stroke-width="9" stroke-dasharray="18 18"/>
+  <text x="690" y="255" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#06283c">PA</text><text x="820" y="255" font-family="Arial,sans-serif" font-size="26" font-weight="700" fill="#06283c">OH</text>
+  <rect x="180" y="245" width="420" height="150" rx="24" fill="#ffffff"/>
+  <text x="220" y="295" font-family="Arial,sans-serif" font-size="29" font-weight="700" fill="#06283c">JAMESTOWN MARINA</text>
+  <text x="220" y="340" font-family="Arial,sans-serif" font-size="23" fill="#48616d">three-lane ramp • seasonal operation</text>
+  <text x="220" y="375" font-family="Arial,sans-serif" font-size="23" fill="#48616d">verify alerts, docks and services</text>
+  <circle cx="435" cy="570" r="55" fill="#ef6a4c"/><path d="M405 570 h60 M435 540 v60" stroke="#ffffff" stroke-width="12"/>
+  <path d="M435 625 C435 675 520 715 610 650" fill="none" stroke="#ef6a4c" stroke-width="10" stroke-dasharray="18 14"/>
+  <rect x="1030" y="465" width="360" height="150" rx="24" fill="#ffffff"/>
+  <text x="1210" y="520" text-anchor="middle" font-family="Arial,sans-serif" font-size="34" font-weight="700" fill="#ef6a4c">20 HP MAX</text>
+  <text x="1210" y="565" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#06283c">Confirm both states’ current rules</text>
+  <rect x="135" y="750" width="1330" height="44" rx="22" fill="#ef6a4c"/>
+  <text x="800" y="781" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#ffffff">CONCEPTUAL PLANNING BOARD — NOT A MAP, CHART, RAMP DIAGRAM OR CURRENT CONDITION</text>
+</svg>

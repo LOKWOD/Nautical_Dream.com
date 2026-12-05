@@ -1,5 +1,15 @@
 # Authority opportunities
 
+## 2026-12-05 — fourteen-field fuse-block acceptance record and reciprocal electrical cluster
+
+No outreach was sent. Today’s main authority asset is a fourteen-field acceptance record separating circuit architecture, feed and branch protection, ratings, terminals, environment, enclosure and commissioning. Six established pages now link reciprocally into the three new clusters.
+
+| Target | Contact route | Asset match | Honest pitch angle | Status |
+|---|---|---|---|---|
+| Blue Sea Systems technical support | https://www.bluesea.com/support/contact | `marine-fuse-block-bus-bar-circuit-count-rating-cover-fit-guide.html` | Invite correction of product-specific rating and ignition-protection boundaries while keeping installation decisions with current instructions and qualified marine practice. | Qualified manufacturer-review opportunity; not contacted |
+| Pennsylvania DCNR Pymatuning State Park | https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/pymatuning-state-park | `pymatuning-state-park-jamestown-family-boat-launch-guide.html` | Invite correction of durable Jamestown ramp, horsepower and season facts while sending live decisions to official alerts. | Qualified government-resource opportunity; not contacted |
+| U.S. Coast Guard Auxiliary public education | https://www.cgaux.org/contact.php | `first-boat-day-with-infant-life-jacket-shade-holder-return-plan.html` | Offer the six-gate family framework as a conservative companion to official life-jacket education without claiming medical or legal authority. | Qualified boating-education opportunity; not contacted |
+
 ## 2026-12-04 — sixteen-field anchor-roller fit card and reciprocal anchoring cluster
 
 No outreach was sent. Today’s main authority asset is a sixteen-field compatibility card that separates exact anchor geometry, rode/windlass lead, launch and recovery envelopes, stowage, mounting structure and independent underway restraint. Six established pages now link reciprocally into the three new clusters.

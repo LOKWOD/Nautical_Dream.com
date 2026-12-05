@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#06283c"/>
+  <rect x="70" y="70" width="1060" height="760" rx="34" fill="#eef2df"/>
+  <text x="115" y="145" font-family="Arial,sans-serif" font-size="39" font-weight="700" fill="#06283c">ONE LAKE • TWO STATES</text>
+  <text x="115" y="190" font-family="Arial,sans-serif" font-size="23" fill="#48616d">Jamestown launch proof loop</text>
+  <path d="M115 560 C255 335 390 330 535 420 C675 505 790 325 920 365 C1005 390 1050 360 1085 330 L1085 635 L115 635 Z" fill="#83c5c7"/>
+  <path d="M600 250 V650" stroke="#ffffff" stroke-width="8" stroke-dasharray="16 16"/>
+  <text x="535" y="280" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#06283c">PA</text><text x="640" y="280" font-family="Arial,sans-serif" font-size="25" font-weight="700" fill="#06283c">OH</text>
+  <circle cx="330" cy="475" r="52" fill="#ef6a4c"/><text x="330" y="485" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" font-weight="700" fill="#ffffff">RAMP</text>
+  <rect x="735" y="445" width="280" height="100" rx="20" fill="#ffffff"/>
+  <text x="875" y="487" text-anchor="middle" font-family="Arial,sans-serif" font-size="30" font-weight="700" fill="#ef6a4c">20 HP</text>
+  <text x="875" y="520" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#06283c">official limit</text>
+  <rect x="115" y="690" width="970" height="84" rx="20" fill="#1b7b7d"/>
+  <text x="600" y="725" text-anchor="middle" font-family="Arial,sans-serif" font-size="24" font-weight="700" fill="#ffffff">ALERTS • RAMP • BORDER RULES • EARLY RETURN</text>
+  <text x="600" y="756" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#ffffff">Conceptual image — verify official maps and live conditions.</text>
+</svg>

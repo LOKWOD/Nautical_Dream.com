@@ -8146,5 +8146,83 @@
     "query": "Generic key, code, fob, cutoff link, reserve and loss-response fields; not a real key, code, credential or bypass instruction",
     "width": 1200,
     "height": 900
+  },
+  "marine-fuse-block-fit-hero": {
+    "localPath": "assets/editorial/marine-fuse-block-fit-hero.webp",
+    "title": "Marine fuse-block acceptance record",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic covered branch block and electrical-distribution acceptance fields; not a product, wiring diagram or installation instruction",
+    "width": 1600,
+    "height": 900
+  },
+  "marine-fuse-block-fit-card": {
+    "localPath": "assets/editorial/marine-fuse-block-fit-card.webp",
+    "title": "Marine fuse-block fit card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic branch positions and circuit, protection, rating, environment, terminal, cover and service checks; not a product or wiring diagram",
+    "width": 1200,
+    "height": 900
+  },
+  "pymatuning-jamestown-launch-hero": {
+    "localPath": "assets/editorial/pymatuning-jamestown-launch-hero.webp",
+    "title": "Pymatuning Jamestown family launch plan",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Abstract reservoir, Jamestown ramp, two-state boundary, 20-horsepower check and return loop; not a photograph, map, chart or current condition",
+    "width": 1600,
+    "height": 900
+  },
+  "pymatuning-jamestown-launch-card": {
+    "localPath": "assets/editorial/pymatuning-jamestown-launch-card.webp",
+    "title": "Pymatuning Jamestown planning card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Abstract ramp, two-state water and 20-horsepower check; not a photograph, map, chart or current condition",
+    "width": 1200,
+    "height": 900
+  },
+  "infant-first-boat-day-hero": {
+    "localPath": "assets/editorial/infant-first-boat-day-hero.webp",
+    "title": "Infant-first boat-day six-gate board",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic infant life-jacket symbol and six conservative trip gates; not a product, fit test or medical advice",
+    "width": 1600,
+    "height": 900
+  },
+  "infant-first-boat-day-card": {
+    "localPath": "assets/editorial/infant-first-boat-day-card.webp",
+    "title": "Infant-first boat-day planning card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic life-jacket symbol and fit, holder, shade, care, route and return checks; not a product, fit test or medical advice",
+    "width": 1200,
+    "height": 900
   }
 }

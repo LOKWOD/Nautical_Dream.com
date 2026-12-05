@@ -1,0 +1,18 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="900" viewBox="0 0 1200 900">
+  <rect width="1200" height="900" fill="#06283c"/>
+  <rect x="70" y="70" width="1060" height="760" rx="34" fill="#f5ecd9"/>
+  <text x="115" y="145" font-family="Arial,sans-serif" font-size="40" font-weight="700" fill="#06283c">FUSE BLOCK ≠ WIRING PLAN</text>
+  <text x="115" y="190" font-family="Arial,sans-serif" font-size="23" fill="#48616d">Record every interface before choosing the enclosure.</text>
+  <rect x="115" y="245" width="420" height="365" rx="24" fill="#ffffff" stroke="#1b7b7d" stroke-width="6"/>
+  <rect x="170" y="310" width="90" height="220" rx="14" fill="#ef6a4c"/><rect x="280" y="310" width="90" height="220" rx="14" fill="#f3b34c"/><rect x="390" y="310" width="90" height="220" rx="14" fill="#1b7b7d"/>
+  <text x="325" y="575" text-anchor="middle" font-family="Arial,sans-serif" font-size="22" fill="#06283c">GENERIC BRANCH POSITIONS</text>
+  <g font-family="Arial,sans-serif" fill="#06283c" font-size="25">
+    <text x="610" y="285" font-weight="700">FIT CARD</text>
+    <text x="610" y="340">□ circuit map</text><text x="610" y="390">□ feed protection</text>
+    <text x="610" y="440">□ ratings + wire</text><text x="610" y="490">□ environment</text>
+    <text x="610" y="540">□ terminals + cover</text><text x="610" y="590">□ labels + service</text>
+  </g>
+  <rect x="115" y="675" width="970" height="95" rx="20" fill="#ef6a4c"/>
+  <text x="600" y="718" text-anchor="middle" font-family="Arial,sans-serif" font-size="27" font-weight="700" fill="#ffffff">NO DIAGRAM • NO RATING • NO BUY</text>
+  <text x="600" y="753" text-anchor="middle" font-family="Arial,sans-serif" font-size="18" fill="#ffffff">Conceptual image — installation belongs to the exact instructions and a qualified marine electrician.</text>
+</svg>
