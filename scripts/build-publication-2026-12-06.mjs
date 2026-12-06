@@ -45,7 +45,17 @@ const visualSpecs={
  'used-boat-owner-handoff-hero':[1600,'USED-BOAT HANDOFF','Transfer evidence, authority and custody','#f4c95d',['Identity','Title/lien','Records','Defects','Keys/data','Receipt']],
  'used-boat-owner-handoff-card':[1200,'USED-BOAT HANDOFF','Six reconciled closing lanes','#f4c95d',['Identity','Authority','Records','Condition','Custody','Receipt']]
 };
-for(const [key,[w,...args]] of Object.entries(visualSpecs)){const svg=`assets/editorial/source-2026-12-06/${key}.svg`,png=`assets/editorial/source-2026-12-06/${key}.png`,webp=`assets/editorial/${key}.webp`;writeFileSync(svg,visual(w,...args));execFileSync('inkscape',[svg,'--export-type=png',`--export-filename=${png}`,`--export-width=${w}`,'--export-height=900']);execFileSync('magick',[png,'-quality','88',webp]);unlinkSync(png);}
+for(const [key,[w,...args]] of Object.entries(visualSpecs)){
+ const svg=`assets/editorial/source-2026-12-06/${key}.svg`,png=`assets/editorial/source-2026-12-06/${key}.png`,webp=`assets/editorial/${key}.webp`;
+ writeFileSync(svg,visual(w,...args));
+ // The reviewed WebP is committed publication output. Rebuild it only when it is
+ // absent, so the Pages runner does not require workstation-only raster tools.
+ if(!existsSync(webp)){
+  execFileSync('inkscape',[svg,'--export-type=png',`--export-filename=${png}`,`--export-width=${w}`,'--export-height=900']);
+  execFileSync('magick',[png,'-quality','88',webp]);
+  unlinkSync(png);
+ }
+}
 
 const credit=(localPath,title,query,width)=>({localPath,title,creator:'Nautical Dream Editorial Desk',license:'Original editorial illustration',licenseUrl:'',sourceLabel:'Original SVG illustration',sourceUrl:'https://nauticaldream.com/editorial-policy.html',originalUrl:'',query,width,height:900});
 const credits={
