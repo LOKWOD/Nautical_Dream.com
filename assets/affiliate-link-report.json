@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-05T16:42:40.124Z",
+  "generatedAt": "2026-12-06T16:52:49.499Z",
   "amazonConfigured": true,
   "amazonAssociateTag": "nauticaldr087-20",
   "totals": {
-    "eligiblePages": 333,
-    "commercialLinks": 541,
-    "activeAffiliateLinks": 541,
+    "eligiblePages": 336,
+    "commercialLinks": 544,
+    "activeAffiliateLinks": 544,
     "directAffiliateLinks": 0,
-    "amazonAffiliateLinks": 541,
+    "amazonAffiliateLinks": 544,
     "fallbackLinks": 0,
-    "changedPages": 170
+    "changedPages": 66
   },
   "links": [
     {
@@ -3132,6 +3132,39 @@
       "visibleText": "Compare enclosed manual marine trailer winches",
       "originalUrl": "https://www.amazon.com/s?k=enclosed+manual+marine+boat+trailer+winch+published+capacity+ratio+strap+mounting+manual",
       "destinationUrl": "https://www.amazon.com/s?k=enclosed+corrosion-resistant+manual+marine+boat-trailer+winch+with+published+capacity+ratio+strap+mounting+dimensions+service+and+installation+manual&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-trailer-leaf-spring-equalizer-shackle-fit-inspection-guide.html",
+      "key": "boat-trailer-leaf-spring-equalizer-shackle-fit-inspection-guide.html::matched-boat-trailer-double-eye-leaf-spring-pair-with-published-axle-capacity-eye-to-eye-m",
+      "product": "matched boat-trailer double-eye leaf spring pair with published axle capacity eye-to-eye measurement method arch bushing dimensions and manufacturer part number",
+      "visibleText": "Compare documented double-eye boat-trailer spring pairs",
+      "originalUrl": "https://www.amazon.com/s?k=boat+trailer+double+eye+leaf+spring+exact+axle+capacity+length+arch+manufacturer+part+number",
+      "destinationUrl": "https://www.amazon.com/s?k=matched+boat-trailer+double-eye+leaf+spring+pair+with+published+axle+capacity+eye-to-eye+measurement+method+arch+bushing+dimensions+and+manufacturer+part+number&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-trailer-leaf-spring-equalizer-shackle-fit-inspection-guide.html",
+      "key": "boat-trailer-leaf-spring-equalizer-shackle-fit-inspection-guide.html::tandem-boat-trailer-equalizer-shackle-and-bushing-kit-with-published-center-dimensions-bol",
+      "product": "tandem boat-trailer equalizer shackle and bushing kit with published center dimensions bolt sizes material service instructions and exact suspension compatibility",
+      "visibleText": "Compare documented tandem equalizer and shackle kits",
+      "originalUrl": "https://www.amazon.com/s?k=boat+trailer+tandem+axle+equalizer+shackle+kit+exact+hanger+spacing+bolt+bushing+dimensions",
+      "destinationUrl": "https://www.amazon.com/s?k=tandem+boat-trailer+equalizer+shackle+and+bushing+kit+with+published+center+dimensions+bolt+sizes+material+service+instructions+and+exact+suspension+compatibility&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-trailer-leaf-spring-equalizer-shackle-fit-inspection-guide.html",
+      "key": "boat-trailer-leaf-spring-equalizer-shackle-fit-inspection-guide.html::complete-manufacturer-matched-boat-trailer-leaf-spring-suspension-kit-with-published-axle-",
+      "product": "complete manufacturer-matched boat-trailer leaf spring suspension kit with published axle rating spring geometry equalizer hangers hardware and installation manual",
+      "visibleText": "Compare complete manufacturer-matched trailer suspension kits",
+      "originalUrl": "https://www.amazon.com/s?k=complete+boat+trailer+leaf+spring+suspension+kit+manufacturer+matched+axle+rating+hanger+spacing",
+      "destinationUrl": "https://www.amazon.com/s?k=complete+manufacturer-matched+boat-trailer+leaf+spring+suspension+kit+with+published+axle+rating+spring+geometry+equalizer+hangers+hardware+and+installation+manual&tag=nauticaldr087-20",
       "retailer": "Amazon",
       "active": true,
       "source": "amazon-search"

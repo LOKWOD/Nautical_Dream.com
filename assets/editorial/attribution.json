@@ -8224,5 +8224,83 @@
     "query": "Generic life-jacket symbol and fit, holder, shade, care, route and return checks; not a product, fit test or medical advice",
     "width": 1200,
     "height": 900
+  },
+  "trailer-leaf-spring-fit-hero": {
+    "localPath": "assets/editorial/trailer-leaf-spring-fit-hero.webp",
+    "title": "Boat-trailer suspension acceptance board",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic leaf spring, equalizer and suspension acceptance fields; not a product, engineering drawing or repair instruction",
+    "width": 1600,
+    "height": 900
+  },
+  "trailer-leaf-spring-fit-card": {
+    "localPath": "assets/editorial/trailer-leaf-spring-fit-card.webp",
+    "title": "Boat-trailer suspension fit card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic suspension identity, capacity, geometry, hardware, axle-position and release checks; not a product or engineering drawing",
+    "width": 1200,
+    "height": 900
+  },
+  "smith-mountain-lake-launch-hero": {
+    "localPath": "assets/editorial/smith-mountain-lake-launch-hero.webp",
+    "title": "Smith Mountain Lake State Park launch plan",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Abstract ramp, park-hours gate, reservoir scale, proof loop and return; not a photograph, map, chart or current condition",
+    "width": 1600,
+    "height": 900
+  },
+  "smith-mountain-lake-launch-card": {
+    "localPath": "assets/editorial/smith-mountain-lake-launch-card.webp",
+    "title": "Smith Mountain Lake launch card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Abstract named-ramp, park-clock, notice, weather, loop and return checks; not a photograph, map, chart or current condition",
+    "width": 1200,
+    "height": 900
+  },
+  "used-boat-owner-handoff-hero": {
+    "localPath": "assets/editorial/used-boat-owner-handoff-hero.webp",
+    "title": "Used-boat owner handoff register",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic identity, ownership authority, records, defects, keys, data and receipt fields; not a legal form or transaction evidence",
+    "width": 1600,
+    "height": 900
+  },
+  "used-boat-owner-handoff-card": {
+    "localPath": "assets/editorial/used-boat-owner-handoff-card.webp",
+    "title": "Used-boat handoff card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic identity, authority, records, condition, custody and receipt checks; not a legal form or transaction evidence",
+    "width": 1200,
+    "height": 900
   }
 }

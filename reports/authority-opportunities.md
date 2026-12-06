@@ -1,5 +1,15 @@
 # Authority opportunities
 
+## 2026-12-06 — twelve-field trailer-suspension acceptance record and reciprocal trailering cluster
+
+No outreach was sent. Today’s main authority asset is a twelve-field acceptance record separating trailer and axle identity, spring capacity and geometry, hangers, equalizer, shackles, bushings, axle position, one-time hardware and qualified road release. Six established pages now link reciprocally into the three new clusters.
+
+| Target | Contact route | Asset match | Honest pitch angle | Status |
+|---|---|---|---|---|
+| Dexter technical support | https://www.dextergroup.com/contact-us | `boat-trailer-leaf-spring-equalizer-shackle-fit-inspection-guide.html` | Invite correction of manufacturer-specific identification, inspection and stop-use boundaries while keeping installation with exact manuals and qualified technicians. | Qualified manufacturer-review opportunity; not contacted |
+| Smith Mountain Lake State Park | https://www.dcr.virginia.gov/state-parks/smith-mountain-lake | `smith-mountain-lake-state-park-family-boat-launch-guide.html` | Invite correction of durable ramp, hours, parking and accessibility facts while directing live access decisions to DCR and DWR notices. | Qualified government-resource opportunity; not contacted |
+| U.S. Coast Guard Auxiliary public education | https://www.cgaux.org/contact.php | `selling-used-boat-owner-handoff-title-manuals-keys-defects-guide.html` | Offer the sixteen-line owner handoff register as an educational companion to official HIN, recall and documentation resources, not legal advice. | Qualified boating-education opportunity; not contacted |
+
 ## 2026-12-05 — fourteen-field fuse-block acceptance record and reciprocal electrical cluster
 
 No outreach was sent. Today’s main authority asset is a fourteen-field acceptance record separating circuit architecture, feed and branch protection, ratings, terminals, environment, enclosure and commissioning. Six established pages now link reciprocally into the three new clusters.

@@ -1,5 +1,13 @@
 # Search Console editorial decisions
 
+## 2026-12-06
+
+- Report checked: `LOKWOD/site-analytics` generated 2026-12-03, covering 2026-11-03 through 2026-11-30. It is current and usable.
+- Site signal: 11 impressions, 0 clicks and average position 11.5; meaningful volume remained concentrated on the homepage, while each major hub had one impression.
+- Signal used: homepage concentration supported one mixed-subject latest-guides module, all three relevant hubs, sitemap/feed/catalog updates and six reciprocal contextual links. It did not support a query-targeted page.
+- Weak signals deliberately ignored: “nautical dreams” had 3 impressions at position 7.3; `nauticaladvice.com` had 3 at 28; and `www.lakecomoboatfinder.com` had 1 at 14. The samples are too small and the latter two are competitor-domain noise.
+- Editorial effect: no item is labeled Data-led. The batch expands trailer-suspension authority and explores a Virginia reservoir launch plus a seller handoff system without repeating a query family.
+
 ## 2026-12-05
 
 - Report checked: `LOKWOD/site-analytics` generated 2026-12-03, covering 2026-11-03 through 2026-11-30. It is current and usable.

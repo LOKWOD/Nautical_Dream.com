@@ -1,0 +1,43 @@
+import {readFileSync,readdirSync,existsSync} from 'node:fs';
+import {createHash} from 'node:crypto';
+import {publication20261206 as pages} from '../content/publication-2026-12-06.mjs';
+const read=f=>readFileSync(f,'utf8'),errors=[],bad=s=>errors.push(s);
+const keys=['trailer-leaf-spring-fit-hero','trailer-leaf-spring-fit-card','smith-mountain-lake-launch-hero','smith-mountain-lake-launch-card','used-boat-owner-handoff-hero','used-boat-owner-handoff-card'];
+const hubs=['gear.html','destinations.html','journal.html'];
+const pairs=[['boat-trailer-safety-checklist.html',0],['boat-trailer-wheel-bearing-hub-inspection-guide.html',0],['family-boating-weather-plan.html',1],['boat-ramp-parking-planning.html',1],['used-boat-title-hin-paperwork-guide.html',2],['boat-maintenance-records-evidence-file-resale-guide.html',2]];
+if(pages.length!==3||new Set(pages.map(p=>p.slug)).size!==3)bad('exactly three unique source pages required');
+const config=JSON.parse(read('affiliate-config.json'));
+for(const [i,p] of pages.entries()){
+ if(!existsSync(p.slug)){bad('missing '+p.slug);continue;}
+ const h=read(p.slug),a=h.match(/<article\b[^>]*>([\s\S]*?)<\/article>/)?.[1]||'';
+ const words=a.replace(/<[^>]*>/g,' ').split(/\s+/).filter(Boolean).length;
+ if(words<1250)bad('thin '+p.slug+' '+words);
+ for(const s of [p.title,p.hero.caption,'https://nauticaldream.com/'+p.slug,'"datePublished":"2026-12-06"','"dateModified":"2026-12-06"','BreadcrumbList','FAQPage','data-cf-beacon','data-site="nautical-dream"','property="og:image:alt"','name="twitter:image:alt"'])if(!h.includes(s))bad(p.slug+' missing '+s);
+ const expectedAlt=p.hero.alt.replaceAll('&','&amp;').replaceAll('"','&quot;').replaceAll('<','&lt;');
+ if(!h.includes(`role="img" aria-label="${expectedAlt}"`))bad('hero accessibility '+p.slug);
+ if(/"@type":"(?:Product|Review)"/.test(h))bad('fake commercial schema '+p.slug);
+ const links=[...a.matchAll(/href="(?!https?:|mailto:|#)([^"#]+\.html)/g)].map(m=>m[1]);
+ if(new Set(links).size<9)bad('weak internal cluster '+p.slug+' '+new Set(links).size);
+ for(const l of links)if(!existsSync(l))bad('internal 404 '+p.slug+' -> '+l);
+ const paid=[...h.matchAll(/<a\b([^>]*data-commercial-link="true"[^>]*)>([\s\S]*?)<\/a>/g)];
+ if(paid.length!==(i===0?3:0))bad('paid count '+p.slug+' '+paid.length);
+ for(const m of paid){for(const s of ['sponsored','nofollow','noopener','data-affiliate-product=','data-affiliate-active="true"'])if(!m[1].includes(s))bad('paid protection '+s);if(!m[1].includes('tag='+config.amazon.associateTag))bad('unapproved affiliate tag');if(/<img/.test(m[2]))bad('product image not allowed');}
+ if(paid.length&&!h.includes('As an Amazon Associate'))bad('missing visible affiliate disclosure');
+}
+for(const [hub,i] of hubs.map((h,i)=>[h,i]))if(!read(hub).includes(pages[i].slug))bad('hub missing '+hub);
+for(const p of pages)for(const f of ['index.html','sitemap.xml','feed.xml','llms.txt','content/editorial-catalog.mjs'])if(!read(f).includes(p.slug))bad(f+' missing '+p.slug);
+for(const [f,i] of pairs)if(!read(f).includes(pages[i].slug))bad('reciprocal missing '+f);
+const attr=JSON.parse(read('assets/editorial/attribution.json'));
+for(const k of keys){const v=attr[k];if(!v||!existsSync(v.localPath))bad('asset/credit missing '+k);else if(!v.creator||!v.license||!v.sourceLabel)bad('credit incomplete '+k);}
+const hashes=keys.filter(k=>attr[k]?.localPath&&existsSync(attr[k].localPath)).map(k=>createHash('sha256').update(readFileSync(attr[k].localPath)).digest('hex'));
+if(new Set(hashes).size!==6)bad('duplicate new image bytes');
+const allHtml=readdirSync('.').filter(f=>f.endsWith('.html'));
+const titleMap=new Map(),canonicalMap=new Map();
+for(const f of allHtml){const h=read(f),t=h.match(/<title>(.*?)<\/title>/s)?.[1],c=h.match(/<link rel="canonical" href="([^"]+)"/)?.[1];if(t){if(titleMap.has(t)&&titleMap.get(t)!==f)bad('duplicate title '+t);titleMap.set(t,f);}if(c){if(canonicalMap.has(c)&&canonicalMap.get(c)!==f)bad('duplicate canonical '+c);canonicalMap.set(c,f);}}
+if(!read('reports/search-console-editorial-log.md').includes('## 2026-12-06'))bad('analytics decision missing');
+if(!read('reports/authority-opportunities.md').includes('## 2026-12-06'))bad('authority action missing');
+if(!existsSync('reports/editorial-decision-2026-12-06.md')||!existsSync('reports/image-qa-2026-12-06.md'))bad('daily reports missing');
+if(errors.length){console.error(errors.join('\n'));process.exit(1);}
+const sitePaid=allHtml.reduce((n,f)=>n+(read(f).match(/data-commercial-link="true"/g)||[]).length,0);
+const active=allHtml.reduce((n,f)=>n+(read(f).match(/data-affiliate-active="true"/g)||[]).length,0);
+console.log(`December 6 audit passed: exactly 3 long-form source pages, 6 unique credited editorial images, 0 product images, 3 protected batch earning links, ${sitePaid} commercial links/${active} active sitewide, three hubs, homepage, sitemap, feed, catalog, 6 reciprocal links, analytics decision and authority asset.`);
