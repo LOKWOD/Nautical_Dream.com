@@ -8302,5 +8302,83 @@
     "query": "Generic identity, authority, records, condition, custody and receipt checks; not a legal form or transaction evidence",
     "width": 1200,
     "height": 900
+  },
+  "trim-tab-system-fit-hero": {
+    "localPath": "assets/editorial/trim-tab-system-fit-hero.webp",
+    "title": "Boat trim-tab system acceptance board",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic trim-tab planes, actuators, control and compatibility fields; not a product, wiring diagram or drilling template",
+    "width": 1600,
+    "height": 900
+  },
+  "trim-tab-system-fit-card": {
+    "localPath": "assets/editorial/trim-tab-system-fit-card.webp",
+    "title": "Boat trim-tab system fit card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic identity, stroke, feedback, voltage, transom and release checks; not a product or technical drawing",
+    "width": 1200,
+    "height": 900
+  },
+  "jordan-lake-ebenezer-hero": {
+    "localPath": "assets/editorial/jordan-lake-ebenezer-hero.webp",
+    "title": "Jordan Lake Ebenezer Church launch plan",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Abstract ramp, live-notice, water-level, wind, proof-loop and return checks; not a photograph, map, chart or current condition",
+    "width": 1600,
+    "height": 900
+  },
+  "jordan-lake-ebenezer-card": {
+    "localPath": "assets/editorial/jordan-lake-ebenezer-card.webp",
+    "title": "Jordan Lake launch card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Abstract exact-access, notice, ramp, weather, loop and return checks; not a photograph, map, chart or current condition",
+    "width": 1200,
+    "height": 900
+  },
+  "wet-life-jacket-reset-hero": {
+    "localPath": "assets/editorial/wet-life-jacket-reset-hero.webp",
+    "title": "Wet life-jacket reset station",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic foam and inflatable PFD sorting, drying, inspection, quarantine and ready lanes; not a product or serviceability determination",
+    "width": 1600,
+    "height": 900
+  },
+  "wet-life-jacket-reset-card": {
+    "localPath": "assets/editorial/wet-life-jacket-reset-card.webp",
+    "title": "Wet life-jacket reset card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic intake, drying, quarantine, ready, inspection and record steps; not a product or approval label",
+    "width": 1200,
+    "height": 900
   }
 }

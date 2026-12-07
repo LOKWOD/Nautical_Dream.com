@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-06T16:52:49.499Z",
+  "generatedAt": "2026-12-07T16:27:48.790Z",
   "amazonConfigured": true,
   "amazonAssociateTag": "nauticaldr087-20",
   "totals": {
-    "eligiblePages": 336,
-    "commercialLinks": 544,
-    "activeAffiliateLinks": 544,
+    "eligiblePages": 339,
+    "commercialLinks": 549,
+    "activeAffiliateLinks": 549,
     "directAffiliateLinks": 0,
-    "amazonAffiliateLinks": 544,
+    "amazonAffiliateLinks": 549,
     "fallbackLinks": 0,
-    "changedPages": 66
+    "changedPages": 171
   },
   "links": [
     {
@@ -3599,6 +3599,39 @@
       "source": "amazon-search"
     },
     {
+      "page": "boat-trim-tab-actuator-control-replacement-compatibility-guide.html",
+      "key": "boat-trim-tab-actuator-control-replacement-compatibility-guide.html::boat-trim-tab-replacement-actuator-with-exact-manufacturer-part-number-voltage-stroke-moun",
+      "product": "boat trim-tab replacement actuator with exact manufacturer part number voltage stroke mount generation and helm-control compatibility",
+      "visibleText": "Compare documented boat trim-tab replacement actuators",
+      "originalUrl": "https://www.amazon.com/s?k=boat+trim+tab+actuator+exact+manufacturer+part+number+voltage+stroke+control+compatibility",
+      "destinationUrl": "https://www.amazon.com/s?k=boat+trim-tab+replacement+actuator+with+exact+manufacturer+part+number+voltage+stroke+mount+generation+and+helm-control+compatibility&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-trim-tab-actuator-control-replacement-compatibility-guide.html",
+      "key": "boat-trim-tab-actuator-control-replacement-compatibility-guide.html::boat-trim-tab-helm-control-or-position-indicator-matched-to-exact-hydraulic-or-electric-sy",
+      "product": "boat trim-tab helm control or position indicator matched to exact hydraulic or electric system generation voltage feedback and installation manual",
+      "visibleText": "Compare documented trim-tab helm controls and indicators",
+      "originalUrl": "https://www.amazon.com/s?k=boat+trim+tab+helm+control+indicator+exact+system+generation+12v+24v",
+      "destinationUrl": "https://www.amazon.com/s?k=boat+trim-tab+helm+control+or+position+indicator+matched+to+exact+hydraulic+or+electric+system+generation+voltage+feedback+and+installation+manual&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-trim-tab-actuator-control-replacement-compatibility-guide.html",
+      "key": "boat-trim-tab-actuator-control-replacement-compatibility-guide.html::complete-manufacturer-matched-boat-trim-tab-system-with-documented-plane-size-actuator-con",
+      "product": "complete manufacturer-matched boat trim-tab system with documented plane size actuator control voltage transom geometry and installation manual",
+      "visibleText": "Compare complete manufacturer-matched trim-tab systems",
+      "originalUrl": "https://www.amazon.com/s?k=complete+boat+trim+tab+system+manufacturer+matched+planes+actuators+control+manual",
+      "destinationUrl": "https://www.amazon.com/s?k=complete+manufacturer-matched+boat+trim-tab+system+with+documented+plane+size+actuator+control+voltage+transom+geometry+and+installation+manual&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
       "page": "boat-usb-charger-usb-c-pd-guide.html",
       "key": "boat-usb-charger-usb-c-pd-guide.html::12-and-24-volt-marine-usb-panel-chargers-matched-by-input-range-and-circuit-requirements",
       "product": "12 and 24 volt marine USB panel chargers matched by input range and circuit requirements",
@@ -5992,6 +6025,28 @@
       "visibleText": "Check current price",
       "originalUrl": "https://www.crcindustries.com/6-56-multi-purpose-lubricant/",
       "destinationUrl": "https://www.amazon.com/s?k=CRC+Marine+6-56+Multi-Purpose+Lubricant&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "wet-life-jacket-drying-inspection-return-to-service-guide.html",
+      "key": "wet-life-jacket-drying-inspection-return-to-service-guide.html::ventilated-life-jacket-drying-rack-with-wide-plastic-hangers-open-spacing-drainage-and-no-",
+      "product": "ventilated life-jacket drying rack with wide plastic hangers open spacing drainage and no direct heat",
+      "visibleText": "Compare ventilated life-jacket drying racks and wide plastic hangers",
+      "originalUrl": "https://www.amazon.com/s?k=ventilated+life+jacket+drying+rack+plastic+hangers+boat+gear",
+      "destinationUrl": "https://www.amazon.com/s?k=ventilated+life-jacket+drying+rack+with+wide+plastic+hangers+open+spacing+drainage+and+no+direct+heat&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "wet-life-jacket-drying-inspection-return-to-service-guide.html",
+      "key": "wet-life-jacket-drying-inspection-return-to-service-guide.html::reusable-waterproof-equipment-inspection-tags-for-pfd-intake-drying-quarantine-and-ready-s",
+      "product": "reusable waterproof equipment inspection tags for PFD intake drying quarantine and ready status without covering approval labels",
+      "visibleText": "Compare reusable wet-gear inspection and quarantine tags",
+      "originalUrl": "https://www.amazon.com/s?k=waterproof+reusable+equipment+inspection+tags+ready+quarantine",
+      "destinationUrl": "https://www.amazon.com/s?k=reusable+waterproof+equipment+inspection+tags+for+PFD+intake+drying+quarantine+and+ready+status+without+covering+approval+labels&tag=nauticaldr087-20",
       "retailer": "Amazon",
       "active": true,
       "source": "amazon-search"

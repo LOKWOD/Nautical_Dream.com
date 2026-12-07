@@ -1,5 +1,15 @@
 # Authority opportunities
 
+## 2026-12-07 — fourteen-field trim-tab compatibility record and reciprocal equipment cluster
+
+No outreach was sent. Today’s main authority asset is a fourteen-field record separating boat and system identity, plane, hinge, actuator, stroke, mounts, power, control, feedback, hydraulics, transom and qualified acceptance. Six established pages now link reciprocally into the three new clusters.
+
+| Target | Contact route | Asset match | Honest pitch angle | Status |
+|---|---|---|---|---|
+| Bennett Marine technical support | https://bennetttrimtabs.com/contact-us/ | `boat-trim-tab-actuator-control-replacement-compatibility-guide.html` | Invite correction of system-family, generation and conversion boundaries while keeping installation with exact manuals and qualified technicians. | Qualified manufacturer-review opportunity; not contacted |
+| Jordan Lake State Recreation Area | https://www.ncparks.gov/state-parks/jordan-lake-state-recreation-area/contact | `jordan-lake-ebenezer-church-family-boat-launch-guide.html` | Invite correction of durable Ebenezer Church facility facts while directing live decisions to the park alert and news pages. | Qualified government-resource opportunity; not contacted |
+| U.S. Coast Guard Office of Boating Safety | https://www.uscgboating.org/content/contact-us.php | `wet-life-jacket-drying-inspection-return-to-service-guide.html` | Offer the four-lane PFD reset workflow as an educational companion to official serviceability and care guidance, not a substitute for a product manual. | Qualified boating-education opportunity; not contacted |
+
 ## 2026-12-06 — twelve-field trailer-suspension acceptance record and reciprocal trailering cluster
 
 No outreach was sent. Today’s main authority asset is a twelve-field acceptance record separating trailer and axle identity, spring capacity and geometry, hangers, equalizer, shackles, bushings, axle position, one-time hardware and qualified road release. Six established pages now link reciprocally into the three new clusters.
