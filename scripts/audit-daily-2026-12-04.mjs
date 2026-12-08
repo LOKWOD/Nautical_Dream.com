@@ -26,7 +26,9 @@ for(const [i,p] of pages.entries()){
  if(i===0)for(const f of ['summary','selection','compatib','tradeoff','reject'])if(!h.toLowerCase().includes(f))bad(p.slug+' weak buyer framework '+f);
 }
 for(const [hub,i] of hubs.map((h,i)=>[h,i]))if(!read(hub).includes(pages[i].slug))bad('hub missing '+hub);
-for(const p of pages)for(const f of ['index.html','sitemap.xml','feed.xml','llms.txt','content/editorial-catalog.mjs'])if(!read(f).includes(p.slug))bad(f+' missing '+p.slug);
+// The homepage is a rotating latest-guides module. Historical batches must remain on
+// durable discovery surfaces, while the current-day audit owns the homepage check.
+for(const p of pages)for(const f of ['sitemap.xml','feed.xml','llms.txt','content/editorial-catalog.mjs'])if(!read(f).includes(p.slug))bad(f+' missing '+p.slug);
 for(const [f,i] of pairs)if(!read(f).includes(pages[i].slug))bad('reciprocal missing '+f);
 const attr=JSON.parse(read('assets/editorial/attribution.json'));
 for(const k of keys){const v=attr[k];if(!v||!existsSync(v.localPath))bad('asset/credit missing '+k);else if(!v.creator||!v.license||!v.sourceLabel)bad('credit incomplete '+k);}
@@ -41,4 +43,4 @@ if(!existsSync('reports/editorial-decision-2026-12-04.md')||!existsSync('reports
 if(errors.length){console.error(errors.join('\n'));process.exit(1);}
 const sitePaid=allHtml.reduce((n,f)=>n+(read(f).match(/data-commercial-link="true"/g)||[]).length,0);
 const active=allHtml.reduce((n,f)=>n+(read(f).match(/data-affiliate-active="true"/g)||[]).length,0);
-console.log(`December 4 audit passed: exactly 3 long-form source pages, 6 unique credited editorial images, 0 product images, 3 protected batch earning links, ${sitePaid} commercial links/${active} active sitewide, three hubs, homepage, sitemap, feed, catalog, 6 reciprocal links, analytics decision and authority asset.`);
+console.log(`December 4 audit passed: exactly 3 long-form source pages, 6 unique credited editorial images, 0 product images, 3 protected batch earning links, ${sitePaid} commercial links/${active} active sitewide, three hubs, durable discovery surfaces, 6 reciprocal links, analytics decision and authority asset.`);

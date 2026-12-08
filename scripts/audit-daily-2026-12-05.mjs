@@ -26,7 +26,7 @@ for(const [i,p] of pages.entries()){
  if(i===0)for(const f of ['summary','selection','compatib','tradeoff','reject'])if(!h.toLowerCase().includes(f))bad(p.slug+' weak buyer framework '+f);
 }
 for(const [hub,i] of hubs.map((h,i)=>[h,i]))if(!read(hub).includes(pages[i].slug))bad('hub missing '+hub);
-for(const p of pages)for(const f of ['index.html','sitemap.xml','feed.xml','llms.txt','content/editorial-catalog.mjs'])if(!read(f).includes(p.slug))bad(f+' missing '+p.slug);
+for(const p of pages)for(const f of ['sitemap.xml','feed.xml','llms.txt','content/editorial-catalog.mjs'])if(!read(f).includes(p.slug))bad(f+' missing '+p.slug);
 for(const [f,i] of pairs)if(!read(f).includes(pages[i].slug))bad('reciprocal missing '+f);
 const attr=JSON.parse(read('assets/editorial/attribution.json'));
 for(const k of keys){const v=attr[k];if(!v||!existsSync(v.localPath))bad('asset/credit missing '+k);else if(!v.creator||!v.license||!v.sourceLabel)bad('credit incomplete '+k);}
