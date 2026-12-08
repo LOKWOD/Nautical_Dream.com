@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-07T16:27:48.790Z",
+  "generatedAt": "2026-12-08T16:39:54.481Z",
   "amazonConfigured": true,
   "amazonAssociateTag": "nauticaldr087-20",
   "totals": {
-    "eligiblePages": 339,
-    "commercialLinks": 549,
-    "activeAffiliateLinks": 549,
+    "eligiblePages": 341,
+    "commercialLinks": 552,
+    "activeAffiliateLinks": 552,
     "directAffiliateLinks": 0,
-    "amazonAffiliateLinks": 549,
+    "amazonAffiliateLinks": 552,
     "fallbackLinks": 0,
-    "changedPages": 171
+    "changedPages": 174
   },
   "links": [
     {
@@ -2142,6 +2142,39 @@
       "visibleText": "Check current price",
       "originalUrl": "https://www.3m.com/3M/en_US/p/d/b40070784/",
       "destinationUrl": "https://www.amazon.com/s?k=3M+Perfect-It+Boat+Wash&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-livewell-aerator-pump-flow-inlet-discharge-cartridge-fit-guide.html",
+      "key": "boat-livewell-aerator-pump-flow-inlet-discharge-cartridge-fit-guide.html::marine-livewell-fill-pump-with-exact-manufacturer-model-open-flow-rating-inlet-style-threa",
+      "product": "marine livewell fill pump with exact manufacturer model open-flow rating inlet style thread discharge hose size voltage fuse and installation manual",
+      "visibleText": "Compare documented marine livewell fill pumps",
+      "originalUrl": "https://www.amazon.com/s?k=marine+livewell+pump+exact+model+inlet+discharge+voltage+fuse+installation+manual",
+      "destinationUrl": "https://www.amazon.com/s?k=marine+livewell+fill+pump+with+exact+manufacturer+model+open-flow+rating+inlet+style+thread+discharge+hose+size+voltage+fuse+and+installation+manual&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-livewell-aerator-pump-flow-inlet-discharge-cartridge-fit-guide.html",
+      "key": "boat-livewell-aerator-pump-flow-inlet-discharge-cartridge-fit-guide.html::livewell-pump-replacement-motor-cartridge-matched-by-exact-manufacturer-part-number-pump-m",
+      "product": "livewell pump replacement motor cartridge matched by exact manufacturer part number pump model generation voltage and locking instructions",
+      "visibleText": "Compare exact livewell-pump replacement cartridges",
+      "originalUrl": "https://www.amazon.com/s?k=livewell+pump+replacement+motor+cartridge+exact+manufacturer+part+number+model+generation",
+      "destinationUrl": "https://www.amazon.com/s?k=livewell+pump+replacement+motor+cartridge+matched+by+exact+manufacturer+part+number+pump+model+generation+voltage+and+locking+instructions&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-livewell-aerator-pump-flow-inlet-discharge-cartridge-fit-guide.html",
+      "key": "boat-livewell-aerator-pump-flow-inlet-discharge-cartridge-fit-guide.html::marine-livewell-pump-strainer-hose-and-clamp-service-hardware-matched-to-exact-pump-inlet-",
+      "product": "marine livewell pump strainer hose and clamp service hardware matched to exact pump inlet discharge hose specification and boat manufacturer instructions",
+      "visibleText": "Compare documented livewell-pump service hardware",
+      "originalUrl": "https://www.amazon.com/s?k=marine+livewell+pump+strainer+hose+clamps+exact+inlet+discharge+manufacturer+instructions",
+      "destinationUrl": "https://www.amazon.com/s?k=marine+livewell+pump+strainer+hose+and+clamp+service+hardware+matched+to+exact+pump+inlet+discharge+hose+specification+and+boat+manufacturer+instructions&tag=nauticaldr087-20",
       "retailer": "Amazon",
       "active": true,
       "source": "amazon-search"

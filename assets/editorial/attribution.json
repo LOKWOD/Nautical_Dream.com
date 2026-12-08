@@ -8380,5 +8380,83 @@
     "query": "Generic intake, drying, quarantine, ready, inspection and record steps; not a product or approval label",
     "width": 1200,
     "height": 900
+  },
+  "livewell-pump-fit-hero": {
+    "localPath": "assets/editorial/livewell-pump-fit-hero.webp",
+    "title": "Boat livewell pump compatibility board",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic tank, intake, pump, discharge, overflow, electrical and release fields; not a product, plumbing or wiring diagram",
+    "width": 1600,
+    "height": 900
+  },
+  "livewell-pump-fit-card": {
+    "localPath": "assets/editorial/livewell-pump-fit-card.webp",
+    "title": "Boat livewell pump fit card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic pump family, flow, plumbing, voltage, overflow and acceptance checks; not a product or installation drawing",
+    "width": 1200,
+    "height": 900
+  },
+  "boat-encounter-card-hero": {
+    "localPath": "assets/editorial/boat-encounter-card-hero.webp",
+    "title": "Recreational boat encounter decision card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Abstract head-on, crossing and overtaking classification gates; not a chart, Rules diagram or passing instruction",
+    "width": 1600,
+    "height": 900
+  },
+  "boat-encounter-card-card": {
+    "localPath": "assets/editorial/boat-encounter-card-card.webp",
+    "title": "Boat encounter card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Abstract lookout, speed, risk, classification, action and monitoring steps; not a chart or legal diagram",
+    "width": 1200,
+    "height": 900
+  },
+  "family-fishing-deck-plan-hero": {
+    "localPath": "assets/editorial/family-fishing-deck-plan-hero.webp",
+    "title": "Family fishing deck workflow",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic hook custody, practice, casting lane, quiet zone, landing and cleanup states; not a boat layout or depiction of children",
+    "width": 1600,
+    "height": 900
+  },
+  "family-fishing-deck-plan-card": {
+    "localPath": "assets/editorial/family-fishing-deck-plan-card.webp",
+    "title": "Family fishing deck card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic storage, practice, casting, waiting, landing and cleanup states; not a product or medical instruction",
+    "width": 1200,
+    "height": 900
   }
 }

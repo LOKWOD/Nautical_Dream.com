@@ -98,6 +98,7 @@ export const catalog = {
     ["erie-canal-guide.html", "Erie Canal Boating Guide"],
   ],
   guides: [
+    ["boat-livewell-aerator-pump-flow-inlet-discharge-cartridge-fit-guide.html", "Boat Livewell and Aerator Pumps: Match Flow, Inlet, Discharge, Voltage and Cartridge Before Replacement"],
     ["boat-trim-tab-actuator-control-replacement-compatibility-guide.html", "Boat Trim Tabs: Identify the Plane, Actuator, Control, Voltage and Transom Geometry Before Replacement"],
     ["boat-trailer-leaf-spring-equalizer-shackle-fit-inspection-guide.html", "Boat-Trailer Leaf Springs: Match Capacity, Length, Arch, Equalizer, Shackles and Axle Position Before Replacement"],
     ["marine-fuse-block-bus-bar-circuit-count-rating-cover-fit-guide.html", "Marine Fuse Blocks and Bus Bars: Match Circuit Count, Ratings, Feed Protection, Cover and Service Access"],
@@ -195,6 +196,8 @@ export const catalog = {
     ["best-life-jackets.html", "Best Life Jackets for Boating"],
   ],
   journal: [
+    ["family-fishing-from-boat-hook-casting-deck-zone-plan.html", "Family Fishing From a Boat: Build Hook Control, Casting Zones, Fish Handling and a Clean Deck Into the Plan"],
+    ["recreational-boat-head-on-crossing-overtaking-encounter-card-guide.html", "Head-On, Crossing or Overtaking? Build a Recreational-Boat Encounter Card From the Navigation Rules"],
     ["wet-life-jacket-drying-inspection-return-to-service-guide.html", "Wet Life Jacket Reset: Dry, Inspect, Record and Return Each PFD to Service Without Guessing"],
     ["selling-used-boat-owner-handoff-title-manuals-keys-defects-guide.html", "Selling a Used Boat: Build the Owner Handoff Packet Before Money, Keys and the Boat Change Hands"],
     ["first-boat-day-with-infant-life-jacket-shade-holder-return-plan.html", "A First Boat Day With an Infant: Six Gates for Life-Jacket Fit, a Dedicated Holder, Shade and a Fast Return"],

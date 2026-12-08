@@ -1,5 +1,15 @@
 # Authority opportunities
 
+## 2026-12-08 — six-gate Navigation Rules encounter card and reciprocal seamanship cluster
+
+No outreach was sent. Today’s main authority asset is a six-gate encounter card that requires waters, visibility, vessel identity, collision risk, encounter classification and early action before assigning responsibilities. The livewell page adds a sixteen-field compatibility record, and six established pages now link reciprocally into the three new clusters.
+
+| Target | Contact route | Asset match | Honest pitch angle | Status |
+|---|---|---|---|---|
+| Xylem Rule technical support | https://www.xylem.com/en-us/support/contact-us/ | `boat-livewell-aerator-pump-flow-inlet-discharge-cartridge-fit-guide.html` | Invite correction of model-family, cartridge and below-waterline service boundaries while keeping installation with exact manuals and qualified technicians. | Qualified manufacturer-review opportunity; not contacted |
+| U.S. Coast Guard Navigation Center | https://www.navcen.uscg.gov/contact-us | `recreational-boat-head-on-crossing-overtaking-encounter-card-guide.html` | Invite correction of any oversimplified Rules wording; present the card as a prompt to read the controlling Rule, not a legal shortcut. | Qualified government-education opportunity; not contacted |
+| U.S. Fish and Wildlife Service | https://www.fws.gov/contact-us | `family-fishing-from-boat-hook-casting-deck-zone-plan.html` | Offer the six-state deck workflow as a family companion to the agency’s first-time fishing safety guidance without replacing state rules or training. | Qualified outdoor-education opportunity; not contacted |
+
 ## 2026-12-07 — fourteen-field trim-tab compatibility record and reciprocal equipment cluster
 
 No outreach was sent. Today’s main authority asset is a fourteen-field record separating boat and system identity, plane, hinge, actuator, stroke, mounts, power, control, feedback, hydraulics, transom and qualified acceptance. Six established pages now link reciprocally into the three new clusters.
