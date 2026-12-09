@@ -8458,5 +8458,83 @@
     "query": "Generic storage, practice, casting, waiting, landing and cleanup states; not a product or medical instruction",
     "width": 1200,
     "height": 900
+  },
+  "rub-rail-fit-hero": {
+    "localPath": "assets/editorial/rub-rail-fit-hero.webp",
+    "title": "Boat rub-rail compatibility board",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic joint, profile, insert, length, corner and fastener fields; not a product or hull-joint drawing",
+    "width": 1600,
+    "height": 900
+  },
+  "rub-rail-fit-card": {
+    "localPath": "assets/editorial/rub-rail-fit-card.webp",
+    "title": "Boat rub-rail fit card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic profile, insert, joint, run, corner and acceptance checks; not a product or installation drawing",
+    "width": 1200,
+    "height": 900
+  },
+  "brady-mountain-plan-hero": {
+    "localPath": "assets/editorial/brady-mountain-plan-hero.webp",
+    "title": "Brady Mountain family launch workflow",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual official-status, water, weather, rule, ramp and return gates; not a destination photo or map",
+    "width": 1600,
+    "height": 900
+  },
+  "brady-mountain-plan-card": {
+    "localPath": "assets/editorial/brady-mountain-plan-card.webp",
+    "title": "Brady Mountain launch card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual access, ramp, dock, swim, weather and loop checks; not a current facility view",
+    "width": 1200,
+    "height": 900
+  },
+  "swim-clear-card-hero": {
+    "localPath": "assets/editorial/swim-clear-card-hero.webp",
+    "title": "Boat swim-clear restart workflow",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic engine, key, roster, ladder, water-scan and restart-call gates; not a boat layout or control instruction",
+    "width": 1600,
+    "height": 900
+  },
+  "swim-clear-card-card": {
+    "localPath": "assets/editorial/swim-clear-card-card.webp",
+    "title": "Boat swim-clear card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic key, headcount, ladder, platform, water and call checks; not a product or legal checklist",
+    "width": 1200,
+    "height": 900
   }
 }

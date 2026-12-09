@@ -1,5 +1,6 @@
 export const catalog = {
   destinations: [
+    ["lake-ouachita-brady-mountain-family-boat-launch-guide.html", "Lake Ouachita From Brady Mountain: A Family Launch Plan for the Ramp, Swim Beach, Weather and a Short First Loop"],
     ["jordan-lake-ebenezer-church-family-boat-launch-guide.html", "Jordan Lake From Ebenezer Church: A Family Launch Plan for Low-Water Changes, Wind and a Short First Loop"],
     ["smith-mountain-lake-state-park-family-boat-launch-guide.html", "Smith Mountain Lake State Park With a Family Boat: Separate the Park Ramp From the 20,600-Acre Lake Plan"],
     ["pymatuning-state-park-jamestown-family-boat-launch-guide.html", "Pymatuning From Jamestown With a Family Boat: Resolve the 20-HP Limit, Seasonal Ramp and Two-State Plan"],
@@ -98,6 +99,7 @@ export const catalog = {
     ["erie-canal-guide.html", "Erie Canal Boating Guide"],
   ],
   guides: [
+    ["boat-rub-rail-replacement-profile-insert-length-fit-guide.html", "Boat Rub Rail Replacement: Match the Profile, Insert, Length, Corners and Fastening System Before Buying"],
     ["boat-livewell-aerator-pump-flow-inlet-discharge-cartridge-fit-guide.html", "Boat Livewell and Aerator Pumps: Match Flow, Inlet, Discharge, Voltage and Cartridge Before Replacement"],
     ["boat-trim-tab-actuator-control-replacement-compatibility-guide.html", "Boat Trim Tabs: Identify the Plane, Actuator, Control, Voltage and Transom Geometry Before Replacement"],
     ["boat-trailer-leaf-spring-equalizer-shackle-fit-inspection-guide.html", "Boat-Trailer Leaf Springs: Match Capacity, Length, Arch, Equalizer, Shackles and Axle Position Before Replacement"],
@@ -196,6 +198,7 @@ export const catalog = {
     ["best-life-jackets.html", "Best Life Jackets for Boating"],
   ],
   journal: [
+    ["boat-swim-clear-engine-restart-passenger-headcount-card.html", "Before the Engine Restarts: Build a Swim-Clear, Ladder-Up and Passenger-Accounted Card"],
     ["family-fishing-from-boat-hook-casting-deck-zone-plan.html", "Family Fishing From a Boat: Build Hook Control, Casting Zones, Fish Handling and a Clean Deck Into the Plan"],
     ["recreational-boat-head-on-crossing-overtaking-encounter-card-guide.html", "Head-On, Crossing or Overtaking? Build a Recreational-Boat Encounter Card From the Navigation Rules"],
     ["wet-life-jacket-drying-inspection-return-to-service-guide.html", "Wet Life Jacket Reset: Dry, Inspect, Record and Return Each PFD to Service Without Guessing"],

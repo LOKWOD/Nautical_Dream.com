@@ -1,5 +1,15 @@
 # Authority opportunities
 
+## 2026-12-09 — two-state swim-clear restart card and reciprocal propeller-safety cluster
+
+No outreach was sent. Today’s main authority asset is a two-state card that prevents swimming and propulsion from overlapping through key custody, named accountability, ladder/platform clearance, a direct water scan and a closed-loop restart call. The rub-rail page adds a fifteen-field compatibility record, the Brady Mountain page adds a seven-source launch decision, and six established pages now link reciprocally into the three new clusters.
+
+| Target | Contact route | Asset match | Honest pitch angle | Status |
+|---|---|---|---|---|
+| TACO Marine technical support | https://tacomarine.com/technical-support | `boat-rub-rail-replacement-profile-insert-length-fit-guide.html` | Invite correction of profile-family, insert, forming and hull-joint boundaries while keeping repair with exact builder and rail instructions. | Qualified manufacturer-review opportunity; not contacted |
+| U.S. Army Corps of Engineers, Lake Ouachita | https://www.mvk.usace.army.mil/Missions/Recreation/Lake-Ouachita/ | `lake-ouachita-brady-mountain-family-boat-launch-guide.html` | Invite correction of durable Brady Mountain facility facts while directing all live decisions to Corps notices and the field office. | Qualified government-resource opportunity; not contacted |
+| U.S. Coast Guard Office of Boating Safety | https://www.uscgboating.org/content/contact-us.php | `boat-swim-clear-engine-restart-passenger-headcount-card.html` | Offer the two-state card as a family teaching companion to official propeller-safety guidance, not a substitute for manuals or training. | Qualified boating-education opportunity; not contacted |
+
 ## 2026-12-08 — six-gate Navigation Rules encounter card and reciprocal seamanship cluster
 
 No outreach was sent. Today’s main authority asset is a six-gate encounter card that requires waters, visibility, vessel identity, collision risk, encounter classification and early action before assigning responsibilities. The livewell page adds a sixteen-field compatibility record, and six established pages now link reciprocally into the three new clusters.

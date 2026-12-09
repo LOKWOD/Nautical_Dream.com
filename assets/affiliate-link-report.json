@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-08T16:39:54.481Z",
+  "generatedAt": "2026-12-09T16:20:17.496Z",
   "amazonConfigured": true,
   "amazonAssociateTag": "nauticaldr087-20",
   "totals": {
-    "eligiblePages": 341,
-    "commercialLinks": 552,
-    "activeAffiliateLinks": 552,
+    "eligiblePages": 343,
+    "commercialLinks": 555,
+    "activeAffiliateLinks": 555,
     "directAffiliateLinks": 0,
-    "amazonAffiliateLinks": 552,
+    "amazonAffiliateLinks": 555,
     "fallbackLinks": 0,
-    "changedPages": 174
+    "changedPages": 175
   },
   "links": [
     {
@@ -2604,6 +2604,39 @@
       "visibleText": "Compare boat flush-mount fishing rod holders",
       "originalUrl": "https://www.amazon.com/s?k=boat+flush+mount+fishing+rod+holder",
       "destinationUrl": "https://www.amazon.com/s?k=boat+flush-mount+fishing+rod+holders&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-rub-rail-replacement-profile-insert-length-fit-guide.html",
+      "key": "boat-rub-rail-replacement-profile-insert-length-fit-guide.html::flexible-marine-boat-rub-rail-kit-with-published-profile-insert-end-caps-length-and-instal",
+      "product": "flexible marine boat rub-rail kit with published profile insert end caps length and installation instructions",
+      "visibleText": "Compare documented flexible marine rub-rail kits",
+      "originalUrl": "https://www.amazon.com/s?k=flexible+marine+boat+rub+rail+kit+profile+insert+end+caps+installation+instructions",
+      "destinationUrl": "https://www.amazon.com/s?k=flexible+marine+boat+rub-rail+kit+with+published+profile+insert+end+caps+length+and+installation+instructions&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-rub-rail-replacement-profile-insert-length-fit-guide.html",
+      "key": "boat-rub-rail-replacement-profile-insert-length-fit-guide.html::semi-rigid-or-rigid-marine-boat-rub-rail-system-with-published-profile-insert-bend-limits-",
+      "product": "semi-rigid or rigid marine boat rub-rail system with published profile insert bend limits fasteners and installation instructions",
+      "visibleText": "Compare documented semi-rigid or rigid marine rub-rail systems",
+      "originalUrl": "https://www.amazon.com/s?k=semi+rigid+rigid+marine+boat+rub+rail+kit+published+profile+insert+instructions",
+      "destinationUrl": "https://www.amazon.com/s?k=semi-rigid+or+rigid+marine+boat+rub-rail+system+with+published+profile+insert+bend+limits+fasteners+and+installation+instructions&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-rub-rail-replacement-profile-insert-length-fit-guide.html",
+      "key": "boat-rub-rail-replacement-profile-insert-length-fit-guide.html::marine-boat-rub-rail-insert-end-cap-and-splice-hardware-matched-by-exact-profile-family-an",
+      "product": "marine boat rub-rail insert end-cap and splice hardware matched by exact profile family and manufacturer part number",
+      "visibleText": "Compare exact rub-rail inserts, end caps and splice hardware",
+      "originalUrl": "https://www.amazon.com/s?k=marine+boat+rub+rail+insert+end+caps+splice+matched+profile+part+number",
+      "destinationUrl": "https://www.amazon.com/s?k=marine+boat+rub-rail+insert+end-cap+and+splice+hardware+matched+by+exact+profile+family+and+manufacturer+part+number&tag=nauticaldr087-20",
       "retailer": "Amazon",
       "active": true,
       "source": "amazon-search"
