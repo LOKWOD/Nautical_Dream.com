@@ -8536,5 +8536,83 @@
     "query": "Generic key, headcount, ladder, platform, water and call checks; not a product or legal checklist",
     "width": 1200,
     "height": 900
+  },
+  "hatch-seal-fit-hero": {
+    "localPath": "assets/editorial/hatch-seal-fit-hero.webp",
+    "title": "Marine hatch seal compatibility board",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic identity, production era, profile, channel, joint and compression fields; not a product or gasket cross-section",
+    "width": 1600,
+    "height": 900
+  },
+  "hatch-seal-fit-card": {
+    "localPath": "assets/editorial/hatch-seal-fit-card.webp",
+    "title": "Marine hatch gasket fit card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic hatch, leak-path, profile, joint, closure and acceptance checks; not a product or repair drawing",
+    "width": 1200,
+    "height": 900
+  },
+  "guntersville-launch-hero": {
+    "localPath": "assets/editorial/guntersville-launch-hero.webp",
+    "title": "Lake Guntersville family launch workflow",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual exact-ramp, rule, TVA-level, weather, staging and return gates; not a destination photo or map",
+    "width": 1600,
+    "height": 900
+  },
+  "guntersville-launch-card": {
+    "localPath": "assets/editorial/guntersville-launch-card.webp",
+    "title": "Lake Guntersville launch card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual purpose, access, rig-fit, water, crew and return checks; not a current facility view",
+    "width": 1200,
+    "height": 900
+  },
+  "public-mooring-card-hero": {
+    "localPath": "assets/editorial/public-mooring-card-hero.webp",
+    "title": "Public mooring acceptance workflow",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic authorization, boat-limit, condition, crew, rigging and exit gates; not a mooring-system drawing",
+    "width": 1600,
+    "height": 900
+  },
+  "public-mooring-card-card": {
+    "localPath": "assets/editorial/public-mooring-card-card.webp",
+    "title": "Public mooring acceptance card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic field, capacity, weather, pennant, watch and release checks; not a maneuver or rigging instruction",
+    "width": 1200,
+    "height": 900
   }
 }

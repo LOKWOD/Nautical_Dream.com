@@ -1,5 +1,15 @@
 # Authority opportunities
 
+## 2026-12-10 — public-mooring acceptance card and three reciprocal clusters
+
+No outreach was sent. Today’s main authority asset is a seven-gate public-mooring acceptance card separating permission, boat limits, conditions, crew, field-specific rigging, watch and release. The hatch page adds a fourteen-field compatibility record, the Guntersville page adds an eight-gate exact-ramp selector, and six established pages now link reciprocally into the three new clusters.
+
+| Target | Contact route | Asset match | Honest pitch angle | Status |
+|---|---|---|---|---|
+| Lewmar technical support | https://www.lewmar.com/contact | `boat-hatch-gasket-seal-profile-compression-replacement-guide.html` | Invite correction of identification, production-era and seal-kit boundaries while keeping service with exact maker instructions. | Qualified manufacturer-review opportunity; not contacted |
+| Lake Guntersville State Park | https://www.alapark.com/parks/lake-guntersville-state-park/contact-park | `lake-guntersville-state-park-family-boat-launch-guide.html` | Invite correction of durable ramp facts while directing every live access, fee and condition decision to the park. | Qualified government-resource opportunity; not contacted |
+| NOAA Flower Garden Banks National Marine Sanctuary | https://flowergarden.noaa.gov/about/contact.html | `public-mooring-buoy-pickup-bow-line-crew-release-guide.html` | Offer the seven-gate card as a field-rule companion and invite correction of sanctuary-specific versus universal wording. | Qualified conservation/boating opportunity; not contacted |
+
 ## 2026-12-09 — two-state swim-clear restart card and reciprocal propeller-safety cluster
 
 No outreach was sent. Today’s main authority asset is a two-state card that prevents swimming and propulsion from overlapping through key custody, named accountability, ladder/platform clearance, a direct water scan and a closed-loop restart call. The rub-rail page adds a fifteen-field compatibility record, the Brady Mountain page adds a seven-source launch decision, and six established pages now link reciprocally into the three new clusters.

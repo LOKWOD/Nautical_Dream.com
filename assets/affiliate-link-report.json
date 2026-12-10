@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-09T16:20:17.496Z",
+  "generatedAt": "2026-12-10T16:31:20.780Z",
   "amazonConfigured": true,
   "amazonAssociateTag": "nauticaldr087-20",
   "totals": {
-    "eligiblePages": 343,
-    "commercialLinks": 555,
-    "activeAffiliateLinks": 555,
+    "eligiblePages": 346,
+    "commercialLinks": 558,
+    "activeAffiliateLinks": 558,
     "directAffiliateLinks": 0,
-    "amazonAffiliateLinks": 555,
+    "amazonAffiliateLinks": 558,
     "fallbackLinks": 0,
-    "changedPages": 175
+    "changedPages": 176
   },
   "links": [
     {
@@ -1977,6 +1977,39 @@
       "visibleText": "Compare digital calipers with published measuring range and accuracy",
       "originalUrl": "https://www.amazon.com/s?k=digital+caliper+stainless+measurement+tool+published+range",
       "destinationUrl": "https://www.amazon.com/s?k=digital+caliper+with+published+measuring+range+accuracy+and+jaw+dimensions&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-hatch-gasket-seal-profile-compression-replacement-guide.html",
+      "key": "boat-hatch-gasket-seal-profile-compression-replacement-guide.html::model-matched-marine-boat-hatch-replacement-seal-kit-identified-by-exact-manufacturer-fami",
+      "product": "model-matched marine boat hatch replacement seal kit identified by exact manufacturer family and size",
+      "visibleText": "Compare model-matched marine hatch seal kits",
+      "originalUrl": "https://www.amazon.com/s?k=marine+boat+hatch+replacement+seal+kit+exact+model+size+manufacturer",
+      "destinationUrl": "https://www.amazon.com/s?k=model-matched+marine+boat+hatch+replacement+seal+kit+identified+by+exact+manufacturer+family+and+size&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-hatch-gasket-seal-profile-compression-replacement-guide.html",
+      "key": "boat-hatch-gasket-seal-profile-compression-replacement-guide.html::exact-size-marine-hatch-acrylic-and-seal-assembly-matched-by-manufacturer-model-production",
+      "product": "exact-size marine hatch acrylic and seal assembly matched by manufacturer model production era and part number",
+      "visibleText": "Compare exact-size hatch acrylic-and-seal assemblies",
+      "originalUrl": "https://www.amazon.com/s?k=marine+boat+hatch+replacement+acrylic+seal+assembly+exact+model+size",
+      "destinationUrl": "https://www.amazon.com/s?k=exact-size+marine+hatch+acrylic+and+seal+assembly+matched+by+manufacturer+model+production+era+and+part+number&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-hatch-gasket-seal-profile-compression-replacement-guide.html",
+      "key": "boat-hatch-gasket-seal-profile-compression-replacement-guide.html::marine-hatch-bulk-gasket-matched-by-exact-manufacturer-profile-part-number-channel-joint-a",
+      "product": "marine hatch bulk gasket matched by exact manufacturer profile part number channel joint and installation instructions",
+      "visibleText": "Compare documented marine hatch gasket profiles",
+      "originalUrl": "https://www.amazon.com/s?k=marine+hatch+gasket+seal+exact+profile+manufacturer+part+number+instructions",
+      "destinationUrl": "https://www.amazon.com/s?k=marine+hatch+bulk+gasket+matched+by+exact+manufacturer+profile+part+number+channel+joint+and+installation+instructions&tag=nauticaldr087-20",
       "retailer": "Amazon",
       "active": true,
       "source": "amazon-search"

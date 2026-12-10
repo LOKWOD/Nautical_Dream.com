@@ -3,6 +3,8 @@
   "version": "2.0.0",
   "private": true,
   "scripts": {
+    "build:publication:2026-12-10": "node scripts/build-publication-2026-12-10.mjs",
+    "audit:daily:2026-12-10": "node scripts/audit-daily-2026-12-10.mjs",
     "build:publication:2026-12-09": "node scripts/build-publication-2026-12-09.mjs",
     "audit:daily:2026-12-09": "node scripts/audit-daily-2026-12-09.mjs",
     "build:publication:2026-12-08": "node scripts/build-publication-2026-12-08.mjs",
