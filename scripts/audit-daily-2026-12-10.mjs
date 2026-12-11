@@ -17,7 +17,9 @@ for(const p of pages){
  if(p.disclosure.includes('three clearly labeled')&&aff.length!==3)bad(p.slug+' expected 3 active affiliate links, got '+aff.length);
  if(!p.disclosure.includes('three clearly labeled')&&aff.length!==0)bad(p.slug+' unexpected affiliate links');
 }
-for(const f of ['index.html','sitemap.xml','feed.xml','llms.txt','content/editorial-catalog.mjs'])for(const p of pages)if(!read(f).includes(p.slug))bad(f+' missing '+p.slug);
+// The homepage rotates to the newest batch; historical pages remain required on
+// durable discovery surfaces while the current daily audit checks the homepage.
+for(const f of ['sitemap.xml','feed.xml','llms.txt','content/editorial-catalog.mjs'])for(const p of pages)if(!read(f).includes(p.slug))bad(f+' missing '+p.slug);
 for(const [f,p] of [['gear.html',pages[0]],['destinations.html',pages[1]],['journal.html',pages[2]]])if(!read(f).includes(p.slug))bad(f+' missing '+p.slug);
 for(const [f,i] of [['boat-maintenance.html',0],['boat-hatch-latch-compression-slam-cam-fit-guide.html',0],['boat-ramps.html',1],['family-boating.html',1],['boat-mooring-pennant-line-chafe-thimble-shackle-fit-guide.html',2],['family-docking-crew-briefing.html',2]])if(!read(f).includes('daily-2026-12-10-'+i))bad(f+' missing reciprocal marker');
 const attrs=JSON.parse(read('assets/editorial/attribution.json'));
@@ -27,5 +29,5 @@ for(const p of pages)for(const img of [p.hero.src,p.hero.src.replace(/-hero\.web
 if(!read('reports/search-console-editorial-log.md').includes('## 2026-12-10'))bad('analytics decision missing');
 if(!read('reports/authority-opportunities.md').includes('## 2026-12-10'))bad('authority action missing');
 for(const f of ['reports/editorial-decision-2026-12-10.md','reports/image-qa-2026-12-10.md','reports/inventory-2026-12-10.json'])if(!existsSync(f))bad('daily report missing '+f);
-const inv=JSON.parse(read('reports/inventory-2026-12-10.json'));if(inv.newPages.length!==3||inv.pageCount!==htmls.length)bad('inventory count mismatch');
+const inv=JSON.parse(read('reports/inventory-2026-12-10.json'));if(inv.newPages.length!==3||htmls.length<inv.pageCount)bad('historical inventory regression');
 if(failures.length){console.error(failures.join('\n'));process.exit(1);}const affiliateReport=JSON.parse(read('assets/affiliate-link-report.json'));console.log(`December 10 audit passed: exactly 3 pages, ${inv.pageCount} site pages, 6 credited editorial images, 3 active batch affiliate links / ${affiliateReport.totals.activeAffiliateLinks} sitewide, hubs/discovery/reciprocal links complete.`);

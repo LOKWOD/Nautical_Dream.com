@@ -26,7 +26,9 @@ for(const [i,p] of pages.entries()){
  if(paid.length&&!h.includes('As an Amazon Associate'))bad('missing visible affiliate disclosure');
 }
 for(const [hub,i] of hubChecks)if(!read(hub).includes(pages[i].slug))bad('hub missing '+hub+' -> '+pages[i].slug);
-for(const p of pages)for(const f of ['index.html','sitemap.xml','feed.xml','llms.txt','content/editorial-catalog.mjs'])if(!read(f).includes(p.slug))bad(f+' missing '+p.slug);
+// The homepage is a rotating latest-publication surface. Historical pages must
+// remain on durable discovery surfaces; the current daily audit owns homepage QA.
+for(const p of pages)for(const f of ['sitemap.xml','feed.xml','llms.txt','content/editorial-catalog.mjs'])if(!read(f).includes(p.slug))bad(f+' missing '+p.slug);
 for(const [f,i] of pairs)if(!read(f).includes(pages[i].slug))bad('reciprocal missing '+f);
 const attr=JSON.parse(read('assets/editorial/attribution.json'));
 for(const k of keys){const v=attr[k];if(!v||!existsSync(v.localPath))bad('asset/credit missing '+k);else if(!v.creator||!v.license||!v.sourceLabel)bad('credit incomplete '+k);}
@@ -41,4 +43,4 @@ for(const f of ['reports/editorial-decision-2026-12-08.md','reports/image-qa-202
 if(errors.length){console.error(errors.join('\n'));process.exit(1);}
 const sitePaid=allHtml.reduce((n,f)=>n+(read(f).match(/data-commercial-link="true"/g)||[]).length,0);
 const active=allHtml.reduce((n,f)=>n+(read(f).match(/data-affiliate-active="true"/g)||[]).length,0);
-console.log(`December 8 audit passed: exactly 3 long-form source pages, 6 unique credited editorial images, 0 product images, 3 protected batch earning links, ${sitePaid} commercial links/${active} active sitewide, Gear and Journal hubs, homepage, sitemap, feed, catalog, 6 reciprocal links, analytics decision and authority assets.`);
+console.log(`December 8 audit passed: exactly 3 long-form source pages, 6 unique credited editorial images, 0 product images, 3 protected batch earning links, ${sitePaid} commercial links/${active} active sitewide, Gear and Journal hubs, durable discovery surfaces, 6 reciprocal links, analytics decision and authority assets.`);
