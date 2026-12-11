@@ -1,5 +1,15 @@
 # Authority opportunities
 
+## 2026-12-11 — ventilation compatibility record and three reciprocal clusters
+
+No outreach was sent. Today’s main authority asset is a sixteen-field engine-compartment ventilation replacement record separating regulation, system output, ignition protection, duty cycle, duct route and acceptance. The Lithia Springs page adds a ten-gate launch record, the young-lookout page adds a six-step reporting card, and six established pages now link reciprocally into the three new clusters.
+
+| Target | Contact route | Asset match | Honest pitch angle | Status |
+|---|---|---|---|---|
+| Jabsco/Xylem marine support | https://www.xylem.com/en-us/support/ | `boat-engine-compartment-blower-duct-hose-airflow-replacement-guide.html` | Invite correction of model, duty-cycle, duct-routing and acceptance boundaries while keeping installation with the exact manual and qualified service. | Qualified manufacturer-review opportunity; not contacted |
+| USACE Lake Shelbyville Project Office | https://www.mvs.usace.army.mil/Missions/Recreation/Lake-Shelbyville/Contact/ | `lake-shelbyville-lithia-springs-family-boat-launch-guide.html` | Invite correction of durable Lithia Springs ramp and pass facts while directing all live status and parking decisions to USACE. | Qualified government-resource opportunity; not contacted |
+| U.S. Coast Guard Navigation Center | https://www.navcen.uscg.gov/contact-us | `teach-child-teen-boat-lookout-rule-five-reporting-drill.html` | Offer the six-step card as an observation-only family teaching aid and invite correction of Rule 5 wording or any implication that responsibility transfers to a child. | Qualified navigation-education opportunity; not contacted |
+
 ## 2026-12-10 — public-mooring acceptance card and three reciprocal clusters
 
 No outreach was sent. Today’s main authority asset is a seven-gate public-mooring acceptance card separating permission, boat limits, conditions, crew, field-specific rigging, watch and release. The hatch page adds a fourteen-field compatibility record, the Guntersville page adds an eight-gate exact-ramp selector, and six established pages now link reciprocally into the three new clusters.

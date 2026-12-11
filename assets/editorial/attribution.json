@@ -8614,5 +8614,83 @@
     "query": "Generic field, capacity, weather, pennant, watch and release checks; not a maneuver or rigging instruction",
     "width": 1200,
     "height": 900
+  },
+  "blower-system-fit-hero": {
+    "localPath": "assets/editorial/blower-system-fit-hero.webp",
+    "title": "Engine-compartment ventilation compatibility board",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic system-duty, airflow, voltage, duct, pickup and acceptance fields; not a product, wiring diagram or duct layout",
+    "width": 1600,
+    "height": 900
+  },
+  "blower-system-fit-card": {
+    "localPath": "assets/editorial/blower-system-fit-card.webp",
+    "title": "Marine blower and duct fit card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic system, output, ignition-protection, route, discharge and test fields; not a product or installation drawing",
+    "width": 1200,
+    "height": 900
+  },
+  "shelbyville-lithia-launch-hero": {
+    "localPath": "assets/editorial/shelbyville-lithia-launch-hero.webp",
+    "title": "Lake Shelbyville Lithia Springs launch workflow",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual ramp, pass, parking, Illinois-rule, weather and return gates; not a destination photo or map",
+    "width": 1600,
+    "height": 900
+  },
+  "shelbyville-lithia-launch-card": {
+    "localPath": "assets/editorial/shelbyville-lithia-launch-card.webp",
+    "title": "Lithia Springs family launch card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual access, parking, rig, water, crew and return checks; not a current facility view",
+    "width": 1200,
+    "height": 900
+  },
+  "young-lookout-drill-hero": {
+    "localPath": "assets/editorial/young-lookout-drill-hero.webp",
+    "title": "Young boat-lookout training workflow",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic scan, listen, point, report, repeat and adult-decision steps; not a maneuver or navigation instruction",
+    "width": 1600,
+    "height": 900
+  },
+  "young-lookout-drill-card": {
+    "localPath": "assets/editorial/young-lookout-drill-card.webp",
+    "title": "Young lookout drill card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic observation and reporting steps; not a child-operator depiction or collision-avoidance instruction",
+    "width": 1200,
+    "height": 900
   }
 }

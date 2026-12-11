@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-10T16:31:20.780Z",
+  "generatedAt": "2026-12-11T16:37:35.998Z",
   "amazonConfigured": true,
   "amazonAssociateTag": "nauticaldr087-20",
   "totals": {
-    "eligiblePages": 346,
-    "commercialLinks": 558,
-    "activeAffiliateLinks": 558,
+    "eligiblePages": 348,
+    "commercialLinks": 561,
+    "activeAffiliateLinks": 561,
     "directAffiliateLinks": 0,
-    "amazonAffiliateLinks": 558,
+    "amazonAffiliateLinks": 561,
     "fallbackLinks": 0,
-    "changedPages": 176
+    "changedPages": 177
   },
   "links": [
     {
@@ -1581,6 +1581,39 @@
       "visibleText": "Compare blunt-tip rescue knives for boating",
       "originalUrl": "https://www.amazon.com/s?k=blunt+tip+rescue+knife+boating",
       "destinationUrl": "https://www.amazon.com/s?k=blunt+tip+rescue+knife+boating&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-engine-compartment-blower-duct-hose-airflow-replacement-guide.html",
+      "key": "boat-engine-compartment-blower-duct-hose-airflow-replacement-guide.html::model-matched-ignition-protected-marine-engine-compartment-exhaust-blower-with-published-v",
+      "product": "model-matched ignition-protected marine engine-compartment exhaust blower with published voltage airflow current duty cycle duct size and installation manual",
+      "visibleText": "Compare model-matched ignition-protected marine blowers",
+      "originalUrl": "https://www.amazon.com/s?k=ignition+protected+marine+engine+compartment+blower+exact+model+voltage+duct+size",
+      "destinationUrl": "https://www.amazon.com/s?k=model-matched+ignition-protected+marine+engine-compartment+exhaust+blower+with+published+voltage+airflow+current+duty+cycle+duct+size+and+installation+manual&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-engine-compartment-blower-duct-hose-airflow-replacement-guide.html",
+      "key": "boat-engine-compartment-blower-duct-hose-airflow-replacement-guide.html::marine-engine-compartment-ventilation-duct-hose-matched-by-exact-inside-diameter-material-",
+      "product": "marine engine-compartment ventilation duct hose matched by exact inside diameter material temperature bend radius length and blower manufacturer instructions",
+      "visibleText": "Compare exact-diameter marine ventilation duct hose",
+      "originalUrl": "https://www.amazon.com/s?k=marine+engine+compartment+ventilation+duct+hose+exact+diameter+temperature+rated",
+      "destinationUrl": "https://www.amazon.com/s?k=marine+engine-compartment+ventilation+duct+hose+matched+by+exact+inside+diameter+material+temperature+bend+radius+length+and+blower+manufacturer+instructions&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-engine-compartment-blower-duct-hose-airflow-replacement-guide.html",
+      "key": "boat-engine-compartment-blower-duct-hose-airflow-replacement-guide.html::marine-ventilation-duct-support-saddle-and-corrosion-resistant-clamp-hardware-matched-to-e",
+      "product": "marine ventilation duct support saddle and corrosion-resistant clamp hardware matched to exact hose diameter location and manufacturer installation instructions",
+      "visibleText": "Compare documented ventilation-hose support hardware",
+      "originalUrl": "https://www.amazon.com/s?k=marine+ventilation+duct+support+clamp+hardware+exact+hose+diameter",
+      "destinationUrl": "https://www.amazon.com/s?k=marine+ventilation+duct+support+saddle+and+corrosion-resistant+clamp+hardware+matched+to+exact+hose+diameter+location+and+manufacturer+installation+instructions&tag=nauticaldr087-20",
       "retailer": "Amazon",
       "active": true,
       "source": "amazon-search"
