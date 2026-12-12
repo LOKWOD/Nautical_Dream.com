@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-11T16:37:35.998Z",
+  "generatedAt": "2026-12-12T16:48:25.326Z",
   "amazonConfigured": true,
   "amazonAssociateTag": "nauticaldr087-20",
   "totals": {
-    "eligiblePages": 348,
-    "commercialLinks": 561,
-    "activeAffiliateLinks": 561,
+    "eligiblePages": 350,
+    "commercialLinks": 564,
+    "activeAffiliateLinks": 564,
     "directAffiliateLinks": 0,
-    "amazonAffiliateLinks": 561,
+    "amazonAffiliateLinks": 564,
     "fallbackLinks": 0,
-    "changedPages": 177
+    "changedPages": 178
   },
   "links": [
     {
@@ -5277,6 +5277,39 @@
       "visibleText": "Compare marine flush-mount magnetic steering compasses",
       "originalUrl": "https://www.amazon.com/s?k=marine+flush+mount+steering+compass",
       "destinationUrl": "https://www.amazon.com/s?k=marine+flush-mount+magnetic+steering+compasses&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "marine-raw-water-strainer-replacement-port-flow-bowl-service-clearance-guide.html",
+      "key": "marine-raw-water-strainer-replacement-port-flow-bowl-service-clearance-guide.html::complete-marine-raw-water-intake-strainer-matched-by-served-equipment-port-size-thread-sta",
+      "product": "complete marine raw-water intake strainer matched by served equipment port size thread standard flow direction capacity materials mount basket and service clearance",
+      "visibleText": "Compare complete marine raw-water intake strainers by documented fit",
+      "originalUrl": "https://www.amazon.com/s?k=marine+raw+water+intake+strainer+exact+port+thread+flow+model",
+      "destinationUrl": "https://www.amazon.com/s?k=complete+marine+raw-water+intake+strainer+matched+by+served+equipment+port+size+thread+standard+flow+direction+capacity+materials+mount+basket+and+service+clearance&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "marine-raw-water-strainer-replacement-port-flow-bowl-service-clearance-guide.html",
+      "key": "marine-raw-water-strainer-replacement-port-flow-bowl-service-clearance-guide.html::marine-raw-water-strainer-replacement-basket-matched-to-exact-manufacturer-model-size-mate",
+      "product": "marine raw-water strainer replacement basket matched to exact manufacturer model size material mesh and revision",
+      "visibleText": "Compare exact-model marine strainer replacement baskets",
+      "originalUrl": "https://www.amazon.com/s?k=marine+raw+water+strainer+replacement+basket+exact+model",
+      "destinationUrl": "https://www.amazon.com/s?k=marine+raw-water+strainer+replacement+basket+matched+to+exact+manufacturer+model+size+material+mesh+and+revision&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "marine-raw-water-strainer-replacement-port-flow-bowl-service-clearance-guide.html",
+      "key": "marine-raw-water-strainer-replacement-port-flow-bowl-service-clearance-guide.html::marine-raw-water-strainer-gasket-and-o-ring-service-kit-matched-to-exact-manufacturer-mode",
+      "product": "marine raw-water strainer gasket and O-ring service kit matched to exact manufacturer model size and revision",
+      "visibleText": "Compare exact-model strainer gasket and O-ring kits",
+      "originalUrl": "https://www.amazon.com/s?k=marine+raw+water+strainer+gasket+o+ring+kit+exact+model",
+      "destinationUrl": "https://www.amazon.com/s?k=marine+raw-water+strainer+gasket+and+O-ring+service+kit+matched+to+exact+manufacturer+model+size+and+revision&tag=nauticaldr087-20",
       "retailer": "Amazon",
       "active": true,
       "source": "amazon-search"

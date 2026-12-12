@@ -8692,5 +8692,83 @@
     "query": "Generic observation and reporting steps; not a child-operator depiction or collision-avoidance instruction",
     "width": 1200,
     "height": 900
+  },
+  "raw-water-strainer-fit-hero": {
+    "localPath": "assets/editorial/raw-water-strainer-fit-hero.webp",
+    "title": "Marine raw-water strainer compatibility board",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic duty, port, flow, capacity, material, basket and service fields; not a product or plumbing diagram",
+    "width": 1600,
+    "height": 900
+  },
+  "raw-water-strainer-fit-card": {
+    "localPath": "assets/editorial/raw-water-strainer-fit-card.webp",
+    "title": "Raw-water strainer fit card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic system, thread, direction, basket, clearance and test fields; not a product or installation drawing",
+    "width": 1200,
+    "height": 900
+  },
+  "great-lakes-museum-shore-day-hero": {
+    "localPath": "assets/editorial/great-lakes-museum-shore-day-hero.webp",
+    "title": "Great Lakes museum family shore-day workflow",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual indoor, seasonal-ship, accessibility, sensory and timing branches; not a place or ship photograph",
+    "width": 1600,
+    "height": 900
+  },
+  "great-lakes-museum-shore-day-card": {
+    "localPath": "assets/editorial/great-lakes-museum-shore-day-card.webp",
+    "title": "Great Lakes museum family visit card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual galleries, ships, mobility, breaks, parking and return checks; not a current facility view",
+    "width": 1200,
+    "height": 900
+  },
+  "boating-accident-report-record-hero": {
+    "localPath": "assets/editorial/boating-accident-report-record-hero.webp",
+    "title": "Recreational boating accident reporting workflow",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic safety, authority, threshold, deadline, form and receipt fields; not an official form or incident depiction",
+    "width": 1600,
+    "height": 900
+  },
+  "boating-accident-report-record-card": {
+    "localPath": "assets/editorial/boating-accident-report-record-card.webp",
+    "title": "Boating accident reporting record card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic people, place, rule, time, evidence and proof fields; not legal advice or an official form",
+    "width": 1200,
+    "height": 900
   }
 }

@@ -1,5 +1,6 @@
 export const catalog = {
   destinations: [
+    ["national-museum-great-lakes-family-shore-day-seasonal-ship-plan.html", "National Museum of the Great Lakes: Build a 90-Minute Family Shore Day, Then Add the Ships Only in Season"],
     ["lake-shelbyville-lithia-springs-family-boat-launch-guide.html", "Lake Shelbyville From Lithia Springs: Verify the Pass, Parking, Illinois Rules and a Short Family Proof Loop"],
     ["lake-guntersville-state-park-family-boat-launch-guide.html", "Lake Guntersville State Park With a Family Boat: Choose the Exact Ramp, Resolve Alabama Rules and Keep the First Route Small"],
     ["lake-ouachita-brady-mountain-family-boat-launch-guide.html", "Lake Ouachita From Brady Mountain: A Family Launch Plan for the Ramp, Swim Beach, Weather and a Short First Loop"],
@@ -101,6 +102,7 @@ export const catalog = {
     ["erie-canal-guide.html", "Erie Canal Boating Guide"],
   ],
   guides: [
+    ["marine-raw-water-strainer-replacement-port-flow-bowl-service-clearance-guide.html", "Marine Raw-Water Strainers: Match Port Size, Flow, Bowl, Mount and Service Clearance Before Replacement"],
     ["boat-engine-compartment-blower-duct-hose-airflow-replacement-guide.html", "Boat Engine-Compartment Blowers and Duct Hose: Match Airflow, Diameter, Route and Ignition Protection Before Replacement"],
     ["boat-hatch-gasket-seal-profile-compression-replacement-guide.html", "Boat Hatch Gasket Replacement: Identify the Hatch, Seal Profile, Compression and Joint Before Buying"],
     ["boat-rub-rail-replacement-profile-insert-length-fit-guide.html", "Boat Rub Rail Replacement: Match the Profile, Insert, Length, Corners and Fastening System Before Buying"],
@@ -202,6 +204,7 @@ export const catalog = {
     ["best-life-jackets.html", "Best Life Jackets for Boating"],
   ],
   journal: [
+    ["recreational-boating-accident-report-decision-deadline-evidence-guide.html", "After a Recreational Boating Accident: Decide Who Must Report, Which Form, Deadline and Evidence—Without Guessing"],
     ["teach-child-teen-boat-lookout-rule-five-reporting-drill.html", "Teach a Child or Teen to Be a Boat Lookout: Scan, Listen, Point, Report—and Let the Operator Decide"],
     ["public-mooring-buoy-pickup-bow-line-crew-release-guide.html", "Using a Public Mooring Buoy: Verify the Field, Assign the Bow Crew, Rig the Pennant and Preserve an Exit"],
     ["boat-swim-clear-engine-restart-passenger-headcount-card.html", "Before the Engine Restarts: Build a Swim-Clear, Ladder-Up and Passenger-Accounted Card"],

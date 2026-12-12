@@ -1,5 +1,15 @@
 # Authority opportunities
 
+## 2026-12-12 — accident-report decision record and three reciprocal clusters
+
+No outreach was sent. Today’s main citation-ready authority asset is an eight-decision recreational boating accident-report record separating vessel scope, place, human and property outcomes, controlling rule, form, deadline and receipt. The raw-water page adds a seventeen-field compatibility record, the museum page adds a seasonal/accessibility branch table, and six established pages now link reciprocally into the three new clusters.
+
+| Target | Contact route | Asset match | Honest pitch angle | Status |
+|---|---|---|---|---|
+| U.S. Coast Guard Boating Safety Division | https://www.uscgboating.org/contact.aspx | `recreational-boating-accident-report-decision-deadline-evidence-guide.html` | Invite correction of federal threshold, deadline and state-authority wording while clearly preserving stricter state rules. | Qualified government-resource opportunity; not contacted |
+| National Museum of the Great Lakes | https://nmgl.org/contact/ | `national-museum-great-lakes-family-shore-day-seasonal-ship-plan.html` | Invite correction of durable seasonal, accessibility and family-visit facts while directing live details to the museum. | Qualified museum-resource opportunity; not contacted |
+| GROCO technical support | https://www.groco.net/contact-us | `marine-raw-water-strainer-replacement-port-flow-bowl-service-clearance-guide.html` | Invite correction of fit-record fields and ARG model boundaries without implying approval for a specific installation. | Qualified manufacturer-review opportunity; not contacted |
+
 ## 2026-12-11 — ventilation compatibility record and three reciprocal clusters
 
 No outreach was sent. Today’s main authority asset is a sixteen-field engine-compartment ventilation replacement record separating regulation, system output, ignition protection, duty cycle, duct route and acceptance. The Lithia Springs page adds a ten-gate launch record, the young-lookout page adds a six-step reporting card, and six established pages now link reciprocally into the three new clusters.
