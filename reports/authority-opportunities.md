@@ -1,5 +1,15 @@
 # Authority opportunities
 
+## 2026-12-13 — life-jacket label decoder and three reciprocal clusters
+
+No outreach was sent. Today’s main citation-ready authority asset is an eight-field USCG life-jacket label decoder separating approval, wearer, performance, turn ability, activity limits, wear-to-count conditions and serviceability. The de-icer page adds a fourteen-field waterfront system-fit record, the Lake Luzerne page adds a ten-gate local launch record, and six established pages now link reciprocally into the three new clusters.
+
+| Target | Contact route | Asset match | Honest pitch angle | Status |
+|---|---|---|---|---|
+| U.S. Coast Guard Boating Safety Division | https://www.uscgboating.org/contact.aspx | `uscg-life-jacket-label-performance-level-type-turn-ability-activity-guide.html` | Invite correction of Level, Type, turn-ability and wear-to-count wording while directing readers to the exact approval label. | Qualified government-resource opportunity; not contacted |
+| Town of Lake Luzerne | https://www.townoflakeluzerne.com/contact/ | `lake-luzerne-read-park-family-boat-launch-ten-hp-parking-guide.html` | Invite correction of durable Read Park access, parking and local-rule facts while sending live status questions to the municipality. | Qualified local-resource opportunity; not contacted |
+| Kasco Marine technical support | https://kascomarine.com/contact | `dock-deicer-ice-eater-circulator-sizing-mount-circuit-fit-buying-guide.html` | Invite correction of fit-record fields and manual boundaries without implying approval for a specific waterfront installation. | Qualified manufacturer-review opportunity; not contacted |
+
 ## 2026-12-12 — accident-report decision record and three reciprocal clusters
 
 No outreach was sent. Today’s main citation-ready authority asset is an eight-decision recreational boating accident-report record separating vessel scope, place, human and property outcomes, controlling rule, form, deadline and receipt. The raw-water page adds a seventeen-field compatibility record, the museum page adds a seasonal/accessibility branch table, and six established pages now link reciprocally into the three new clusters.

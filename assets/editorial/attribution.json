@@ -8770,5 +8770,83 @@
     "query": "Generic people, place, rule, time, evidence and proof fields; not legal advice or an official form",
     "width": 1200,
     "height": 900
+  },
+  "dock-deicer-fit-hero": {
+    "localPath": "assets/editorial/dock-deicer-fit-hero.webp",
+    "title": "Dock de-icer system fit board",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual asset, depth, current, circuit, mount and open-water controls; not a product or wiring diagram",
+    "width": 1600,
+    "height": 900
+  },
+  "dock-deicer-fit-card": {
+    "localPath": "assets/editorial/dock-deicer-fit-card.webp",
+    "title": "Dock de-icer fit card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual job, depth, flow, power, mount and inspection fields; not a product image",
+    "width": 1200,
+    "height": 900
+  },
+  "lake-luzerne-read-park-hero": {
+    "localPath": "assets/editorial/lake-luzerne-read-park-hero.webp",
+    "title": "Lake Luzerne Read Park launch workflow",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual site, horsepower, ramp, parking, AIS and return gates; not a destination photo or map",
+    "width": 1600,
+    "height": 900
+  },
+  "lake-luzerne-read-park-card": {
+    "localPath": "assets/editorial/lake-luzerne-read-park-card.webp",
+    "title": "Read Park family launch card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual identity, power, surface, parking, proof and loop checks; not a current facility view",
+    "width": 1200,
+    "height": 900
+  },
+  "life-jacket-label-decoder-hero": {
+    "localPath": "assets/editorial/life-jacket-label-decoder-hero.webp",
+    "title": "Life-jacket label reading workflow",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual approval, wearer, performance, turn, activity and carriage fields; not an official approval label",
+    "width": 1600,
+    "height": 900
+  },
+  "life-jacket-label-decoder-card": {
+    "localPath": "assets/editorial/life-jacket-label-decoder-card.webp",
+    "title": "Life-jacket label decoder card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual USCG, size, class, turn, warning and service fields; not a product or approval label",
+    "width": 1200,
+    "height": 900
   }
 }
