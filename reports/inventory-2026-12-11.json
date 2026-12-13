@@ -1,8 +1,8 @@
 {
   "date": "2026-12-11",
   "stage": "post-generation",
-  "pageCount": 571,
-  "imageCount": 704,
+  "pageCount": 577,
+  "imageCount": 716,
   "checkedFields": [
     "title",
     "slug",
@@ -14,11 +14,11 @@
     "commercial categories"
   ],
   "completeInventoryHashes": {
-    "pages": "7d251694b27197044933bd637da9e30a3022926ffdc70222c82e7eff8302ade3",
-    "titleSlugSubjectIntent": "2ba75053680401c57e3abf8d2a17a4c310b4c22d7ad571d6466af328961bcdfb",
-    "imageAssociations": "0bae94b4ab781020526c708b55b892a96d01c9a1e0123bde4772a59cf11ea238",
-    "commercialCategories": "cfdd071c6bb1288f0ee3fb951eb21ba07b6dd91ed458f9c53eb709d23c8bc998",
-    "creditedAssets": "45d1f0ec02c3003467658bcb9a07f8cb18f2cf5afab108a984c02161105071a7"
+    "pages": "b824916fc794dba8688f1bad0b9d460a70115192b8ec4c11e37e87f61d3e41a3",
+    "titleSlugSubjectIntent": "483e1be85f5aab7dc2bcb4ce935d139a5456f1415b9de28e49372fdb806c38ef",
+    "imageAssociations": "8cbdae8c4e522162a792b2913878a45d63ee3fd904b1f7c1c8a347f9b2b5439f",
+    "commercialCategories": "eb32d28de5bd689d73e545d03f7bf4389833c3c489e6316e261764a36db72ca1",
+    "creditedAssets": "88448201b61dea616cf757c5a898aa98dda5b50a3f9cb164809be133c2954b31"
   },
   "previousFourteenDays": [
     {
@@ -254,6 +254,18 @@
       "commercialCategories": []
     },
     {
+      "slug": "dock-deicer-ice-eater-circulator-sizing-mount-circuit-fit-buying-guide.html",
+      "title": "Dock De-Icers: Size, Mount, Circuit and Ice-Field Fit",
+      "heading": "Dock De-Icers and Ice-Eaters: Match the Water-Movement Job, Mount, Depth, Circuit and Open-Water Hazard Before Buying",
+      "datePublished": "2026-12-13",
+      "description": "Choose a dock de-icer by water depth, protected structure, current, mount geometry, exact model limits, GFCI circuit and open-water controls.",
+      "commercialCategories": [
+        "listed dock de-icer circulator matched by exact voltage current factory cord water depth clearance protected asset and manufacturer manual",
+        "manufacturer-approved dock de-icer mount matched to exact circulator model pipe structure angle depth and installation instructions",
+        "manufacturer-approved dock de-icer horizontal float matched to exact circulator model mooring depth orientation and installation instructions"
+      ]
+    },
+    {
       "slug": "family-boat-day-diabetes-glucose-heat-emergency-plan.html",
       "title": "Family Boat Day With Diabetes: Glucose &amp; Heat Plan",
       "heading": "Family Boat Day With Diabetes: Build a Glucose, Heat, Supply and Emergency Handoff Plan",
@@ -318,6 +330,14 @@
       "commercialCategories": []
     },
     {
+      "slug": "lake-luzerne-read-park-family-boat-launch-ten-hp-parking-guide.html",
+      "title": "Lake Luzerne Read Park Launch: 10-HP Family Plan",
+      "heading": "Lake Luzerne From Read Park: Plan a 10-HP Family Launch Around a Small Unimproved Ramp, Ten Trailer Spaces and Adirondack Clean-Drain-Dry Proof",
+      "datePublished": "2026-12-13",
+      "description": "Plan Lake Luzerne’s Read Park launch around its 10-hp limit, unimproved ramp, ten-space parking record and Adirondack AIS requirements.",
+      "commercialCategories": []
+    },
+    {
       "slug": "lake-ouachita-brady-mountain-family-boat-launch-guide.html",
       "title": "Lake Ouachita Brady Mountain Family Boat Launch Guide",
       "heading": "Lake Ouachita From Brady Mountain: A Family Launch Plan for the Ramp, Swim Beach, Weather and a Short First Loop",
@@ -354,6 +374,18 @@
       ]
     },
     {
+      "slug": "marine-raw-water-strainer-replacement-port-flow-bowl-service-clearance-guide.html",
+      "title": "Marine Raw-Water Strainer Replacement: Fit Checklist",
+      "heading": "Marine Raw-Water Strainers: Match Port Size, Flow, Bowl, Mount and Service Clearance Before Replacement",
+      "datePublished": "2026-12-12",
+      "description": "Choose a replacement marine raw-water strainer by documented system duty, port standard, flow direction, capacity, materials, mount, basket and service clearance.",
+      "commercialCategories": [
+        "complete marine raw-water intake strainer matched by served equipment port size thread standard flow direction capacity materials mount basket and service clearance",
+        "marine raw-water strainer replacement basket matched to exact manufacturer model size material mesh and revision",
+        "marine raw-water strainer gasket and O-ring service kit matched to exact manufacturer model size and revision"
+      ]
+    },
+    {
       "slug": "marine-vinyl-boat-seat-repair-tape-compound-upholstery-guide.html",
       "title": "Marine Vinyl Boat-Seat Repair: Tape, Compound or Pro?",
       "heading": "Marine Vinyl Boat-Seat Repairs: Match the Damage, Backing, Flex, Color and Cure Before Choosing Tape, Compound or Upholstery Work",
@@ -364,6 +396,14 @@
         "color-mixing vinyl repair kit for a small cosmetic marine-seat defect with documented material preparation grain and cure instructions",
         "flexible vinyl repair adhesive or filler system for compatible marine upholstery with explicit backing preparation temperature and cure documentation"
       ]
+    },
+    {
+      "slug": "national-museum-great-lakes-family-shore-day-seasonal-ship-plan.html",
+      "title": "National Museum of the Great Lakes: Family Shore Plan",
+      "heading": "National Museum of the Great Lakes: Build a 90-Minute Family Shore Day, Then Add the Ships Only in Season",
+      "datePublished": "2026-12-12",
+      "description": "Plan a family visit to Toledo’s National Museum of the Great Lakes using official hours, seasonal ship boarding, accessibility, sensory and parking information.",
+      "commercialCategories": []
     },
     {
       "slug": "pine-lake-hand-launch-family-paddling-guide.html",
@@ -414,6 +454,14 @@
       "commercialCategories": []
     },
     {
+      "slug": "recreational-boating-accident-report-decision-deadline-evidence-guide.html",
+      "title": "Boating Accident Report: Thresholds, Deadlines, Record",
+      "heading": "After a Recreational Boating Accident: Decide Who Must Report, Which Form, Deadline and Evidence—Without Guessing",
+      "datePublished": "2026-12-12",
+      "description": "Use federal Coast Guard thresholds and the state reporting authority to separate emergency response, accident reports, insurer notice and evidence preservation.",
+      "commercialCategories": []
+    },
+    {
       "slug": "selling-used-boat-owner-handoff-title-manuals-keys-defects-guide.html",
       "title": "Selling a Used Boat: Owner Handoff Packet Guide",
       "heading": "Selling a Used Boat: Build the Owner Handoff Packet Before Money, Keys and the Boat Change Hands",
@@ -451,6 +499,14 @@
       "heading": "Two Family Boats, One Rendezvous Plan: What to Do When Weather, Delay or Lost Contact Splits the Day",
       "datePublished": "2026-11-28",
       "description": "Build a two-boat family rendezvous plan with separate float plans, time gates, lawful radio practice, a lost-contact matrix and independent authority to turn.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "uscg-life-jacket-label-performance-level-type-turn-ability-activity-guide.html",
+      "title": "USCG Life-Jacket Labels: Level, Type and Activity Decoder",
+      "heading": "Read a U.S. Coast Guard Life-Jacket Label: Approval, Performance Level or Type, Turn Ability, Activity Limits, Size and Wear-to-Count Rules",
+      "datePublished": "2026-12-13",
+      "description": "Decode a USCG-approved life-jacket label: verify approval, wearer size, performance class, turn ability, activity limits and wear-to-count conditions.",
       "commercialCategories": []
     },
     {
