@@ -1,5 +1,15 @@
 # Authority opportunities
 
+## 2026-12-14 — cross-state credential record and three reciprocal clusters
+
+No outreach was sent. Today’s main citation-ready authority asset is a fourteen-field boater-education reciprocity evidence record that separates course approval from host-state operator eligibility. The wind-meter page adds a twelve-field observation record, the Lake Jocassee page adds a twelve-gate local launch record, and six established pages now link reciprocally into the three new clusters.
+
+| Target | Contact route | Asset match | Honest pitch angle | Status |
+|---|---|---|---|---|
+| National Association of State Boating Law Administrators | https://www.nasbla.org/about-nasbla/contact-us | `boater-education-card-state-reciprocity-travel-record.html` | Invite correction of the record’s reciprocity, course-approval and state-contact boundaries while keeping state agencies as the final trip-specific source. | Qualified association-resource opportunity; not contacted |
+| Devils Fork State Park | https://southcarolinaparks.com/devils-fork/contact | `lake-jocassee-devils-fork-state-park-family-boat-launch-guide.html` | Invite correction of durable ramp, parking, docking and gate facts while directing current-condition questions to park staff. | Qualified local-resource opportunity; not contacted |
+| NOAA/NWS Marine Weather Services | https://www.weather.gov/marine/feedback | `handheld-anemometer-wind-meter-boating-range-response-mount-buying-guide.html` | Invite correction of sampling and official-observation context without implying a handheld reading replaces forecasts or warnings. | Qualified government-resource opportunity; not contacted |
+
 ## 2026-12-13 — life-jacket label decoder and three reciprocal clusters
 
 No outreach was sent. Today’s main citation-ready authority asset is an eight-field USCG life-jacket label decoder separating approval, wearer, performance, turn ability, activity limits, wear-to-count conditions and serviceability. The de-icer page adds a fourteen-field waterfront system-fit record, the Lake Luzerne page adds a ten-gate local launch record, and six established pages now link reciprocally into the three new clusters.

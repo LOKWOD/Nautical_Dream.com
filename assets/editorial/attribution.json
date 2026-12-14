@@ -8848,5 +8848,83 @@
     "query": "Conceptual USCG, size, class, turn, warning and service fields; not a product or approval label",
     "width": 1200,
     "height": 900
+  },
+  "handheld-wind-meter-fit-hero": {
+    "localPath": "assets/editorial/handheld-wind-meter-fit-hero.webp",
+    "title": "Handheld wind-meter fit board",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual job, range, averaging, exposure, mount and forecast checks; not a product or forecast",
+    "width": 1600,
+    "height": 900
+  },
+  "handheld-wind-meter-fit-card": {
+    "localPath": "assets/editorial/handheld-wind-meter-fit-card.webp",
+    "title": "Handheld wind-meter fit card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual decision, range, sample, airflow, status and cross-check fields; not a product image",
+    "width": 1200,
+    "height": 900
+  },
+  "lake-jocassee-devils-fork-hero": {
+    "localPath": "assets/editorial/lake-jocassee-devils-fork-hero.webp",
+    "title": "Lake Jocassee Devils Fork launch workflow",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual ramps, hours, admission, parking, water and return gates; not a destination photo or map",
+    "width": 1600,
+    "height": 900
+  },
+  "lake-jocassee-devils-fork-card": {
+    "localPath": "assets/editorial/lake-jocassee-devils-fork-card.webp",
+    "title": "Devils Fork family launch card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual site, ramp, gate, trailer, water level and loop checks; not a current facility view",
+    "width": 1200,
+    "height": 900
+  },
+  "boater-education-reciprocity-hero": {
+    "localPath": "assets/editorial/boater-education-reciprocity-hero.webp",
+    "title": "Boater education cross-state record",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual operator, credential, state, vessel, activity and agency fields; not an official credential",
+    "width": 1600,
+    "height": 900
+  },
+  "boater-education-reciprocity-card": {
+    "localPath": "assets/editorial/boater-education-reciprocity-card.webp",
+    "title": "Boater education reciprocity card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual person, course, host, power, rental and proof fields; not a state card",
+    "width": 1200,
+    "height": 900
   }
 }

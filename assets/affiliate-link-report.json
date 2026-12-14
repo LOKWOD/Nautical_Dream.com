@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-13T16:58:30.215Z",
+  "generatedAt": "2026-12-14T17:06:06.956Z",
   "amazonConfigured": true,
   "amazonAssociateTag": "nauticaldr087-20",
   "totals": {
-    "eligiblePages": 353,
-    "commercialLinks": 567,
-    "activeAffiliateLinks": 567,
+    "eligiblePages": 355,
+    "commercialLinks": 570,
+    "activeAffiliateLinks": 570,
     "directAffiliateLinks": 0,
-    "amazonAffiliateLinks": 567,
+    "amazonAffiliateLinks": 570,
     "fallbackLinks": 0,
-    "changedPages": 1
+    "changedPages": 180
   },
   "links": [
     {
@@ -4507,6 +4507,39 @@
       "visibleText": "Check current price",
       "originalUrl": "https://www.crcindustries.com/crc-marine/",
       "destinationUrl": "https://www.amazon.com/s?k=CRC+Marine+Battery+Terminal+Protector&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "handheld-anemometer-wind-meter-boating-range-response-mount-buying-guide.html",
+      "key": "handheld-anemometer-wind-meter-boating-range-response-mount-buying-guide.html::handheld-mechanical-wind-meter-with-published-range-resolution-orientation-and-reading-ins",
+      "product": "handheld mechanical wind meter with published range resolution orientation and reading instructions",
+      "visibleText": "Compare handheld mechanical wind meters by documented range and method",
+      "originalUrl": "https://www.amazon.com/s?k=handheld+mechanical+wind+meter+anemometer+published+range+instructions",
+      "destinationUrl": "https://www.amazon.com/s?k=handheld+mechanical+wind+meter+with+published+range+resolution+orientation+and+reading+instructions&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "handheld-anemometer-wind-meter-boating-range-response-mount-buying-guide.html",
+      "key": "handheld-anemometer-wind-meter-boating-range-response-mount-buying-guide.html::handheld-digital-anemometer-with-published-range-accuracy-averaging-method-water-resistanc",
+      "product": "handheld digital anemometer with published range accuracy averaging method water resistance and replaceable impeller support",
+      "visibleText": "Compare digital handheld anemometers with documented averaging",
+      "originalUrl": "https://www.amazon.com/s?k=handheld+digital+anemometer+average+wind+waterproof+replaceable+impeller",
+      "destinationUrl": "https://www.amazon.com/s?k=handheld+digital+anemometer+with+published+range+accuracy+averaging+method+water+resistance+and+replaceable+impeller+support&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "handheld-anemometer-wind-meter-boating-range-response-mount-buying-guide.html",
+      "key": "handheld-anemometer-wind-meter-boating-range-response-mount-buying-guide.html::multi-sensor-handheld-weather-meter-with-published-wind-range-logging-interval-direction-m",
+      "product": "multi-sensor handheld weather meter with published wind range logging interval direction method vane mount and user manual",
+      "visibleText": "Compare multi-sensor weather meters and vane mounts",
+      "originalUrl": "https://www.amazon.com/s?k=handheld+weather+meter+wind+direction+data+logging+vane+mount+manual",
+      "destinationUrl": "https://www.amazon.com/s?k=multi-sensor+handheld+weather+meter+with+published+wind+range+logging+interval+direction+method+vane+mount+and+user+manual&tag=nauticaldr087-20",
       "retailer": "Amazon",
       "active": true,
       "source": "amazon-search"
