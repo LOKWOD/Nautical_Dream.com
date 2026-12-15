@@ -1,5 +1,6 @@
 export const catalog = {
   destinations: [
+    ["lake-norman-blythe-landing-family-boat-launch-guide.html", "Lake Norman From Blythe Landing: Six Ramps, 218 Trailer Spaces and a No-Wake First Loop for Families"],
     ["lake-jocassee-devils-fork-state-park-family-boat-launch-guide.html", "Lake Jocassee From Devils Fork State Park: Four Ramps, Trailer-Only Parking Windows and a Short Family Proof Loop"],
     ["lake-luzerne-read-park-family-boat-launch-ten-hp-parking-guide.html", "Lake Luzerne From Read Park: Plan a 10-HP Family Launch Around a Small Unimproved Ramp, Ten Trailer Spaces and Adirondack Clean-Drain-Dry Proof"],
     ["national-museum-great-lakes-family-shore-day-seasonal-ship-plan.html", "National Museum of the Great Lakes: Build a 90-Minute Family Shore Day, Then Add the Ships Only in Season"],
@@ -104,6 +105,7 @@ export const catalog = {
     ["erie-canal-guide.html", "Erie Canal Boating Guide"],
   ],
   guides: [
+    ["boat-washdown-pump-flow-pressure-inlet-current-duty-cycle-fit-guide.html", "Boat Washdown Pumps: Match Flow, Pressure, Inlet, Current, Duty Cycle and Plumbing Before Buying"],
     ["handheld-anemometer-wind-meter-boating-range-response-mount-buying-guide.html", "Handheld Wind Meters for Boating: Match the Measurement Job, Range, Response, Exposure and Mount Before Buying"],
     ["dock-deicer-ice-eater-circulator-sizing-mount-circuit-fit-buying-guide.html", "Dock De-Icers and Ice-Eaters: Match the Water-Movement Job, Mount, Depth, Circuit and Open-Water Hazard Before Buying"],
     ["marine-raw-water-strainer-replacement-port-flow-bowl-service-clearance-guide.html", "Marine Raw-Water Strainers: Match Port Size, Flow, Bowl, Mount and Service Clearance Before Replacement"],
@@ -208,6 +210,7 @@ export const catalog = {
     ["best-life-jackets.html", "Best Life Jackets for Boating"],
   ],
   journal: [
+    ["choosing-marine-service-technician-credential-scope-verification-guide.html", "Choosing a Marine Service Technician: Verify the Person, Credential, System Scope and Authorization Before Work Starts"],
     ["boater-education-card-state-reciprocity-travel-record.html", "Taking a Boater Education Card Across State Lines: Build a Reciprocity, Operator, Vessel and Rental Evidence Record"],
     ["uscg-life-jacket-label-performance-level-type-turn-ability-activity-guide.html", "Read a U.S. Coast Guard Life-Jacket Label: Approval, Performance Level or Type, Turn Ability, Activity Limits, Size and Wear-to-Count Rules"],
     ["recreational-boating-accident-report-decision-deadline-evidence-guide.html", "After a Recreational Boating Accident: Decide Who Must Report, Which Form, Deadline and Evidence—Without Guessing"],

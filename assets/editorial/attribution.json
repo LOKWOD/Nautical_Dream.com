@@ -8926,5 +8926,83 @@
     "query": "Conceptual person, course, host, power, rental and proof fields; not a state card",
     "width": 1200,
     "height": 900
+  },
+  "washdown-pump-system-fit-hero": {
+    "localPath": "assets/editorial/washdown-pump-system-fit-hero.webp",
+    "title": "Washdown pump system fit board",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual job, flow, pressure, inlet, current and duty-cycle checks; not a product or wiring diagram",
+    "width": 1600,
+    "height": 900
+  },
+  "washdown-pump-system-fit-card": {
+    "localPath": "assets/editorial/washdown-pump-system-fit-card.webp",
+    "title": "Washdown pump system fit card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual job, water supply, circuit, ports, nozzle and acceptance fields; not a product image",
+    "width": 1200,
+    "height": 900
+  },
+  "lake-norman-blythe-landing-hero": {
+    "localPath": "assets/editorial/lake-norman-blythe-landing-hero.webp",
+    "title": "Lake Norman Blythe Landing launch workflow",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual ramps, trailer spaces, fee, no-wake, lake-level and return gates; not a destination photo or map",
+    "width": 1600,
+    "height": 900
+  },
+  "lake-norman-blythe-landing-card": {
+    "localPath": "assets/editorial/lake-norman-blythe-landing-card.webp",
+    "title": "Blythe Landing family launch card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual site, ramp, trailer, rule, level and loop checks; not a current facility view",
+    "width": 1200,
+    "height": 900
+  },
+  "marine-technician-verification-hero": {
+    "localPath": "assets/editorial/marine-technician-verification-hero.webp",
+    "title": "Marine technician verification record",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual person, credential, specialty, model, scope and acceptance fields; not a certification seal",
+    "width": 1600,
+    "height": 900
+  },
+  "marine-technician-verification-card": {
+    "localPath": "assets/editorial/marine-technician-verification-card.webp",
+    "title": "Marine technician verification card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual person, status, system, authorization, change and records fields; not a directory listing",
+    "width": 1200,
+    "height": 900
   }
 }

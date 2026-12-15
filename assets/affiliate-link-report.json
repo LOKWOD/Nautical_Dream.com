@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-14T17:06:06.956Z",
+  "generatedAt": "2026-12-15T16:32:01.827Z",
   "amazonConfigured": true,
   "amazonAssociateTag": "nauticaldr087-20",
   "totals": {
-    "eligiblePages": 355,
-    "commercialLinks": 570,
-    "activeAffiliateLinks": 570,
+    "eligiblePages": 358,
+    "commercialLinks": 573,
+    "activeAffiliateLinks": 573,
     "directAffiliateLinks": 0,
-    "amazonAffiliateLinks": 570,
+    "amazonAffiliateLinks": 573,
     "fallbackLinks": 0,
-    "changedPages": 180
+    "changedPages": 181
   },
   "links": [
     {
@@ -3836,6 +3836,39 @@
       "visibleText": "Compare reinforced marine washdown-hose categories",
       "originalUrl": "https://www.amazon.com/s?k=reinforced+marine+washdown+hose+nozzle",
       "destinationUrl": "https://www.amazon.com/s?k=reinforced+marine+washdown+hoses+and+nozzles&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-washdown-pump-flow-pressure-inlet-current-duty-cycle-fit-guide.html",
+      "key": "boat-washdown-pump-flow-pressure-inlet-current-duty-cycle-fit-guide.html::complete-marine-washdown-pump-kit-with-published-voltage-flow-pressure-current-duty-cycle-",
+      "product": "complete marine washdown pump kit with published voltage flow pressure current duty cycle strainer hose fittings and installation manual",
+      "visibleText": "Compare complete marine washdown-pump kits by documented system fit",
+      "originalUrl": "https://www.amazon.com/s?k=marine+washdown+pump+kit+published+flow+pressure+current+strainer+hose+manual",
+      "destinationUrl": "https://www.amazon.com/s?k=complete+marine+washdown+pump+kit+with+published+voltage+flow+pressure+current+duty+cycle+strainer+hose+fittings+and+installation+manual&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-washdown-pump-flow-pressure-inlet-current-duty-cycle-fit-guide.html",
+      "key": "boat-washdown-pump-flow-pressure-inlet-current-duty-cycle-fit-guide.html::marine-washdown-replacement-pump-matched-by-exact-model-voltage-flow-pressure-current-duty",
+      "product": "marine washdown replacement pump matched by exact model voltage flow pressure current duty cycle port size and manufacturer manual",
+      "visibleText": "Compare model-documented marine washdown replacement pumps",
+      "originalUrl": "https://www.amazon.com/s?k=marine+washdown+pump+12v+published+gpm+psi+amps+duty+cycle+manual",
+      "destinationUrl": "https://www.amazon.com/s?k=marine+washdown+replacement+pump+matched+by+exact+model+voltage+flow+pressure+current+duty+cycle+port+size+and+manufacturer+manual&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-washdown-pump-flow-pressure-inlet-current-duty-cycle-fit-guide.html",
+      "key": "boat-washdown-pump-flow-pressure-inlet-current-duty-cycle-fit-guide.html::serviceable-marine-washdown-pump-inlet-strainer-and-hose-components-matched-by-exact-port-",
+      "product": "serviceable marine washdown pump inlet strainer and hose components matched by exact port size flow direction pressure rating and manufacturer instructions",
+      "visibleText": "Compare serviceable washdown strainers and hose components by exact port fit",
+      "originalUrl": "https://www.amazon.com/s?k=marine+washdown+pump+strainer+hose+exact+port+flow+service+manual",
+      "destinationUrl": "https://www.amazon.com/s?k=serviceable+marine+washdown+pump+inlet+strainer+and+hose+components+matched+by+exact+port+size+flow+direction+pressure+rating+and+manufacturer+instructions&tag=nauticaldr087-20",
       "retailer": "Amazon",
       "active": true,
       "source": "amazon-search"

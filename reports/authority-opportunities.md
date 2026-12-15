@@ -1,5 +1,15 @@
 # Authority opportunities
 
+## 2026-12-15 — technician-verification authority asset and three reciprocal clusters
+
+No outreach was sent. Today’s main citation-ready authority asset is a fifteen-field marine-technician verification record that separates named-person credential status, specialty, manufacturer authorization, written scope, change control and acceptance evidence. The washdown page adds a sixteen-field system-fit record, the Blythe Landing page adds a fourteen-gate local launch record, and six established pages now link reciprocally into the three new clusters.
+
+| Target | Contact route | Asset match | Honest pitch angle | Status |
+|---|---|---|---|---|
+| American Boat & Yacht Council | https://abycinc.org/contact/ | `choosing-marine-service-technician-credential-scope-verification-guide.html` | Invite correction of how the record describes Technician experience, specialty scope and directory verification without implying certification covers every job. | Qualified standards-association opportunity; not contacted |
+| Mecklenburg County Park and Recreation | https://parkandrec.mecknc.gov/Contact | `lake-norman-blythe-landing-family-boat-launch-guide.html` | Invite correction of durable ramp, trailer-parking, fee and rental-company facts while directing current-condition questions to the county. | Qualified local-resource opportunity; not contacted |
+| Jabsco/Xylem Marine | https://www.xylem.com/en-us/support/contact-us/ | `boat-washdown-pump-flow-pressure-inlet-current-duty-cycle-fit-guide.html` | Invite correction of the category record’s flow, pressure, current, duty-cycle and manual-fit boundaries without requesting product endorsement. | Qualified manufacturer-resource opportunity; not contacted |
+
 ## 2026-12-14 — cross-state credential record and three reciprocal clusters
 
 No outreach was sent. Today’s main citation-ready authority asset is a fourteen-field boater-education reciprocity evidence record that separates course approval from host-state operator eligibility. The wind-meter page adds a twelve-field observation record, the Lake Jocassee page adds a twelve-gate local launch record, and six established pages now link reciprocally into the three new clusters.
