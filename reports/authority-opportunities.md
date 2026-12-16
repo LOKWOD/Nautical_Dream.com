@@ -1,5 +1,15 @@
 # Authority opportunities
 
+## 2026-12-16 — Rule 6 decision card and three reciprocal clusters
+
+No outreach was sent. Today’s main citation-ready authority asset is a twelve-field Navigation Rule 6 safe-speed decision card that preserves the Coast Guard factors without inventing a universal speed, distance or score. The gauge guide adds a sixteen-field fit record, the Lake St. Clair page adds a fourteen-gate launch record, and six established pages now link reciprocally into the three new clusters.
+
+| Target | Contact route | Asset match | Honest pitch angle | Status |
+|---|---|---|---|---|
+| U.S. Coast Guard Navigation Center | https://www.navcen.uscg.gov/contact-us | `recreational-boat-safe-speed-navigation-rule-six-decision-card.html` | Invite correction of the decision card’s translation of Rule 6 factors without asking for endorsement or treating the card as official rule text. | Qualified federal-resource opportunity; not contacted |
+| Huron-Clinton Metroparks | https://www.metroparks.com/contact-us/ | `lake-st-clair-metropark-family-boat-launch-guide.html` | Invite correction of durable eight-ramp, pass and Black Creek access facts while directing live-condition questions to the park. | Qualified local-resource opportunity; not contacted |
+| Faria Beede Instruments | https://fariabeede.com/contact.php | `boat-dash-gauge-sender-signal-voltage-cutout-alarm-fit-guide.html` | Invite correction of the category guide’s sender-range and system-fit boundaries without requesting product endorsement. | Qualified manufacturer-resource opportunity; not contacted |
+
 ## 2026-12-15 — technician-verification authority asset and three reciprocal clusters
 
 No outreach was sent. Today’s main citation-ready authority asset is a fifteen-field marine-technician verification record that separates named-person credential status, specialty, manufacturer authorization, written scope, change control and acceptance evidence. The washdown page adds a sixteen-field system-fit record, the Blythe Landing page adds a fourteen-gate local launch record, and six established pages now link reciprocally into the three new clusters.

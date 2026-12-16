@@ -9004,5 +9004,83 @@
     "query": "Conceptual person, status, system, authorization, change and records fields; not a directory listing",
     "width": 1200,
     "height": 900
+  },
+  "boat-dash-gauge-fit-hero": {
+    "localPath": "assets/editorial/boat-dash-gauge-fit-hero.webp",
+    "title": "Boat dash gauge system-fit board",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual function, signal, sender, voltage, cutout and alarm checks; not a product or wiring diagram",
+    "width": 1600,
+    "height": 900
+  },
+  "boat-dash-gauge-fit-card": {
+    "localPath": "assets/editorial/boat-dash-gauge-fit-card.webp",
+    "title": "Boat dash gauge system-fit card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual function, source, range, supply, panel and acceptance fields; not a product image",
+    "width": 1200,
+    "height": 900
+  },
+  "lake-st-clair-metropark-launch-hero": {
+    "localPath": "assets/editorial/lake-st-clair-metropark-launch-hero.webp",
+    "title": "Lake St. Clair Metropark launch workflow",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual park, pass, ramp, creek, forecast and return gates; not a destination photo or map",
+    "width": 1600,
+    "height": 900
+  },
+  "lake-st-clair-metropark-launch-card": {
+    "localPath": "assets/editorial/lake-st-clair-metropark-launch-card.webp",
+    "title": "Lake St. Clair Metropark family launch card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual facility, pass, ramp, creek, weather and loop checks; not a current facility view",
+    "width": 1200,
+    "height": 900
+  },
+  "safe-speed-rule-six-card-hero": {
+    "localPath": "assets/editorial/safe-speed-rule-six-card-hero.webp",
+    "title": "Navigation Rule 6 safe-speed decision board",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual visibility, traffic, handling, lights, weather and hazard checks; not official rule text or a radar image",
+    "width": 1600,
+    "height": 900
+  },
+  "safe-speed-rule-six-card-card": {
+    "localPath": "assets/editorial/safe-speed-rule-six-card-card.webp",
+    "title": "Navigation Rule 6 safe-speed decision card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual visibility, traffic, stopping, water, radar and recheck fields; not a speed-limit sign",
+    "width": 1200,
+    "height": 900
   }
 }

@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-15T16:32:01.827Z",
+  "generatedAt": "2026-12-16T16:55:38.183Z",
   "amazonConfigured": true,
   "amazonAssociateTag": "nauticaldr087-20",
   "totals": {
-    "eligiblePages": 358,
-    "commercialLinks": 573,
-    "activeAffiliateLinks": 573,
+    "eligiblePages": 360,
+    "commercialLinks": 576,
+    "activeAffiliateLinks": 576,
     "directAffiliateLinks": 0,
-    "amazonAffiliateLinks": 573,
+    "amazonAffiliateLinks": 576,
     "fallbackLinks": 0,
-    "changedPages": 181
+    "changedPages": 1
   },
   "links": [
     {
@@ -1350,6 +1350,39 @@
       "visibleText": "Compare clamp-on marine cup holders by exact rail profile, diameter range, orientation, container range and retention method",
       "originalUrl": "https://www.amazon.com/s?k=clamp+on+marine+cup+holder+rail+diameter+range",
       "destinationUrl": "https://www.amazon.com/s?k=clamp+on+marine+cup+holder+matched+to+exact+rail+profile+diameter+and+orientation+limits&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-dash-gauge-sender-signal-voltage-cutout-alarm-fit-guide.html",
+      "key": "boat-dash-gauge-sender-signal-voltage-cutout-alarm-fit-guide.html::analog-marine-instrument-gauge-matched-by-exact-signal-source-sender-range-voltage-cutout-",
+      "product": "analog marine instrument gauge matched by exact signal source sender range voltage cutout terminals and manufacturer manual",
+      "visibleText": "Compare analog marine instrument gauges by documented system fit",
+      "originalUrl": "https://www.amazon.com/s?k=analog+marine+instrument+gauge+sender+range+voltage+manual",
+      "destinationUrl": "https://www.amazon.com/s?k=analog+marine+instrument+gauge+matched+by+exact+signal+source+sender+range+voltage+cutout+terminals+and+manufacturer+manual&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-dash-gauge-sender-signal-voltage-cutout-alarm-fit-guide.html",
+      "key": "boat-dash-gauge-sender-signal-voltage-cutout-alarm-fit-guide.html::marine-multifunction-engine-display-matched-by-exact-engine-network-protocol-gateway-messa",
+      "product": "marine multifunction engine display matched by exact engine network protocol gateway messages voltage and manufacturer manual",
+      "visibleText": "Compare marine multifunction engine displays by protocol and gateway fit",
+      "originalUrl": "https://www.amazon.com/s?k=marine+multifunction+engine+display+network+gateway+manual",
+      "destinationUrl": "https://www.amazon.com/s?k=marine+multifunction+engine+display+matched+by+exact+engine+network+protocol+gateway+messages+voltage+and+manufacturer+manual&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-dash-gauge-sender-signal-voltage-cutout-alarm-fit-guide.html",
+      "key": "boat-dash-gauge-sender-signal-voltage-cutout-alarm-fit-guide.html::marine-gauge-sender-matched-by-exact-resistance-or-pressure-curve-geometry-thread-material",
+      "product": "marine gauge sender matched by exact resistance or pressure curve geometry thread material installation and manufacturer manual",
+      "visibleText": "Compare marine gauge senders by exact range and installation fit",
+      "originalUrl": "https://www.amazon.com/s?k=marine+fuel+trim+temperature+sender+exact+range+thread+manual",
+      "destinationUrl": "https://www.amazon.com/s?k=marine+gauge+sender+matched+by+exact+resistance+or+pressure+curve+geometry+thread+material+installation+and+manufacturer+manual&tag=nauticaldr087-20",
       "retailer": "Amazon",
       "active": true,
       "source": "amazon-search"
