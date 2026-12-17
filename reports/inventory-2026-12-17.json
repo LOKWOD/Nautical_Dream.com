@@ -1,0 +1,514 @@
+{
+  "date": "2026-12-17",
+  "stage": "post-generation",
+  "pageCount": 589,
+  "imageCount": 740,
+  "checkedFields": [
+    "title",
+    "slug",
+    "h1 subject",
+    "description/search intent",
+    "datePublished",
+    "section angles",
+    "image src/alt associations",
+    "commercial categories"
+  ],
+  "completeInventoryHashes": {
+    "pages": "55179208c646213b6d8b639fda8e37c7271bff7819683e3b46b2b92164f3931c",
+    "titleSlugSubjectIntent": "156b996983f6b76bfdcf134f865df06ae3a5cee4b584df7990b8436480e393f0",
+    "imageAssociations": "fd3c53f7026f86fa4d62552f5dfc611a931d743e6c9f7e7c6f9020907ee23cae",
+    "commercialCategories": "4ec3f6cf689af78c90be173efc65b15103aebf6a49062d601ed171177f8166d7",
+    "creditedAssets": "d1bf32f9e4920ce18da43d8f0d60b25eb41e49909188f3516affd4924a9cecd2"
+  },
+  "previousFourteenDays": [
+    {
+      "slug": "boat-anchor-bow-roller-anchor-geometry-mount-fit-guide.html",
+      "title": "Boat Anchor Bow Rollers: Geometry, Mount &amp; Rode Fit",
+      "heading": "Boat Anchor Bow Rollers: Match Anchor Geometry, Rode Lead, Pivot, Mount and Stowage Before Buying",
+      "datePublished": "2026-12-04",
+      "description": "Choose a boat anchor bow roller by the exact anchor geometry, rode and windlass lead, roller travel, bow clearance, mounting structure and independent underway.",
+      "commercialCategories": [
+        "fixed marine anchor bow-roller assembly with published dimensions exact anchor compatibility mounting footprint roller specification and installation instructions",
+        "hinged self-launching marine anchor bow roller with published anchor compatibility pivot geometry dimensions mounting footprint locking and installation instructions",
+        "extendable or pulpit-style marine anchor bow-roller system with published dimensions exact anchor fit mounting structure restraint and installation instructions"
+      ]
+    },
+    {
+      "slug": "boat-dash-gauge-sender-signal-voltage-cutout-alarm-fit-guide.html",
+      "title": "Boat Dash Gauges: Sender, Signal &amp; Cutout Fit Guide",
+      "heading": "Boat Dash Gauge Replacement: Match the Sender, Signal, Voltage, Cutout and Alarm Function Before You Buy",
+      "datePublished": "2026-12-16",
+      "description": "Replace a boat dash gauge by recording its signal source, sender range, engine protocol, voltage, cutout, clearance, alarm role and acceptance test before purchase.",
+      "commercialCategories": [
+        "analog marine instrument gauge matched by exact signal source sender range voltage cutout terminals and manufacturer manual",
+        "marine multifunction engine display matched by exact engine network protocol gateway messages voltage and manufacturer manual",
+        "marine gauge sender matched by exact resistance or pressure curve geometry thread material installation and manufacturer manual"
+      ]
+    },
+    {
+      "slug": "boat-engine-compartment-blower-duct-hose-airflow-replacement-guide.html",
+      "title": "Boat Blower &amp; Duct Replacement: Airflow, Hose and Fit",
+      "heading": "Boat Engine-Compartment Blowers and Duct Hose: Match Airflow, Diameter, Route and Ignition Protection Before Replacement",
+      "datePublished": "2026-12-11",
+      "description": "Replace a boat engine-compartment blower or duct only after identifying the regulated system, rated airflow, voltage, hose diameter, route, pickup and discharge.",
+      "commercialCategories": [
+        "model-matched ignition-protected marine engine-compartment exhaust blower with published voltage airflow current duty cycle duct size and installation manual",
+        "marine engine-compartment ventilation duct hose matched by exact inside diameter material temperature bend radius length and blower manufacturer instructions",
+        "marine ventilation duct support saddle and corrosion-resistant clamp hardware matched to exact hose diameter location and manufacturer installation instructions"
+      ]
+    },
+    {
+      "slug": "boat-hatch-gasket-seal-profile-compression-replacement-guide.html",
+      "title": "Boat Hatch Gasket Replacement: Profile &amp; Compression Fit",
+      "heading": "Boat Hatch Gasket Replacement: Identify the Hatch, Seal Profile, Compression and Joint Before Buying",
+      "datePublished": "2026-12-10",
+      "description": "Choose a boat hatch gasket by exact hatch identity, production era, seal profile, channel, joint, compression and maker instructions.",
+      "commercialCategories": [
+        "model-matched marine boat hatch replacement seal kit identified by exact manufacturer family and size",
+        "exact-size marine hatch acrylic and seal assembly matched by manufacturer model production era and part number",
+        "marine hatch bulk gasket matched by exact manufacturer profile part number channel joint and installation instructions"
+      ]
+    },
+    {
+      "slug": "boat-keys-spare-key-code-fob-cutoff-lanyard-custody-guide.html",
+      "title": "Boat Keys &amp; Spares: Code, Fob and Cutoff-Link Custody",
+      "heading": "Boat Keys and Spares: Build a Key-Code, Fob, Lock and Engine-Cutoff-Link Custody Plan",
+      "datePublished": "2026-12-04",
+      "description": "Create a boat-key register for ignition keys, key codes, electronic fobs, cabin and trailer locks, engine-cutoff links, spare custody, loss response and owner.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "boat-livewell-aerator-pump-flow-inlet-discharge-cartridge-fit-guide.html",
+      "title": "Boat Livewell Pumps: Flow, Inlet &amp; Cartridge Fit Guide",
+      "heading": "Boat Livewell and Aerator Pumps: Match Flow, Inlet, Discharge, Voltage and Cartridge Before Replacement",
+      "datePublished": "2026-12-08",
+      "description": "Replace a boat livewell or baitwell pump only after identifying the exact pump family, open-flow rating, inlet style, hose size, voltage, fuse, mounting and.",
+      "commercialCategories": [
+        "marine livewell fill pump with exact manufacturer model open-flow rating inlet style thread discharge hose size voltage fuse and installation manual",
+        "livewell pump replacement motor cartridge matched by exact manufacturer part number pump model generation voltage and locking instructions",
+        "marine livewell pump strainer hose and clamp service hardware matched to exact pump inlet discharge hose specification and boat manufacturer instructions"
+      ]
+    },
+    {
+      "slug": "boat-rub-rail-replacement-profile-insert-length-fit-guide.html",
+      "title": "Boat Rub Rail Replacement: Profile, Insert &amp; Length Fit",
+      "heading": "Boat Rub Rail Replacement: Match the Profile, Insert, Length, Corners and Fastening System Before Buying",
+      "datePublished": "2026-12-09",
+      "description": "Choose a replacement boat rub rail by the original profile, insert, hull-deck joint, total run, corner radius, fastening plan and exact installation instructions.",
+      "commercialCategories": [
+        "flexible marine boat rub-rail kit with published profile insert end caps length and installation instructions",
+        "semi-rigid or rigid marine boat rub-rail system with published profile insert bend limits fasteners and installation instructions",
+        "marine boat rub-rail insert end-cap and splice hardware matched by exact profile family and manufacturer part number"
+      ]
+    },
+    {
+      "slug": "boat-swim-clear-engine-restart-passenger-headcount-card.html",
+      "title": "Boat Swim-Clear Engine Restart &amp; Passenger Headcount Card",
+      "heading": "Before the Engine Restarts: Build a Swim-Clear, Ladder-Up and Passenger-Accounted Card",
+      "datePublished": "2026-12-09",
+      "description": "Use a two-state boat swim-clear card to control engine-key custody, passenger headcount, ladder and platform status, water checks and propulsion restart.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "boat-trailer-hand-winch-capacity-gear-ratio-mount-fit-guide.html",
+      "title": "Boat-Trailer Hand Winches: Capacity, Ratio &amp; Mount Fit",
+      "heading": "Boat-Trailer Hand Winches: Match Pulling Capacity, Gear Ratio, Drum, Strap and Mount Before Buying",
+      "datePublished": "2026-12-03",
+      "description": "Choose a manual boat-trailer winch by the trailer maker’s pulling basis, ramp and bunk resistance, gear ratio, drum, strap, handle, mount and operating instructions.",
+      "commercialCategories": [
+        "manual single-speed marine boat-trailer winch with published pulling capacity gear ratio strap drum mounting pattern and installation instructions",
+        "manual two-speed marine boat-trailer winch with published pulling capacity high and low gear ratios strap drum mounting pattern and instructions",
+        "enclosed corrosion-resistant manual marine boat-trailer winch with published capacity ratio strap mounting dimensions service and installation manual"
+      ]
+    },
+    {
+      "slug": "boat-trailer-leaf-spring-equalizer-shackle-fit-inspection-guide.html",
+      "title": "Boat-Trailer Leaf Springs: Fit, Equalizer &amp; Shackle Guide",
+      "heading": "Boat-Trailer Leaf Springs: Match Capacity, Length, Arch, Equalizer, Shackles and Axle Position Before Replacement",
+      "datePublished": "2026-12-06",
+      "description": "Choose boat-trailer leaf springs by axle rating, spring geometry, hanger spacing, equalizer, shackles, bushings, U-bolts and ride height.",
+      "commercialCategories": [
+        "matched boat-trailer double-eye leaf spring pair with published axle capacity eye-to-eye measurement method arch bushing dimensions and manufacturer part number",
+        "tandem boat-trailer equalizer shackle and bushing kit with published center dimensions bolt sizes material service instructions and exact suspension compatibility",
+        "complete manufacturer-matched boat-trailer leaf spring suspension kit with published axle rating spring geometry equalizer hangers hardware and installation manual"
+      ]
+    },
+    {
+      "slug": "boat-trim-tab-actuator-control-replacement-compatibility-guide.html",
+      "title": "Boat Trim Tabs: Actuator &amp; Control Compatibility Guide",
+      "heading": "Boat Trim Tabs: Identify the Plane, Actuator, Control, Voltage and Transom Geometry Before Replacement",
+      "datePublished": "2026-12-07",
+      "description": "Replace or upgrade boat trim tabs by documenting the complete hydraulic or electric system, exact parts, voltage, control, stroke, geometry and transom load path.",
+      "commercialCategories": [
+        "boat trim-tab replacement actuator with exact manufacturer part number voltage stroke mount generation and helm-control compatibility",
+        "boat trim-tab helm control or position indicator matched to exact hydraulic or electric system generation voltage feedback and installation manual",
+        "complete manufacturer-matched boat trim-tab system with documented plane size actuator control voltage transom geometry and installation manual"
+      ]
+    },
+    {
+      "slug": "boat-washdown-pump-flow-pressure-inlet-current-duty-cycle-fit-guide.html",
+      "title": "Boat Washdown Pumps: Flow, Pressure, Inlet &amp; Duty Fit",
+      "heading": "Boat Washdown Pumps: Match Flow, Pressure, Inlet, Current, Duty Cycle and Plumbing Before Buying",
+      "datePublished": "2026-12-15",
+      "description": "Choose a boat washdown pump by exact wash job, flow, shutoff pressure, inlet supply, voltage, current, duty cycle, strainer, hose and installation manual.",
+      "commercialCategories": [
+        "complete marine washdown pump kit with published voltage flow pressure current duty cycle strainer hose fittings and installation manual",
+        "marine washdown replacement pump matched by exact model voltage flow pressure current duty cycle port size and manufacturer manual",
+        "serviceable marine washdown pump inlet strainer and hose components matched by exact port size flow direction pressure rating and manufacturer instructions"
+      ]
+    },
+    {
+      "slug": "boater-education-card-state-reciprocity-travel-record.html",
+      "title": "Boater Education Reciprocity: State-Travel Record",
+      "heading": "Taking a Boater Education Card Across State Lines: Build a Reciprocity, Operator, Vessel and Rental Evidence Record",
+      "datePublished": "2026-12-14",
+      "description": "Verify a boater education card across state lines by operator age, course approval, vessel, horsepower, residency, rental and host-state requirements.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "choosing-marine-service-technician-credential-scope-verification-guide.html",
+      "title": "Choose a Marine Technician: Verify Scope &amp; Credentials",
+      "heading": "Choosing a Marine Service Technician: Verify the Person, Credential, System Scope and Authorization Before Work Starts",
+      "datePublished": "2026-12-15",
+      "description": "Choose a marine technician by verifying the named person, current specialty credential, boat and system scope, manufacturer authorization, estimate and.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "dock-deicer-ice-eater-circulator-sizing-mount-circuit-fit-buying-guide.html",
+      "title": "Dock De-Icers: Size, Mount, Circuit and Ice-Field Fit",
+      "heading": "Dock De-Icers and Ice-Eaters: Match the Water-Movement Job, Mount, Depth, Circuit and Open-Water Hazard Before Buying",
+      "datePublished": "2026-12-13",
+      "description": "Choose a dock de-icer by water depth, protected structure, current, mount geometry, exact model limits, GFCI circuit and open-water controls.",
+      "commercialCategories": [
+        "listed dock de-icer circulator matched by exact voltage current factory cord water depth clearance protected asset and manufacturer manual",
+        "manufacturer-approved dock de-icer mount matched to exact circulator model pipe structure angle depth and installation instructions",
+        "manufacturer-approved dock de-icer horizontal float matched to exact circulator model mooring depth orientation and installation instructions"
+      ]
+    },
+    {
+      "slug": "family-boat-day-diabetes-glucose-heat-emergency-plan.html",
+      "title": "Family Boat Day With Diabetes: Glucose &amp; Heat Plan",
+      "heading": "Family Boat Day With Diabetes: Build a Glucose, Heat, Supply and Emergency Handoff Plan",
+      "datePublished": "2026-12-03",
+      "description": "Create a clinician-aligned family boat-day diabetes plan for monitoring, quick carbohydrates, medication and device storage, heat, hydration, water access and.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "family-fishing-from-boat-hook-casting-deck-zone-plan.html",
+      "title": "Family Fishing From a Boat: Hook &amp; Casting-Zone Plan",
+      "heading": "Family Fishing From a Boat: Build Hook Control, Casting Zones, Fish Handling and a Clean Deck Into the Plan",
+      "datePublished": "2026-12-08",
+      "description": "Plan a family fishing day aboard with hook custody, no-hook casting practice, clear casting lanes, fitted life jackets, fish-handling roles and line cleanup.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "first-boat-day-with-infant-life-jacket-shade-holder-return-plan.html",
+      "title": "First Boat Day With an Infant: Six Go/No-Go Gates",
+      "heading": "A First Boat Day With an Infant: Six Gates for Life-Jacket Fit, a Dedicated Holder, Shade and a Fast Return",
+      "datePublished": "2026-12-05",
+      "description": "Plan an infant’s first boat day with six conservative gates for an approved life-jacket fit, a dedicated seated holder, shade, temperature, feeding and.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "handheld-anemometer-wind-meter-boating-range-response-mount-buying-guide.html",
+      "title": "Handheld Wind Meters for Boating: Range, Response &amp; Fit",
+      "heading": "Handheld Wind Meters for Boating: Match the Measurement Job, Range, Response, Exposure and Mount Before Buying",
+      "datePublished": "2026-12-14",
+      "description": "Choose a handheld anemometer for boating by measurement job, range, response, averaging, units, exposure, service and mounting—not one peak number.",
+      "commercialCategories": [
+        "handheld mechanical wind meter with published range resolution orientation and reading instructions",
+        "handheld digital anemometer with published range accuracy averaging method water resistance and replaceable impeller support",
+        "multi-sensor handheld weather meter with published wind range logging interval direction method vane mount and user manual"
+      ]
+    },
+    {
+      "slug": "jordan-lake-ebenezer-church-family-boat-launch-guide.html",
+      "title": "Jordan Lake Ebenezer Church Family Boat Launch Guide",
+      "heading": "Jordan Lake From Ebenezer Church: A Family Launch Plan for Low-Water Changes, Wind and a Short First Loop",
+      "datePublished": "2026-12-07",
+      "description": "Plan a family boat launch at Jordan Lake’s Ebenezer Church access using the exact ramp, current closure notices, NC boating rules, weather gates and a short.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "lake-guntersville-state-park-family-boat-launch-guide.html",
+      "title": "Lake Guntersville State Park Family Boat Launch Guide",
+      "heading": "Lake Guntersville State Park With a Family Boat: Choose the Exact Ramp, Resolve Alabama Rules and Keep the First Route Small",
+      "datePublished": "2026-12-10",
+      "description": "Plan a Lake Guntersville State Park family launch by choosing the exact ramp, checking TVA levels, NWS weather and Alabama rules.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "lake-hopatcong-state-park-family-boat-launch-guide.html",
+      "title": "Lake Hopatcong State Park Boat Launch: Family Plan",
+      "heading": "Lake Hopatcong State Park With a Family Boat: Launch Hours, Seasonal Fees and Lake-Specific Speed Rules",
+      "datePublished": "2026-12-04",
+      "description": "Plan a first family boat day from Lake Hopatcong State Park with current ramp hours and fee checks, lake-specific speed rules, high-water no-wake triggers and a.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "lake-jocassee-devils-fork-state-park-family-boat-launch-guide.html",
+      "title": "Lake Jocassee at Devils Fork: Family Launch Plan",
+      "heading": "Lake Jocassee From Devils Fork State Park: Four Ramps, Trailer-Only Parking Windows and a Short Family Proof Loop",
+      "datePublished": "2026-12-14",
+      "description": "Plan a Lake Jocassee family launch from Devils Fork around four ramps, admission, seasonal hours, trailer-only parking windows and fluctuating water levels.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "lake-luzerne-read-park-family-boat-launch-ten-hp-parking-guide.html",
+      "title": "Lake Luzerne Read Park Launch: 10-HP Family Plan",
+      "heading": "Lake Luzerne From Read Park: Plan a 10-HP Family Launch Around a Small Unimproved Ramp, Ten Trailer Spaces and Adirondack Clean-Drain-Dry Proof",
+      "datePublished": "2026-12-13",
+      "description": "Plan Lake Luzerne’s Read Park launch around its 10-hp limit, unimproved ramp, ten-space parking record and Adirondack AIS requirements.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "lake-norman-blythe-landing-family-boat-launch-guide.html",
+      "title": "Lake Norman at Blythe Landing: Family Launch Plan",
+      "heading": "Lake Norman From Blythe Landing: Six Ramps, 218 Trailer Spaces and a No-Wake First Loop for Families",
+      "datePublished": "2026-12-15",
+      "description": "Plan a Lake Norman family launch from Blythe Landing around six ramps, 218 trailer spaces, launch fees, rental limits, no-wake boundaries and a short first loop.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "lake-ouachita-brady-mountain-family-boat-launch-guide.html",
+      "title": "Lake Ouachita Brady Mountain Family Boat Launch Guide",
+      "heading": "Lake Ouachita From Brady Mountain: A Family Launch Plan for the Ramp, Swim Beach, Weather and a Short First Loop",
+      "datePublished": "2026-12-09",
+      "description": "Plan a family boat launch at Lake Ouachita’s Brady Mountain day-use area using official ramp facts, Arkansas rules, weather gates and a reversible first outing.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "lake-shelbyville-lithia-springs-family-boat-launch-guide.html",
+      "title": "Lake Shelbyville From Lithia Springs: Family Launch Plan",
+      "heading": "Lake Shelbyville From Lithia Springs: Verify the Pass, Parking, Illinois Rules and a Short Family Proof Loop",
+      "datePublished": "2026-12-11",
+      "description": "Plan a family boat launch at Lake Shelbyville’s Lithia Springs ramp using current USACE access, pass, parking, Illinois operator, life-jacket and weather checks.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "lake-st-clair-metropark-family-boat-launch-guide.html",
+      "title": "Lake St. Clair Metropark Family Boat Launch Guide",
+      "heading": "Lake St. Clair From Lake St. Clair Metropark: Eight Ramps, a Black Creek Exit and a Short Family Weather Gate",
+      "datePublished": "2026-12-16",
+      "description": "Plan a Lake St. Clair Metropark family launch by resolving eight ramps, two passes, Black Creek, the marine forecast, local rules and clean-drain steps.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "lake-wallenpaupack-mangan-cove-family-boat-launch-guide.html",
+      "title": "Lake Wallenpaupack From Mangan Cove: Family Launch Plan",
+      "heading": "Lake Wallenpaupack From Mangan Cove With a Family Boat: Free Launch, Speed Rules and a Short First Route",
+      "datePublished": "2026-12-03",
+      "description": "Plan a first family boat day on Lake Wallenpaupack from the official Mangan Cove access with launch verification, special speed rules, no-wake zones and a short.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "marine-fuse-block-bus-bar-circuit-count-rating-cover-fit-guide.html",
+      "title": "Marine Fuse Blocks &amp; Bus Bars: Circuit, Rating &amp; Cover Fit",
+      "heading": "Marine Fuse Blocks and Bus Bars: Match Circuit Count, Ratings, Feed Protection, Cover and Service Access",
+      "datePublished": "2026-12-05",
+      "description": "Choose a marine fuse block or bus bar by circuit architecture, voltage, current ratings, feed protection, terminals, cover, ignition protection, labels and.",
+      "commercialCategories": [
+        "covered marine branch fuse block with integrated negative bus published voltage block and circuit ratings terminal specifications cover and installation instructions",
+        "compact marine branch fuse block with published voltage total and per-circuit ratings secure cover terminal specifications environmental approvals and installation instructions",
+        "marine branch fuse block and separate negative bus bar with published current voltage terminal cover mounting and installation specifications"
+      ]
+    },
+    {
+      "slug": "marine-raw-water-strainer-replacement-port-flow-bowl-service-clearance-guide.html",
+      "title": "Marine Raw-Water Strainer Replacement: Fit Checklist",
+      "heading": "Marine Raw-Water Strainers: Match Port Size, Flow, Bowl, Mount and Service Clearance Before Replacement",
+      "datePublished": "2026-12-12",
+      "description": "Choose a replacement marine raw-water strainer by documented system duty, port standard, flow direction, capacity, materials, mount, basket and service clearance.",
+      "commercialCategories": [
+        "complete marine raw-water intake strainer matched by served equipment port size thread standard flow direction capacity materials mount basket and service clearance",
+        "marine raw-water strainer replacement basket matched to exact manufacturer model size material mesh and revision",
+        "marine raw-water strainer gasket and O-ring service kit matched to exact manufacturer model size and revision"
+      ]
+    },
+    {
+      "slug": "national-museum-great-lakes-family-shore-day-seasonal-ship-plan.html",
+      "title": "National Museum of the Great Lakes: Family Shore Plan",
+      "heading": "National Museum of the Great Lakes: Build a 90-Minute Family Shore Day, Then Add the Ships Only in Season",
+      "datePublished": "2026-12-12",
+      "description": "Plan a family visit to Toledo’s National Museum of the Great Lakes using official hours, seasonal ship boarding, accessibility, sensory and parking information.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "public-mooring-buoy-pickup-bow-line-crew-release-guide.html",
+      "title": "Public Mooring Buoy Pickup: Crew, Pennant &amp; Release Plan",
+      "heading": "Using a Public Mooring Buoy: Verify the Field, Assign the Bow Crew, Rig the Pennant and Preserve an Exit",
+      "datePublished": "2026-12-10",
+      "description": "Use a public mooring buoy only after checking field rules, boat limits, conditions, crew roles, pennant instructions, chafe and a clear release plan.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "pymatuning-state-park-jamestown-family-boat-launch-guide.html",
+      "title": "Pymatuning Jamestown Family Boat Launch Guide",
+      "heading": "Pymatuning From Jamestown With a Family Boat: Resolve the 20-HP Limit, Seasonal Ramp and Two-State Plan",
+      "datePublished": "2026-12-05",
+      "description": "Plan a Pymatuning family boat day from Jamestown Marina by checking the 20-horsepower limit, seasonal ramp operation, permits, two-state rules, alerts and.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "recreational-boat-head-on-crossing-overtaking-encounter-card-guide.html",
+      "title": "Boat Head-On, Crossing &amp; Overtaking Encounter Card",
+      "heading": "Head-On, Crossing or Overtaking? Build a Recreational-Boat Encounter Card From the Navigation Rules",
+      "datePublished": "2026-12-08",
+      "description": "Use the official Navigation Rules to classify head-on, crossing and overtaking encounters, maintain lookout and safe speed, assess collision risk and act early.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "recreational-boat-safe-speed-navigation-rule-six-decision-card.html",
+      "title": "Boat Safe Speed: Navigation Rule 6 Decision Card",
+      "heading": "Safe Speed on a Recreational Boat: Turn Navigation Rule 6 Into a Twelve-Field Decision Card",
+      "datePublished": "2026-12-16",
+      "description": "Apply Navigation Rule 6 with a twelve-field boat decision card for visibility, traffic, handling, lights, weather, hazards, draft, radar and reevaluation.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "recreational-boating-accident-report-decision-deadline-evidence-guide.html",
+      "title": "Boating Accident Report: Thresholds, Deadlines, Record",
+      "heading": "After a Recreational Boating Accident: Decide Who Must Report, Which Form, Deadline and Evidence—Without Guessing",
+      "datePublished": "2026-12-12",
+      "description": "Use federal Coast Guard thresholds and the state reporting authority to separate emergency response, accident reports, insurer notice and evidence preservation.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "selling-used-boat-owner-handoff-title-manuals-keys-defects-guide.html",
+      "title": "Selling a Used Boat: Owner Handoff Packet Guide",
+      "heading": "Selling a Used Boat: Build the Owner Handoff Packet Before Money, Keys and the Boat Change Hands",
+      "datePublished": "2026-12-06",
+      "description": "Build a used-boat seller handoff packet for identity, title and liens, equipment, manuals, maintenance, recalls, known defects, keys, digital accounts and delivery.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "smith-mountain-lake-state-park-family-boat-launch-guide.html",
+      "title": "Smith Mountain Lake State Park Family Boat Launch Guide",
+      "heading": "Smith Mountain Lake State Park With a Family Boat: Separate the Park Ramp From the 20,600-Acre Lake Plan",
+      "datePublished": "2026-12-06",
+      "description": "Plan a Smith Mountain Lake State Park family launch using the Huddleston ramp, park hours, access notices, weather and a protected first route.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "teach-child-teen-boat-lookout-rule-five-reporting-drill.html",
+      "title": "Teach a Child or Teen to Be a Boat Lookout: Rule 5 Drill",
+      "heading": "Teach a Child or Teen to Be a Boat Lookout: Scan, Listen, Point, Report—and Let the Operator Decide",
+      "datePublished": "2026-12-11",
+      "description": "Teach a child or teen a bounded boat-lookout role using Navigation Rule 5, a six-sector scan, plain reports, adult supervision and an honest stop gate.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "uscg-life-jacket-label-performance-level-type-turn-ability-activity-guide.html",
+      "title": "USCG Life-Jacket Labels: Level, Type and Activity Decoder",
+      "heading": "Read a U.S. Coast Guard Life-Jacket Label: Approval, Performance Level or Type, Turn Ability, Activity Limits, Size and Wear-to-Count Rules",
+      "datePublished": "2026-12-13",
+      "description": "Decode a USCG-approved life-jacket label: verify approval, wearer size, performance class, turn ability, activity limits and wear-to-count conditions.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "wet-life-jacket-drying-inspection-return-to-service-guide.html",
+      "title": "Wet Life Jacket Drying &amp; Return-to-Service Guide",
+      "heading": "Wet Life Jacket Reset: Dry, Inspect, Record and Return Each PFD to Service Without Guessing",
+      "datePublished": "2026-12-07",
+      "description": "Build a wet-life-jacket drying and inspection station that separates foam and inflatable PFDs, follows maker instructions and prevents damp storage or false.",
+      "commercialCategories": [
+        "ventilated life-jacket drying rack with wide plastic hangers open spacing drainage and no direct heat",
+        "reusable waterproof equipment inspection tags for PFD intake drying quarantine and ready status without covering approval labels"
+      ]
+    }
+  ],
+  "newPages": [
+    {
+      "slug": "boat-marine-hose-clamp-system-hose-fitting-band-range-material-fit-guide.html",
+      "title": "Marine Hose Clamps: System, Band &amp; Range Fit Guide",
+      "heading": "Marine Hose Clamps on a Boat: Match the System, Hose, Fitting, Band, Material and Range Before Buying",
+      "description": "Choose a marine hose clamp by identifying the boat system, exact hose and fitting, clamp rule, band width, material, working range, access and acceptance check.",
+      "angles": [
+        "Name the system before measuring the clamp",
+        "Build the eighteen-field connection record",
+        "Read the fuel rules narrowly and exactly",
+        "Separate three legitimate shopping paths",
+        "Fit the assembled diameter, not the package label",
+        "Inspect the complete connection, not just the band",
+        "Write the acceptance test before opening the system",
+        "Frequently asked questions",
+        "Plan with current information",
+        "Keep exploring"
+      ],
+      "images": [
+        {
+          "src": "assets/nautical-dream-logo.png",
+          "alt": "Nautical Dream"
+        },
+        {
+          "src": "assets/nautical-dream-logo.png",
+          "alt": "Nautical Dream"
+        }
+      ],
+      "commercialCategories": [
+        "316 stainless marine worm-drive hose clamp with published band housing screw material working range band width and installation specification",
+        "non-perforated embossed marine hose clamp with published working range band width band housing screw material and installation torque",
+        "heavy-duty marine T-bolt hose clamp with published working range band width full material specification and system-specific installation instructions"
+      ]
+    },
+    {
+      "slug": "family-boat-day-epilepsy-seizure-action-water-safety-handoff-plan.html",
+      "title": "Epilepsy on a Family Boat Day: Seizure &amp; Water Plan",
+      "heading": "Family Boat Day With Epilepsy: Build a Seizure Action, Water-Safety and Emergency Handoff Plan",
+      "description": "Plan a family boat day with epilepsy using a seizure action plan, one-to-one water supervision, fitted PFD, medication access and emergency handoff.",
+      "angles": [
+        "Ask the person what support actually helps",
+        "Build the fourteen-field boat-day handoff",
+        "Treat water as a separate risk zone",
+        "Choose the life jacket for the person and activity",
+        "Carry medication without taking over treatment",
+        "Make first aid and engine control one coordinated job",
+        "Prepare a responder-ready location handoff",
+        "End the trip without stigma or debate",
+        "Frequently asked questions",
+        "Plan with current information",
+        "Keep exploring"
+      ],
+      "images": [
+        {
+          "src": "assets/nautical-dream-logo.png",
+          "alt": "Nautical Dream"
+        },
+        {
+          "src": "assets/nautical-dream-logo.png",
+          "alt": "Nautical Dream"
+        }
+      ],
+      "commercialCategories": []
+    },
+    {
+      "slug": "j-percy-priest-lake-anderson-road-day-use-family-boat-launch-guide.html",
+      "title": "J. Percy Priest Lake Anderson Road Family Launch Guide",
+      "heading": "J. Percy Priest Lake From Anderson Road Day Use: A Family Launch Plan for Fees, Weekend Capacity and a Short Return",
+      "description": "Plan an Anderson Road family launch on J. Percy Priest Lake: verify the fee, weekend capacity, ramp, forecast, water level, alternate and short return.",
+      "angles": [
+        "Confirm the day-use area—not the neighboring campground",
+        "Use the fifteen-gate Anderson Road record",
+        "Choose an alternate before entering Nashville traffic",
+        "Read reservoir conditions as a lake decision",
+        "Keep the first family route intentionally small",
+        "Separate the ramp, beach and playground jobs",
+        "Close the loop before leaving the lot",
+        "Frequently asked questions",
+        "Plan with current information",
+        "Keep exploring"
+      ],
+      "images": [
+        {
+          "src": "assets/nautical-dream-logo.png",
+          "alt": "Nautical Dream"
+        },
+        {
+          "src": "assets/nautical-dream-logo.png",
+          "alt": "Nautical Dream"
+        }
+      ],
+      "commercialCategories": []
+    }
+  ]
+}

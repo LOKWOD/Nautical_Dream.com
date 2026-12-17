@@ -9082,5 +9082,83 @@
     "query": "Conceptual visibility, traffic, stopping, water, radar and recheck fields; not a speed-limit sign",
     "width": 1200,
     "height": 900
+  },
+  "marine-hose-clamp-fit-hero": {
+    "localPath": "assets/editorial/marine-hose-clamp-fit-hero.webp",
+    "title": "Marine hose-clamp system-fit board",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual system, hose, fitting, band, material and range checks; not a product or installation drawing",
+    "width": 1600,
+    "height": 900
+  },
+  "marine-hose-clamp-fit-card": {
+    "localPath": "assets/editorial/marine-hose-clamp-fit-card.webp",
+    "title": "Marine hose-clamp connection-fit card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual system, hose, fitting, rule, range and test fields; not a product image",
+    "width": 1200,
+    "height": 900
+  },
+  "percy-priest-anderson-launch-hero": {
+    "localPath": "assets/editorial/percy-priest-anderson-launch-hero.webp",
+    "title": "J. Percy Priest Lake Anderson Road launch workflow",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual access, fee, capacity, ramp, forecast and return gates; not a place photo or map",
+    "width": 1600,
+    "height": 900
+  },
+  "percy-priest-anderson-launch-card": {
+    "localPath": "assets/editorial/percy-priest-anderson-launch-card.webp",
+    "title": "Anderson Road family launch card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual facility, open status, fee, water, loop and clean checks; not a current facility view",
+    "width": 1200,
+    "height": 900
+  },
+  "epilepsy-family-boat-plan-hero": {
+    "localPath": "assets/editorial/epilepsy-family-boat-plan-hero.webp",
+    "title": "Epilepsy family boat-day plan",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual consent, action plan, PFD, watcher, medicine and handoff checks; not medical instruction",
+    "width": 1600,
+    "height": 900
+  },
+  "epilepsy-family-boat-plan-card": {
+    "localPath": "assets/editorial/epilepsy-family-boat-plan-card.webp",
+    "title": "Seizure action and water-safety handoff card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual consent, pattern, plan, water, return and record fields; not a patient or medical device image",
+    "width": 1200,
+    "height": 900
   }
 }

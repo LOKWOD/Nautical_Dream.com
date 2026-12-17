@@ -1,5 +1,15 @@
 # Authority opportunities
 
+## 2026-12-17 — 18-field hose-connection record and three reciprocal clusters
+
+No outreach was sent. Today’s main citation-ready authority asset is an eighteen-field hose-connection record that distinguishes regulated gasoline provisions from system-specific instructions instead of exporting a two-clamp rule to every hose. The Anderson Road page adds a fifteen-gate launch record, the epilepsy page adds a fourteen-field boat-day handoff, and six established pages now link reciprocally into the new clusters.
+
+| Target | Contact route | Asset match | Honest pitch angle | Status |
+|---|---|---|---|---|
+| U.S. Coast Guard Office of Auxiliary & Boating Safety | https://uscgboating.org/php-contact-form/contactC.php | `boat-marine-hose-clamp-system-hose-fitting-band-range-material-fit-guide.html` | Invite correction of the page’s narrow reading of 33 CFR 183.558, .560 and .564 without asking for endorsement. | Qualified federal-resource opportunity; not contacted |
+| J. Percy Priest Lake, U.S. Army Corps of Engineers | https://www.lrn.usace.army.mil/Locations/Lakes/J-Percy-Priest-Lake/ | `j-percy-priest-lake-anderson-road-day-use-family-boat-launch-guide.html` | Invite correction of durable Anderson Road access, fee and weekend-capacity facts while directing live questions to the facility. | Qualified local-resource opportunity; not contacted |
+| Epilepsy Foundation | https://www.epilepsy.com/about/contact-us | `family-boat-day-epilepsy-seizure-action-water-safety-handoff-plan.html` | Invite a safety review of the action-plan and water-event boundaries; make clear the page is general planning, not clinical advice. | Qualified expert-resource opportunity; not contacted |
+
 ## 2026-12-16 — Rule 6 decision card and three reciprocal clusters
 
 No outreach was sent. Today’s main citation-ready authority asset is a twelve-field Navigation Rule 6 safe-speed decision card that preserves the Coast Guard factors without inventing a universal speed, distance or score. The gauge guide adds a sixteen-field fit record, the Lake St. Clair page adds a fourteen-gate launch record, and six established pages now link reciprocally into the three new clusters.

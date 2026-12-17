@@ -1,13 +1,13 @@
 {
-  "generatedAt": "2026-12-16T16:55:38.183Z",
+  "generatedAt": "2026-12-17T16:33:52.054Z",
   "amazonConfigured": true,
   "amazonAssociateTag": "nauticaldr087-20",
   "totals": {
-    "eligiblePages": 360,
-    "commercialLinks": 576,
-    "activeAffiliateLinks": 576,
+    "eligiblePages": 363,
+    "commercialLinks": 579,
+    "activeAffiliateLinks": 579,
     "directAffiliateLinks": 0,
-    "amazonAffiliateLinks": 576,
+    "amazonAffiliateLinks": 579,
     "fallbackLinks": 0,
     "changedPages": 1
   },
@@ -2362,6 +2362,39 @@
       "visibleText": "Check current price",
       "originalUrl": "https://www.starbrite.com/salt-off/",
       "destinationUrl": "https://www.amazon.com/s?k=Star+brite+Salt+Off+Concentrate+Kit+with+Applicator&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-marine-hose-clamp-system-hose-fitting-band-range-material-fit-guide.html",
+      "key": "boat-marine-hose-clamp-system-hose-fitting-band-range-material-fit-guide.html::316-stainless-marine-worm-drive-hose-clamp-with-published-band-housing-screw-material-work",
+      "product": "316 stainless marine worm-drive hose clamp with published band housing screw material working range band width and installation specification",
+      "visibleText": "Compare documented all-component stainless worm-drive marine clamps",
+      "originalUrl": "https://www.amazon.com/s?k=316+stainless+marine+worm+drive+hose+clamp+published+full+material+range+band+width",
+      "destinationUrl": "https://www.amazon.com/s?k=316+stainless+marine+worm-drive+hose+clamp+with+published+band+housing+screw+material+working+range+band+width+and+installation+specification&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-marine-hose-clamp-system-hose-fitting-band-range-material-fit-guide.html",
+      "key": "boat-marine-hose-clamp-system-hose-fitting-band-range-material-fit-guide.html::non-perforated-embossed-marine-hose-clamp-with-published-working-range-band-width-band-hou",
+      "product": "non-perforated embossed marine hose clamp with published working range band width band housing screw material and installation torque",
+      "visibleText": "Compare documented non-perforated marine hose clamps",
+      "originalUrl": "https://www.amazon.com/s?k=marine+non+perforated+embossed+hose+clamp+published+range+band+material+torque",
+      "destinationUrl": "https://www.amazon.com/s?k=non-perforated+embossed+marine+hose+clamp+with+published+working+range+band+width+band+housing+screw+material+and+installation+torque&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-marine-hose-clamp-system-hose-fitting-band-range-material-fit-guide.html",
+      "key": "boat-marine-hose-clamp-system-hose-fitting-band-range-material-fit-guide.html::heavy-duty-marine-t-bolt-hose-clamp-with-published-working-range-band-width-full-material-",
+      "product": "heavy-duty marine T-bolt hose clamp with published working range band width full material specification and system-specific installation instructions",
+      "visibleText": "Compare documented heavy-duty marine T-bolt clamps",
+      "originalUrl": "https://www.amazon.com/s?k=marine+heavy+duty+t+bolt+hose+clamp+published+range+band+material+installation",
+      "destinationUrl": "https://www.amazon.com/s?k=heavy-duty+marine+T-bolt+hose+clamp+with+published+working+range+band+width+full+material+specification+and+system-specific+installation+instructions&tag=nauticaldr087-20",
       "retailer": "Amazon",
       "active": true,
       "source": "amazon-search"

@@ -1,5 +1,6 @@
 export const catalog = {
   destinations: [
+    ["j-percy-priest-lake-anderson-road-day-use-family-boat-launch-guide.html", "J. Percy Priest Lake From Anderson Road Day Use: A Family Launch Plan for Fees, Weekend Capacity and a Short Return"],
     ["lake-st-clair-metropark-family-boat-launch-guide.html", "Lake St. Clair From Lake St. Clair Metropark: Eight Ramps, a Black Creek Exit and a Short Family Weather Gate"],
     ["lake-norman-blythe-landing-family-boat-launch-guide.html", "Lake Norman From Blythe Landing: Six Ramps, 218 Trailer Spaces and a No-Wake First Loop for Families"],
     ["lake-jocassee-devils-fork-state-park-family-boat-launch-guide.html", "Lake Jocassee From Devils Fork State Park: Four Ramps, Trailer-Only Parking Windows and a Short Family Proof Loop"],
@@ -106,6 +107,7 @@ export const catalog = {
     ["erie-canal-guide.html", "Erie Canal Boating Guide"],
   ],
   guides: [
+    ["boat-marine-hose-clamp-system-hose-fitting-band-range-material-fit-guide.html", "Marine Hose Clamps on a Boat: Match the System, Hose, Fitting, Band, Material and Range Before Buying"],
     ["boat-dash-gauge-sender-signal-voltage-cutout-alarm-fit-guide.html", "Boat Dash Gauge Replacement: Match the Sender, Signal, Voltage, Cutout and Alarm Function Before You Buy"],
     ["boat-washdown-pump-flow-pressure-inlet-current-duty-cycle-fit-guide.html", "Boat Washdown Pumps: Match Flow, Pressure, Inlet, Current, Duty Cycle and Plumbing Before Buying"],
     ["handheld-anemometer-wind-meter-boating-range-response-mount-buying-guide.html", "Handheld Wind Meters for Boating: Match the Measurement Job, Range, Response, Exposure and Mount Before Buying"],
@@ -212,6 +214,7 @@ export const catalog = {
     ["best-life-jackets.html", "Best Life Jackets for Boating"],
   ],
   journal: [
+    ["family-boat-day-epilepsy-seizure-action-water-safety-handoff-plan.html", "Family Boat Day With Epilepsy: Build a Seizure Action, Water-Safety and Emergency Handoff Plan"],
     ["recreational-boat-safe-speed-navigation-rule-six-decision-card.html", "Safe Speed on a Recreational Boat: Turn Navigation Rule 6 Into a Twelve-Field Decision Card"],
     ["choosing-marine-service-technician-credential-scope-verification-guide.html", "Choosing a Marine Service Technician: Verify the Person, Credential, System Scope and Authorization Before Work Starts"],
     ["boater-education-card-state-reciprocity-travel-record.html", "Taking a Boater Education Card Across State Lines: Build a Reciprocity, Operator, Vessel and Rental Evidence Record"],
