@@ -1,5 +1,15 @@
 # Authority opportunities
 
+## 2026-12-18 — 20-field battery-cable record and three reciprocal clusters
+
+No outreach was sent. Today’s main citation-ready authority asset is a twenty-field battery-cable record that makes ampacity, voltage drop, cable construction, lug fit, crimp control, protection, routing and acceptance one auditable system. The Keuka page adds a sixteen-gate facility record, the cold-water page adds an eighteen-gate go/no-go card, and six established pages now link reciprocally into the new clusters.
+
+| Target | Contact route | Asset match | Honest pitch angle | Status |
+|---|---|---|---|---|
+| American Boat & Yacht Council standards team | https://abycinc.org/contact-us/ | `boat-battery-cable-lug-gauge-length-stud-crimp-fit-guide.html` | Invite correction of the public-source explanation of ampacity, voltage drop and termination boundaries; do not request endorsement or reproduce protected tables. | Qualified standards-resource opportunity; not contacted |
+| Keuka Lake State Park, New York State Parks | https://parks.ny.gov/visit/state-parks/keuka-lake-state-park | `keuka-lake-state-park-family-boat-launch-guide.html` | Invite correction of durable launch, trailer-parking, dockage and campsite-storage facts while directing current-condition questions to the park. | Qualified local-resource opportunity; not contacted |
+| National Weather Service safety program | https://www.weather.gov/contact | `cold-water-boating-go-no-go-immersion-recovery-plan.html` | Invite correction of cold-shock and preparedness language; make clear the field card is editorial planning, not a survival-time chart. | Qualified federal-resource opportunity; not contacted |
+
 ## 2026-12-17 — 18-field hose-connection record and three reciprocal clusters
 
 No outreach was sent. Today’s main citation-ready authority asset is an eighteen-field hose-connection record that distinguishes regulated gasoline provisions from system-specific instructions instead of exporting a two-clamp rule to every hose. The Anderson Road page adds a fifteen-gate launch record, the epilepsy page adds a fourteen-field boat-day handoff, and six established pages now link reciprocally into the new clusters.

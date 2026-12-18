@@ -9160,5 +9160,83 @@
     "query": "Conceptual consent, pattern, plan, water, return and record fields; not a patient or medical device image",
     "width": 1200,
     "height": 900
+  },
+  "battery-cable-system-fit-hero": {
+    "localPath": "assets/editorial/battery-cable-system-fit-hero.webp",
+    "title": "Boat battery-cable system-fit board",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual circuit, current, length, gauge, stud and crimp checks; not a product or wiring diagram",
+    "width": 1600,
+    "height": 900
+  },
+  "battery-cable-system-fit-card": {
+    "localPath": "assets/editorial/battery-cable-system-fit-card.webp",
+    "title": "Boat battery-cable fit card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual circuit, current, length, gauge, stud and test fields; not a product image",
+    "width": 1200,
+    "height": 900
+  },
+  "keuka-state-park-launch-hero": {
+    "localPath": "assets/editorial/keuka-state-park-launch-hero.webp",
+    "title": "Keuka Lake State Park family launch workflow",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual facility, ramp, trailer, slip, branch and return checks; not a place photo, map or current condition",
+    "width": 1600,
+    "height": 900
+  },
+  "keuka-state-park-launch-card": {
+    "localPath": "assets/editorial/keuka-state-park-launch-card.webp",
+    "title": "Keuka Lake State Park launch card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual open, fee, ramp, parking, route and clean checks; not a current facility view",
+    "width": 1200,
+    "height": 900
+  },
+  "cold-water-go-no-go-hero": {
+    "localPath": "assets/editorial/cold-water-go-no-go-hero.webp",
+    "title": "Cold-water boating go/no-go plan",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual water, wind, PFD, clothing, reboarding and emergency-call checks; not a forecast or survival chart",
+    "width": 1600,
+    "height": 900
+  },
+  "cold-water-go-no-go-card": {
+    "localPath": "assets/editorial/cold-water-go-no-go-card.webp",
+    "title": "Cold-water boating decision card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual water, forecast, PFD, clothing, reboarding and rescue fields; not a live condition or product image",
+    "width": 1200,
+    "height": 900
   }
 }

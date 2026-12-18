@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-17T16:33:52.054Z",
+  "generatedAt": "2026-12-18T16:40:16.763Z",
   "amazonConfigured": true,
   "amazonAssociateTag": "nauticaldr087-20",
   "totals": {
-    "eligiblePages": 363,
-    "commercialLinks": 579,
-    "activeAffiliateLinks": 579,
+    "eligiblePages": 366,
+    "commercialLinks": 582,
+    "activeAffiliateLinks": 582,
     "directAffiliateLinks": 0,
-    "amazonAffiliateLinks": 579,
+    "amazonAffiliateLinks": 582,
     "fallbackLinks": 0,
-    "changedPages": 1
+    "changedPages": 184
   },
   "links": [
     {
@@ -635,6 +635,39 @@
       "visibleText": "Compare marine battery terminal protective boots on Amazon",
       "originalUrl": "https://www.ecfr.gov/current/title-33/chapter-I/subchapter-S/part-183/subpart-I",
       "destinationUrl": "https://www.amazon.com/s?k=marine+battery+terminal+protective+boots+red+black&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-battery-cable-lug-gauge-length-stud-crimp-fit-guide.html",
+      "key": "boat-battery-cable-lug-gauge-length-stud-crimp-fit-guide.html::custom-preassembled-marine-battery-cable-with-published-conductor-gauge-exact-length-close",
+      "product": "custom preassembled marine battery cable with published conductor gauge exact length closed-end tinned copper lug stud sizes adhesive heat shrink and manufacturing specifications",
+      "visibleText": "Compare documented custom marine battery-cable assemblies",
+      "originalUrl": "https://www.amazon.com/s?k=custom+marine+battery+cable+assembly+tinned+copper+closed+end+lugs+adhesive+heat+shrink+published+gauge+length+stud",
+      "destinationUrl": "https://www.amazon.com/s?k=custom+preassembled+marine+battery+cable+with+published+conductor+gauge+exact+length+closed-end+tinned+copper+lug+stud+sizes+adhesive+heat+shrink+and+manufacturing+specifications&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-battery-cable-lug-gauge-length-stud-crimp-fit-guide.html",
+      "key": "boat-battery-cable-lug-gauge-length-stud-crimp-fit-guide.html::bulk-marine-battery-cable-with-published-tinned-stranded-copper-construction-conductor-gau",
+      "product": "bulk marine battery cable with published tinned stranded copper construction conductor gauge insulation temperature voltage and compliance documentation",
+      "visibleText": "Compare documented bulk marine battery cable",
+      "originalUrl": "https://www.amazon.com/s?k=marine+battery+cable+tinned+stranded+copper+UL+1426+published+gauge+temperature+rating",
+      "destinationUrl": "https://www.amazon.com/s?k=bulk+marine+battery+cable+with+published+tinned+stranded+copper+construction+conductor+gauge+insulation+temperature+voltage+and+compliance+documentation&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-battery-cable-lug-gauge-length-stud-crimp-fit-guide.html",
+      "key": "boat-battery-cable-lug-gauge-length-stud-crimp-fit-guide.html::closed-end-tinned-copper-marine-battery-cable-lugs-matched-by-exact-cable-gauge-barrel-dim",
+      "product": "closed-end tinned copper marine battery cable lugs matched by exact cable gauge barrel dimensions stud hole and specified crimp system with adhesive heat shrink",
+      "visibleText": "Compare documented closed-end marine cable lugs and seals",
+      "originalUrl": "https://www.amazon.com/s?k=marine+battery+cable+closed+end+tinned+copper+lugs+exact+cable+gauge+stud+size+adhesive+heat+shrink",
+      "destinationUrl": "https://www.amazon.com/s?k=closed-end+tinned+copper+marine+battery+cable+lugs+matched+by+exact+cable+gauge+barrel+dimensions+stud+hole+and+specified+crimp+system+with+adhesive+heat+shrink&tag=nauticaldr087-20",
       "retailer": "Amazon",
       "active": true,
       "source": "amazon-search"

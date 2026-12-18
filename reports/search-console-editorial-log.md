@@ -1,5 +1,13 @@
 # Search Console editorial decisions
 
+## 2026-12-18
+
+- Report checked: `LOKWOD/site-analytics` generated 2026-12-16, covering 2026-11-16 through 2026-12-13. It is current at two days old.
+- Site signal: 15 impressions, 0 clicks and average position 9.87; all 15 reported page impressions belonged to the homepage, while the destinations, gear, journal and weather hubs each appeared twice.
+- Signal used: homepage and hub concentration supported a mixed latest-guides module, all three relevant hubs, sitemap/feed/catalog updates and six reciprocal contextual links. It did not justify a query-led page.
+- Weak signals deliberately ignored: “nautical dreams” had 5 impressions at position 7 and `nauticaladvice.com` had 3 at 28. Both samples are too small; the latter is competitor-domain noise.
+- Editorial effect: no item is labeled Data-led. The batch expands marine electrical authority while exploring an exact Finger Lakes launch and a cold-water go/no-go plan, without repeating the previous fourteen days’ hose, gauge, pump, ramp-state or health-handoff subjects.
+
 ## 2026-12-17
 
 - Report checked: `LOKWOD/site-analytics` generated 2026-12-16, covering 2026-11-16 through 2026-12-13. It is current at one day old.
