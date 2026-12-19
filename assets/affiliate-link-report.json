@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-18T16:40:16.763Z",
+  "generatedAt": "2026-12-19T16:18:28.012Z",
   "amazonConfigured": true,
   "amazonAssociateTag": "nauticaldr087-20",
   "totals": {
-    "eligiblePages": 366,
-    "commercialLinks": 582,
-    "activeAffiliateLinks": 582,
+    "eligiblePages": 369,
+    "commercialLinks": 585,
+    "activeAffiliateLinks": 585,
     "directAffiliateLinks": 0,
-    "amazonAffiliateLinks": 582,
+    "amazonAffiliateLinks": 585,
     "fallbackLinks": 0,
-    "changedPages": 184
+    "changedPages": 185
   },
   "links": [
     {
@@ -3066,6 +3066,39 @@
       "visibleText": "Compare compact floating water pads for boats",
       "originalUrl": "https://www.amazon.com/s?k=compact+floating+water+pad+boat",
       "destinationUrl": "https://www.amazon.com/s?k=compact+floating+water+pads+for+boats&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-throttle-shift-control-cable-type-end-fitting-travel-length-route-guide.html",
+      "key": "boat-throttle-shift-control-cable-type-end-fitting-travel-length-route-guide.html::oem-type-marine-throttle-or-shift-control-cable-with-published-control-engine-application-",
+      "product": "OEM-type marine throttle or shift control cable with published control engine application exact end fittings travel and finished length",
+      "visibleText": "Compare documented OEM-type marine control cables",
+      "originalUrl": "https://www.amazon.com/s?k=marine+oem+type+throttle+shift+control+cable+published+application+part+number+length",
+      "destinationUrl": "https://www.amazon.com/s?k=OEM-type+marine+throttle+or+shift+control+cable+with+published+control+engine+application+exact+end+fittings+travel+and+finished+length&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-throttle-shift-control-cable-type-end-fitting-travel-length-route-guide.html",
+      "key": "boat-throttle-shift-control-cable-type-end-fitting-travel-length-route-guide.html::universal-3300-33c-marine-control-cable-with-published-travel-threaded-ends-construction-a",
+      "product": "universal 3300 33C marine control cable with published travel threaded ends construction and finished length",
+      "visibleText": "Compare documented 3300/33C universal control cables",
+      "originalUrl": "https://www.amazon.com/s?k=marine+3300+33c+universal+control+cable+published+travel+thread+length",
+      "destinationUrl": "https://www.amazon.com/s?k=universal+3300+33C+marine+control+cable+with+published+travel+threaded+ends+construction+and+finished+length&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-throttle-shift-control-cable-type-end-fitting-travel-length-route-guide.html",
+      "key": "boat-throttle-shift-control-cable-type-end-fitting-travel-length-route-guide.html::marine-throttle-shift-control-cable-connection-hardware-kit-matched-to-exact-engine-contro",
+      "product": "marine throttle shift control cable connection hardware kit matched to exact engine control model and cable family",
+      "visibleText": "Compare model-specific control-cable connection hardware",
+      "originalUrl": "https://www.amazon.com/s?k=marine+throttle+shift+cable+connection+kit+engine+control+model+specific",
+      "destinationUrl": "https://www.amazon.com/s?k=marine+throttle+shift+control+cable+connection+hardware+kit+matched+to+exact+engine+control+model+and+cable+family&tag=nauticaldr087-20",
       "retailer": "Amazon",
       "active": true,
       "source": "amazon-search"

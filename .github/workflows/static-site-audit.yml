@@ -91,6 +91,7 @@ jobs:
           node scripts/build-publication-2026-12-16.mjs
           node scripts/build-publication-2026-12-17.mjs
           node scripts/build-publication-2026-12-18.mjs
+          node scripts/build-publication-2026-12-19.mjs
           node scripts/inventory-2026-12-11.mjs
           node scripts/inventory-2026-12-13.mjs
           node scripts/inventory-2026-12-14.mjs
@@ -98,6 +99,7 @@ jobs:
           node scripts/inventory-2026-12-16.mjs
           node scripts/inventory-2026-12-17.mjs
           node scripts/inventory-2026-12-18.mjs
+          node scripts/inventory-2026-12-19.mjs
           node scripts/inventory-2026-12-09.mjs
           node scripts/build-image-credits.mjs
           node scripts/inject-contextual-products.mjs .
@@ -200,6 +202,7 @@ jobs:
           node scripts/audit-daily-2026-12-16.mjs
           node scripts/audit-daily-2026-12-17.mjs
           node scripts/audit-daily-2026-12-18.mjs
+          node scripts/audit-daily-2026-12-19.mjs
           node scripts/audit-static-site.mjs
           node scripts/audit-seo.mjs .
 

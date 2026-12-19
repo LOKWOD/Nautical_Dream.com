@@ -9238,5 +9238,83 @@
     "query": "Conceptual water, forecast, PFD, clothing, reboarding and rescue fields; not a live condition or product image",
     "width": 1200,
     "height": 900
+  },
+  "control-cable-system-fit-hero": {
+    "localPath": "assets/editorial/control-cable-system-fit-hero.webp",
+    "title": "Boat throttle and shift control-cable fit board",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual control, cable family, end fitting, travel, route and acceptance checks; not a product or rigging diagram",
+    "width": 1600,
+    "height": 900
+  },
+  "control-cable-system-fit-card": {
+    "localPath": "assets/editorial/control-cable-system-fit-card.webp",
+    "title": "Boat control-cable fit card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual control, cable, end, travel, length and test fields; not a product image",
+    "width": 1200,
+    "height": 900
+  },
+  "skaneateles-dec-launch-hero": {
+    "localPath": "assets/editorial/skaneateles-dec-launch-hero.webp",
+    "title": "Skaneateles Lake DEC launch workflow",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual Fire Lane 15 facility, ramp, 24-rig capacity, weather, proof run and clean checks; not a place photo, map or current condition",
+    "width": 1600,
+    "height": 900
+  },
+  "skaneateles-dec-launch-card": {
+    "localPath": "assets/editorial/skaneateles-dec-launch-card.webp",
+    "title": "Skaneateles Lake DEC launch card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual Fire Lane 15, ramp, 24-rig capacity, route, return and clean checks; not a current facility view",
+    "width": 1200,
+    "height": 900
+  },
+  "stolen-boat-recovery-file-hero": {
+    "localPath": "assets/editorial/stolen-boat-recovery-file-hero.webp",
+    "title": "Stolen-boat recovery evidence plan",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual HIN, engine, trailer, photo, police and insurer checks; not a police form, policy or security guarantee",
+    "width": 1600,
+    "height": 900
+  },
+  "stolen-boat-recovery-file-card": {
+    "localPath": "assets/editorial/stolen-boat-recovery-file-card.webp",
+    "title": "Stolen-boat evidence card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual HIN, engine, trailer, evidence, report and recovery fields; not a real theft or product image",
+    "width": 1200,
+    "height": 900
   }
 }

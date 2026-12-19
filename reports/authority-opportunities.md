@@ -1,5 +1,15 @@
 # Authority opportunities
 
+## 2026-12-19 — 18-field control-cable record and three reciprocal clusters
+
+No outreach was sent. Today’s main citation-ready authority asset is an eighteen-field control-cable record that makes control identity, cable family, end fittings, travel, length, route and acceptance one auditable system. The Skaneateles page adds a sixteen-gate exact-access record, the theft page adds an eighteen-field recovery evidence card, and six established pages now link reciprocally into the new clusters.
+
+| Target | Contact route | Asset match | Honest pitch angle | Status |
+|---|---|---|---|---|
+| Dometic Marine support | https://www.dometic.com/en-us/support | `boat-throttle-shift-control-cable-type-end-fitting-travel-length-route-guide.html` | Invite correction of the public-source distinction among OEM-type, 3300/33C and application-specific control cables; do not request endorsement. | Qualified manufacturer-resource opportunity; not contacted |
+| NYSDEC Region 7 / Onondaga County boating access | https://dec.ny.gov/about/contact-us | `skaneateles-lake-dec-fire-lane-15-family-boat-launch-guide.html` | Invite correction of the current 24-space listing and Fire Lane 15 identification while directing live-condition questions to DEC. | Qualified local-resource opportunity; not contacted |
+| National Insurance Crime Bureau consumer education | https://www.nicb.org/contact-us | `stolen-boat-theft-report-hin-engine-trailer-evidence-recovery-plan.html` | Invite correction of the HIN, engine, trailer, evidence-preservation and police-first response workflow; do not request endorsement. | Qualified national resource opportunity; not contacted |
+
 ## 2026-12-18 — 20-field battery-cable record and three reciprocal clusters
 
 No outreach was sent. Today’s main citation-ready authority asset is a twenty-field battery-cable record that makes ampacity, voltage drop, cable construction, lug fit, crimp control, protection, routing and acceptance one auditable system. The Keuka page adds a sixteen-gate facility record, the cold-water page adds an eighteen-gate go/no-go card, and six established pages now link reciprocally into the new clusters.
