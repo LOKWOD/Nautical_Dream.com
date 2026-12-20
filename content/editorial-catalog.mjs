@@ -1,5 +1,6 @@
 export const catalog = {
   destinations: [
+    ["lake-anna-state-park-boat-launch-low-water-capacity-family-guide.html", "Lake Anna State Park Boat Launch: Low-Water Ramp Gate, Park Capacity and a Short Family Proof Run"],
     ["skaneateles-lake-dec-fire-lane-15-family-boat-launch-guide.html", "Skaneateles Lake From the DEC Launch: Fire Lane 15, 24 Trailer Spaces and a Short Family Proof Run"],
     ["keuka-lake-state-park-family-boat-launch-guide.html", "Keuka Lake State Park With a Family Boat: Ramp, Trailer Lot, Slip and Short Branchport Run"],
     ["j-percy-priest-lake-anderson-road-day-use-family-boat-launch-guide.html", "J. Percy Priest Lake From Anderson Road Day Use: A Family Launch Plan for Fees, Weekend Capacity and a Short Return"],
@@ -109,6 +110,7 @@ export const catalog = {
     ["erie-canal-guide.html", "Erie Canal Boating Guide"],
   ],
   guides: [
+    ["boat-trailer-tire-size-load-range-service-description-wheel-valve-inflation-fit-guide.html", "Boat Trailer Tire Replacement: Match Size, Load Capacity, Service Description, Wheel, Valve and Cold Inflation"],
     ["boat-throttle-shift-control-cable-type-end-fitting-travel-length-route-guide.html", "Boat Throttle and Shift Cables: Match Control Type, End Fittings, Travel, Length and Route Before Replacement"],
     ["boat-battery-cable-lug-gauge-length-stud-crimp-fit-guide.html", "Boat Battery Cables and Lugs: Match Gauge, Length, Stud, Crimp and Circuit Before Buying"],
     ["boat-marine-hose-clamp-system-hose-fitting-band-range-material-fit-guide.html", "Marine Hose Clamps on a Boat: Match the System, Hose, Fitting, Band, Material and Range Before Buying"],
@@ -218,6 +220,7 @@ export const catalog = {
     ["best-life-jackets.html", "Best Life Jackets for Boating"],
   ],
   journal: [
+    ["alcohol-free-boat-day-sober-operator-passenger-risk-dockside-handoff-plan.html", "Alcohol-Free Boat Day Plan: Sober Operator, Passenger Risk, Dockside Pause and Safe Ride Home"],
     ["stolen-boat-theft-report-hin-engine-trailer-evidence-recovery-plan.html", "If a Boat Is Stolen: Build the HIN, Engine, Trailer, Police and Insurance Recovery File Before You Need It"],
     ["cold-water-boating-go-no-go-immersion-recovery-plan.html", "Cold-Water Boating: Build a Go/No-Go, Immersion and Recovery Plan Before Launch"],
     ["family-boat-day-epilepsy-seizure-action-water-safety-handoff-plan.html", "Family Boat Day With Epilepsy: Build a Seizure Action, Water-Safety and Emergency Handoff Plan"],

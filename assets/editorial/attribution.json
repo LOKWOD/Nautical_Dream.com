@@ -9316,5 +9316,83 @@
     "query": "Conceptual HIN, engine, trailer, evidence, report and recovery fields; not a real theft or product image",
     "width": 1200,
     "height": 900
+  },
+  "trailer-tire-fit-hero": {
+    "localPath": "assets/editorial/trailer-tire-fit-hero.webp",
+    "title": "Boat trailer tire system-fit board",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual trailer label, load, tire, wheel, valve and acceptance checks; not a product photo, tire inspection or mounting instruction",
+    "width": 1600,
+    "height": 900
+  },
+  "trailer-tire-fit-card": {
+    "localPath": "assets/editorial/trailer-tire-fit-card.webp",
+    "title": "Boat trailer tire fit card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual trailer label, load, size, wheel, valve and pressure fields; not a product image",
+    "width": 1200,
+    "height": 900
+  },
+  "lake-anna-low-water-launch-hero": {
+    "localPath": "assets/editorial/lake-anna-low-water-launch-hero.webp",
+    "title": "Lake Anna State Park launch workflow",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual live notice, capacity, low-water ramp, weather, proof-run and return checks; not a place photo, map or current condition",
+    "width": 1600,
+    "height": 900
+  },
+  "lake-anna-low-water-launch-card": {
+    "localPath": "assets/editorial/lake-anna-low-water-launch-card.webp",
+    "title": "Lake Anna State Park low-water card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual notice, capacity, ramp, family, proof-run and fallback checks; not a current facility view",
+    "width": 1200,
+    "height": 900
+  },
+  "alcohol-free-boat-day-hero": {
+    "localPath": "assets/editorial/alcohol-free-boat-day-hero.webp",
+    "title": "Alcohol-free boat-day handoff plan",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual operator, passenger, dock-stop, key, ride-home and emergency checks; not a sobriety test or real event",
+    "width": 1600,
+    "height": 900
+  },
+  "alcohol-free-boat-day-card": {
+    "localPath": "assets/editorial/alcohol-free-boat-day-card.webp",
+    "title": "Sober operator handoff card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual operator, no-alcohol, passenger, dock, key and ride-home fields; not a sobriety test or product image",
+    "width": 1200,
+    "height": 900
   }
 }

@@ -1,5 +1,15 @@
 # Authority opportunities
 
+## 2026-12-20 — 18-field trailer-tire record and three reciprocal clusters
+
+No outreach was sent. Today’s main citation-ready authority asset is an eighteen-field trailer-tire fit record that joins certification-label data, actual loaded requirement, complete service description, wheel, valve, clearance and cold inflation. The Lake Anna page adds a sixteen-gate live-condition access card, the alcohol-free page adds a twelve-field operator handoff, and six established pages now link reciprocally into the new clusters.
+
+| Target | Contact route | Asset match | Honest pitch angle | Status |
+|---|---|---|---|---|
+| Dexter Axle technical support | https://www.dextergroup.com/contact-us | `boat-trailer-tire-size-load-range-service-description-wheel-valve-inflation-fit-guide.html` | Invite correction of the public-source explanation of wheel-position load, tire/wheel matching and cold inflation; do not request endorsement. | Qualified manufacturer-resource opportunity; not contacted |
+| Lake Anna State Park | https://www.dcr.virginia.gov/state-parks/lake-anna | `lake-anna-state-park-boat-launch-low-water-capacity-family-guide.html` | Invite correction of the live-notice, park-capacity and low-water launch workflow while directing current-condition questions to the park. | Qualified local-resource opportunity; not contacted |
+| U.S. Coast Guard Boating Safety Division | https://www.uscgboating.org/contact.aspx | `alcohol-free-boat-day-sober-operator-passenger-risk-dockside-handoff-plan.html` | Invite correction of the no-threshold operator and passenger-risk summary; do not request endorsement. | Qualified national safety-resource opportunity; not contacted |
+
 ## 2026-12-19 — 18-field control-cable record and three reciprocal clusters
 
 No outreach was sent. Today’s main citation-ready authority asset is an eighteen-field control-cable record that makes control identity, cable family, end fittings, travel, length, route and acceptance one auditable system. The Skaneateles page adds a sixteen-gate exact-access record, the theft page adds an eighteen-field recovery evidence card, and six established pages now link reciprocally into the new clusters.

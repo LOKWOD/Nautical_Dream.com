@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-19T16:18:28.012Z",
+  "generatedAt": "2026-12-20T16:33:36.726Z",
   "amazonConfigured": true,
   "amazonAssociateTag": "nauticaldr087-20",
   "totals": {
-    "eligiblePages": 369,
-    "commercialLinks": 585,
-    "activeAffiliateLinks": 585,
+    "eligiblePages": 372,
+    "commercialLinks": 588,
+    "activeAffiliateLinks": 588,
     "directAffiliateLinks": 0,
-    "amazonAffiliateLinks": 585,
+    "amazonAffiliateLinks": 588,
     "fallbackLinks": 0,
-    "changedPages": 185
+    "changedPages": 74
   },
   "links": [
     {
@@ -3627,6 +3627,39 @@
       "visibleText": "Compare trailer lug-wrench and socket sets on Amazon",
       "originalUrl": "https://www.nhtsa.gov/vehicle-safety/tires",
       "destinationUrl": "https://www.amazon.com/s?k=trailer+lug+wrench+and+socket+set&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-trailer-tire-size-load-range-service-description-wheel-valve-inflation-fit-guide.html",
+      "key": "boat-trailer-tire-size-load-range-service-description-wheel-valve-inflation-fit-guide.html::st-boat-trailer-tire-with-published-size-load-index-speed-rating-maximum-load-and-cold-inf",
+      "product": "ST boat trailer tire with published size load index speed rating maximum load and cold inflation",
+      "visibleText": "Compare documented ST trailer tires",
+      "originalUrl": "https://www.amazon.com/s?k=ST+boat+trailer+tire+published+size+load+index+speed+rating",
+      "destinationUrl": "https://www.amazon.com/s?k=ST+boat+trailer+tire+with+published+size+load+index+speed+rating+maximum+load+and+cold+inflation&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-trailer-tire-size-load-range-service-description-wheel-valve-inflation-fit-guide.html",
+      "key": "boat-trailer-tire-size-load-range-service-description-wheel-valve-inflation-fit-guide.html::boat-trailer-tire-and-wheel-assembly-with-published-tire-capacity-wheel-dimensions-load-ra",
+      "product": "boat trailer tire and wheel assembly with published tire capacity wheel dimensions load rating pressure rating and bolt pattern",
+      "visibleText": "Compare documented tire-and-wheel assemblies",
+      "originalUrl": "https://www.amazon.com/s?k=boat+trailer+tire+wheel+assembly+published+wheel+load+pressure+rating",
+      "destinationUrl": "https://www.amazon.com/s?k=boat+trailer+tire+and+wheel+assembly+with+published+tire+capacity+wheel+dimensions+load+rating+pressure+rating+and+bolt+pattern&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-trailer-tire-size-load-range-service-description-wheel-valve-inflation-fit-guide.html",
+      "key": "boat-trailer-tire-size-load-range-service-description-wheel-valve-inflation-fit-guide.html::trailer-tire-valve-stem-with-published-wheel-hole-fit-construction-and-pressure-rating",
+      "product": "trailer tire valve stem with published wheel hole fit construction and pressure rating",
+      "visibleText": "Compare documented trailer-tire valves",
+      "originalUrl": "https://www.amazon.com/s?k=high+pressure+trailer+tire+valve+stem+published+psi+wheel+hole+fit",
+      "destinationUrl": "https://www.amazon.com/s?k=trailer+tire+valve+stem+with+published+wheel+hole+fit+construction+and+pressure+rating&tag=nauticaldr087-20",
       "retailer": "Amazon",
       "active": true,
       "source": "amazon-search"
