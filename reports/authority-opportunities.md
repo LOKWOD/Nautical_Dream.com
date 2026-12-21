@@ -1,5 +1,15 @@
 # Authority opportunities
 
+## 2026-12-21 — Sixteen-field bilge record and inclusive fit cluster
+
+No outreach was sent. Today’s main citation-ready authority asset is a sixteen-field bilge-discharge record joining pump identity, hose bore, rise, bends, thru-hull, anti-siphon protection, check-valve limits and acceptance testing. The museum guide adds a fourteen-gate live-source conflict resolver, the life-jacket guide adds a fourteen-field extended-size fit record, and six established pages now link reciprocally into the new clusters.
+
+| Target | Contact route | Asset match | Honest pitch angle | Status |
+|---|---|---|---|---|
+| Xylem Rule technical support | https://www.xylem.com/en-us/support/contact-us/ | `boat-bilge-pump-discharge-hose-thru-hull-vented-loop-check-valve-fit-guide.html` | Invite correction of the manual-based explanation of discharge restrictions and check-valve limits; do not request endorsement. | Qualified manufacturer-resource opportunity; not contacted |
+| Finger Lakes Boating Museum | https://www.flbm.org/visit | `finger-lakes-boating-museum-family-shore-day-hammondsport-guide.html` | Share the documented hours/admission conflict and invite a corrected canonical visit source; do not demand a link. | Qualified local-resource opportunity; not contacted |
+| U.S. Coast Guard Boating Safety Division | https://www.uscgboating.org/contact.aspx | `life-jacket-fit-large-adults-extended-size-chest-range-buoyancy-activity-guide.html` | Invite correction of the inclusive label-and-fit workflow and terminology; do not request endorsement. | Qualified national safety-resource opportunity; not contacted |
+
 ## 2026-12-20 — 18-field trailer-tire record and three reciprocal clusters
 
 No outreach was sent. Today’s main citation-ready authority asset is an eighteen-field trailer-tire fit record that joins certification-label data, actual loaded requirement, complete service description, wheel, valve, clearance and cold inflation. The Lake Anna page adds a sixteen-gate live-condition access card, the alcohol-free page adds a twelve-field operator handoff, and six established pages now link reciprocally into the new clusters.

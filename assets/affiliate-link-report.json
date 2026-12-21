@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-20T16:33:36.726Z",
+  "generatedAt": "2026-12-21T16:56:51.544Z",
   "amazonConfigured": true,
   "amazonAssociateTag": "nauticaldr087-20",
   "totals": {
-    "eligiblePages": 372,
-    "commercialLinks": 588,
-    "activeAffiliateLinks": 588,
+    "eligiblePages": 375,
+    "commercialLinks": 594,
+    "activeAffiliateLinks": 594,
     "directAffiliateLinks": 0,
-    "amazonAffiliateLinks": 588,
+    "amazonAffiliateLinks": 594,
     "fallbackLinks": 0,
-    "changedPages": 74
+    "changedPages": 2
   },
   "links": [
     {
@@ -844,6 +844,39 @@
       "visibleText": "Compare marine high-water bilge alarms",
       "originalUrl": "https://www.xylem.com/en-us/brands/rule/",
       "destinationUrl": "https://www.amazon.com/s?k=marine+high+water+bilge+alarm&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-bilge-pump-discharge-hose-thru-hull-vented-loop-check-valve-fit-guide.html",
+      "key": "boat-bilge-pump-discharge-hose-thru-hull-vented-loop-check-valve-fit-guide.html::smooth-bore-reinforced-marine-bilge-pump-hose-with-published-inside-diameter-bend-radius-a",
+      "product": "smooth-bore reinforced marine bilge-pump hose with published inside diameter bend radius and pump compatibility",
+      "visibleText": "Compare documented smooth-bore bilge hose",
+      "originalUrl": "https://www.amazon.com/s?k=smooth+bore+reinforced+marine+bilge+pump+hose+published+inside+diameter",
+      "destinationUrl": "https://www.amazon.com/s?k=smooth-bore+reinforced+marine+bilge-pump+hose+with+published+inside+diameter+bend+radius+and+pump+compatibility&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-bilge-pump-discharge-hose-thru-hull-vented-loop-check-valve-fit-guide.html",
+      "key": "boat-bilge-pump-discharge-hose-thru-hull-vented-loop-check-valve-fit-guide.html::marine-bilge-pump-discharge-fitting-with-published-pump-model-fit-hose-barb-diameter-mater",
+      "product": "marine bilge-pump discharge fitting with published pump model fit hose-barb diameter material and geometry",
+      "visibleText": "Compare documented discharge fittings",
+      "originalUrl": "https://www.amazon.com/s?k=marine+bilge+pump+discharge+fitting+published+hose+barb+size",
+      "destinationUrl": "https://www.amazon.com/s?k=marine+bilge-pump+discharge+fitting+with+published+pump+model+fit+hose-barb+diameter+material+and+geometry&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-bilge-pump-discharge-hose-thru-hull-vented-loop-check-valve-fit-guide.html",
+      "key": "boat-bilge-pump-discharge-hose-thru-hull-vented-loop-check-valve-fit-guide.html::marine-stainless-hose-clamp-with-published-band-material-width-and-clamping-range-for-matc",
+      "product": "marine stainless hose clamp with published band material width and clamping range for matched bilge hose and barb",
+      "visibleText": "Compare documented marine hose clamps",
+      "originalUrl": "https://www.amazon.com/s?k=marine+316+stainless+hose+clamp+published+clamping+range+bilge+hose",
+      "destinationUrl": "https://www.amazon.com/s?k=marine+stainless+hose+clamp+with+published+band+material+width+and+clamping+range+for+matched+bilge+hose+and+barb&tag=nauticaldr087-20",
       "retailer": "Amazon",
       "active": true,
       "source": "amazon-search"
@@ -4980,6 +5013,39 @@
       "visibleText": "Check current price",
       "originalUrl": "https://viaircorp.com/collections/portables/products/88p-portable-compressor-kit",
       "destinationUrl": "https://www.amazon.com/s?k=VIAIR+88P+Portable+Air+Compressor&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "life-jacket-fit-large-adults-extended-size-chest-range-buoyancy-activity-guide.html",
+      "key": "life-jacket-fit-large-adults-extended-size-chest-range-buoyancy-activity-guide.html::uscg-approved-extended-size-adult-foam-life-jacket-with-published-chest-range-user-limits-",
+      "product": "USCG-approved extended-size adult foam life jacket with published chest range user limits activity warnings and closure instructions",
+      "visibleText": "Compare extended-size foam life jackets",
+      "originalUrl": "https://www.amazon.com/s?k=USCG+approved+extended+size+adult+foam+life+jacket+published+chest+range",
+      "destinationUrl": "https://www.amazon.com/s?k=USCG-approved+extended-size+adult+foam+life+jacket+with+published+chest+range+user+limits+activity+warnings+and+closure+instructions&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "life-jacket-fit-large-adults-extended-size-chest-range-buoyancy-activity-guide.html",
+      "key": "life-jacket-fit-large-adults-extended-size-chest-range-buoyancy-activity-guide.html::uscg-approved-extended-size-adult-inflatable-life-jacket-with-published-chest-range-perfor",
+      "product": "USCG-approved extended-size adult inflatable life jacket with published chest range performance level wear conditions and rearm instructions",
+      "visibleText": "Compare extended-size inflatable life jackets",
+      "originalUrl": "https://www.amazon.com/s?k=USCG+approved+extended+size+adult+inflatable+life+jacket+published+chest+range",
+      "destinationUrl": "https://www.amazon.com/s?k=USCG-approved+extended-size+adult+inflatable+life+jacket+with+published+chest+range+performance+level+wear+conditions+and+rearm+instructions&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "life-jacket-fit-large-adults-extended-size-chest-range-buoyancy-activity-guide.html",
+      "key": "life-jacket-fit-large-adults-extended-size-chest-range-buoyancy-activity-guide.html::uscg-approved-extended-size-high-back-adult-boating-life-jacket-with-published-chest-range",
+      "product": "USCG-approved extended-size high-back adult boating life jacket with published chest range activity limits and seat-compatible design",
+      "visibleText": "Compare extended-size high-back life jackets",
+      "originalUrl": "https://www.amazon.com/s?k=USCG+approved+extended+size+high+back+boating+life+jacket+published+chest+range",
+      "destinationUrl": "https://www.amazon.com/s?k=USCG-approved+extended-size+high-back+adult+boating+life+jacket+with+published+chest+range+activity+limits+and+seat-compatible+design&tag=nauticaldr087-20",
       "retailer": "Amazon",
       "active": true,
       "source": "amazon-search"

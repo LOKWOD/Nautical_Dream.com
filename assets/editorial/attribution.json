@@ -9394,5 +9394,83 @@
     "query": "Conceptual operator, no-alcohol, passenger, dock, key and ride-home fields; not a sobriety test or product image",
     "width": 1200,
     "height": 900
+  },
+  "bilge-discharge-fit-hero": {
+    "localPath": "assets/editorial/bilge-discharge-fit-hero.webp",
+    "title": "Bilge-pump discharge system-fit board",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual pump outlet, hose bore, rise, bends, thru-hull, anti-siphon, check-valve and acceptance record; not a plumbing diagram or installation instruction",
+    "width": 1600,
+    "height": 900
+  },
+  "bilge-discharge-fit-card": {
+    "localPath": "assets/editorial/bilge-discharge-fit-card.webp",
+    "title": "Bilge-pump discharge fit card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual outlet, hose ID, rise, bends, thru-hull and test fields; not a product image",
+    "width": 1200,
+    "height": 900
+  },
+  "flbm-family-shore-day-hero": {
+    "localPath": "assets/editorial/flbm-family-shore-day-hero.webp",
+    "title": "Finger Lakes Boating Museum family visit workflow",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual date, hours, admission, galleries, shops, child route, Pat II and exit plan; not a place photograph, floor plan or current schedule",
+    "width": 1600,
+    "height": 900
+  },
+  "flbm-family-shore-day-card": {
+    "localPath": "assets/editorial/flbm-family-shore-day-card.webp",
+    "title": "Finger Lakes Boating Museum family shore-day card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual museum hours, admission, route, shop, child and seasonal cruise checks; not a current facility view",
+    "width": 1200,
+    "height": 900
+  },
+  "large-adult-pfd-fit-hero": {
+    "localPath": "assets/editorial/large-adult-pfd-fit-hero.webp",
+    "title": "Extended-size adult life-jacket fit board",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual approval, chest range, closure, buoyancy, activity, ride-up, seat and recheck fields; not a product, approval label or fit claim",
+    "width": 1600,
+    "height": 900
+  },
+  "large-adult-pfd-fit-card": {
+    "localPath": "assets/editorial/large-adult-pfd-fit-card.webp",
+    "title": "Extended-size adult life-jacket fit card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual label, range, closure, lift, movement and acceptance checks; not a product image or individual fit approval",
+    "width": 1200,
+    "height": 900
   }
 }
