@@ -9472,5 +9472,83 @@
     "query": "Conceptual label, range, closure, lift, movement and acceptance checks; not a product image or individual fit approval",
     "width": 1200,
     "height": 900
+  },
+  "damage-control-kit-hero": {
+    "localPath": "assets/editorial/damage-control-kit-hero.webp",
+    "title": "Emergency leak-control station board",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual opening map, plug, patch, clamp, light, access, monitoring and exit fields; not a repair diagram or product image",
+    "width": 1600,
+    "height": 900
+  },
+  "damage-control-kit-card": {
+    "localPath": "assets/editorial/damage-control-kit-card.webp",
+    "title": "Emergency leak-control station card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual map, match, stage, call, monitor and exit fields; not a product image",
+    "width": 1200,
+    "height": 900
+  },
+  "burnside-launch-hero": {
+    "localPath": "assets/editorial/burnside-launch-hero.webp",
+    "title": "General Burnside Island family launch board",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual facility, ramp, lane, dock, lake, weather, rule and return checks; not a place photograph, map or current condition",
+    "width": 1600,
+    "height": 900
+  },
+  "burnside-launch-card": {
+    "localPath": "assets/editorial/burnside-launch-card.webp",
+    "title": "General Burnside launch gate card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual identity, status, water, parking, weather and return checks; not a current facility view",
+    "width": 1200,
+    "height": 900
+  },
+  "visual-communication-board-hero": {
+    "localPath": "assets/editorial/visual-communication-board-hero.webp",
+    "title": "Passenger visual communication board",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual stop, slow, help, pain, temperature, bathroom, return and emergency messages; not a clinical AAC system or universal symbols",
+    "width": 1600,
+    "height": 900
+  },
+  "visual-communication-board-card": {
+    "localPath": "assets/editorial/visual-communication-board-card.webp",
+    "title": "Two-way passenger communication card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual ask, add, place, point, acknowledge and review workflow; not a clinical AAC device",
+    "width": 1200,
+    "height": 900
   }
 }

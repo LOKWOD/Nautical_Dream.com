@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-21T16:56:51.544Z",
+  "generatedAt": "2026-12-22T16:17:51.244Z",
   "amazonConfigured": true,
   "amazonAssociateTag": "nauticaldr087-20",
   "totals": {
-    "eligiblePages": 375,
-    "commercialLinks": 594,
-    "activeAffiliateLinks": 594,
+    "eligiblePages": 378,
+    "commercialLinks": 597,
+    "activeAffiliateLinks": 597,
     "directAffiliateLinks": 0,
-    "amazonAffiliateLinks": 594,
+    "amazonAffiliateLinks": 597,
     "fallbackLinks": 0,
-    "changedPages": 2
+    "changedPages": 10
   },
   "links": [
     {
@@ -1647,6 +1647,39 @@
       "visibleText": "Check current price",
       "originalUrl": "https://www.standardhorizon.com/indexVS.cfm?cmd=DisplayProducts&ProdCatID=83",
       "destinationUrl": "https://www.amazon.com/s?k=Standard+Horizon+Eclipse+GX1400G+VHF+Radio&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-emergency-leak-plug-damage-control-kit-fit-location-guide.html",
+      "key": "boat-emergency-leak-plug-damage-control-kit-fit-location-guide.html::marine-tapered-softwood-emergency-plugs-with-published-diameter-range-and-individual-tethe",
+      "product": "marine tapered softwood emergency plugs with published diameter range and individual tethering for mapped through-hulls",
+      "visibleText": "Compare mapped tapered softwood plug sets",
+      "originalUrl": "https://www.amazon.com/s?k=marine+tapered+softwood+emergency+plugs+size+range",
+      "destinationUrl": "https://www.amazon.com/s?k=marine+tapered+softwood+emergency+plugs+with+published+diameter+range+and+individual+tethering+for+mapped+through-hulls&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-emergency-leak-plug-damage-control-kit-fit-location-guide.html",
+      "key": "boat-emergency-leak-plug-damage-control-kit-fit-location-guide.html::marine-compressible-emergency-leak-control-cone-with-published-dimensions-temporary-use-in",
+      "product": "marine compressible emergency leak-control cone with published dimensions temporary-use instructions and storage limits",
+      "visibleText": "Compare documented compressible emergency cones",
+      "originalUrl": "https://www.amazon.com/s?k=marine+compressible+emergency+leak+plug+published+size",
+      "destinationUrl": "https://www.amazon.com/s?k=marine+compressible+emergency+leak-control+cone+with+published+dimensions+temporary-use+instructions+and+storage+limits&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-emergency-leak-plug-damage-control-kit-fit-location-guide.html",
+      "key": "boat-emergency-leak-plug-damage-control-kit-fit-location-guide.html::marine-temporary-hose-patch-and-clamp-kit-with-published-hose-diameter-range-band-material",
+      "product": "marine temporary hose patch and clamp kit with published hose diameter range band material and compatibility limits",
+      "visibleText": "Compare documented hose-patch and clamp kits",
+      "originalUrl": "https://www.amazon.com/s?k=marine+damage+control+hose+patch+clamp+kit",
+      "destinationUrl": "https://www.amazon.com/s?k=marine+temporary+hose+patch+and+clamp+kit+with+published+hose+diameter+range+band+material+and+compatibility+limits&tag=nauticaldr087-20",
       "retailer": "Amazon",
       "active": true,
       "source": "amazon-search"

@@ -1,5 +1,6 @@
 export const catalog = {
   destinations: [
+    ["lake-cumberland-general-burnside-island-state-park-family-boat-launch-guide.html", "General Burnside Island State Park on Lake Cumberland: Verify the Ramp, Separate the Marina and Build a Family Launch-and-Return Plan"],
     ["finger-lakes-boating-museum-family-shore-day-hammondsport-guide.html", "Finger Lakes Boating Museum in Hammondsport: Resolve the Hours, Build a 90-Minute Family Route and Treat Pat II as a Seasonal Add-On"],
     ["lake-anna-state-park-boat-launch-low-water-capacity-family-guide.html", "Lake Anna State Park Boat Launch: Low-Water Ramp Gate, Park Capacity and a Short Family Proof Run"],
     ["skaneateles-lake-dec-fire-lane-15-family-boat-launch-guide.html", "Skaneateles Lake From the DEC Launch: Fire Lane 15, 24 Trailer Spaces and a Short Family Proof Run"],
@@ -111,6 +112,7 @@ export const catalog = {
     ["erie-canal-guide.html", "Erie Canal Boating Guide"],
   ],
   guides: [
+    ["boat-emergency-leak-plug-damage-control-kit-fit-location-guide.html", "Boat Emergency Leak-Plug and Damage-Control Kit: Match Tapered Plugs, Soft Cones, Patches, Clamps and Stowage to the Actual Openings"],
     ["boat-bilge-pump-discharge-hose-thru-hull-vented-loop-check-valve-fit-guide.html", "Boat Bilge-Pump Discharge Plumbing: Match Hose, Rise, Bends, Thru-Hull, Anti-Siphon Protection and Check-Valve Limits"],
     ["boat-trailer-tire-size-load-range-service-description-wheel-valve-inflation-fit-guide.html", "Boat Trailer Tire Replacement: Match Size, Load Capacity, Service Description, Wheel, Valve and Cold Inflation"],
     ["boat-throttle-shift-control-cable-type-end-fitting-travel-length-route-guide.html", "Boat Throttle and Shift Cables: Match Control Type, End Fittings, Travel, Length and Route Before Replacement"],
@@ -222,6 +224,7 @@ export const catalog = {
     ["best-life-jackets.html", "Best Life Jackets for Boating"],
   ],
   journal: [
+    ["boat-passenger-visual-communication-board-aac-safety-briefing-guide.html", "Boat Passenger Visual Communication Board: Build a Respectful Point-to-Message Safety Briefing Without Replacing a Person’s AAC"],
     ["life-jacket-fit-large-adults-extended-size-chest-range-buoyancy-activity-guide.html", "Life Jackets for Larger Adults: Match the Published Chest Range, Buoyancy, Activity Limits and Ride-Up Fit"],
     ["alcohol-free-boat-day-sober-operator-passenger-risk-dockside-handoff-plan.html", "Alcohol-Free Boat Day Plan: Sober Operator, Passenger Risk, Dockside Pause and Safe Ride Home"],
     ["stolen-boat-theft-report-hin-engine-trailer-evidence-recovery-plan.html", "If a Boat Is Stolen: Build the HIN, Engine, Trailer, Police and Insurance Recovery File Before You Need It"],

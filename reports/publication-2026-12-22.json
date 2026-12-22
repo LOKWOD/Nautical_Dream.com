@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-22",
+  "pages": [
+    {
+      "slug": "boat-emergency-leak-plug-damage-control-kit-fit-location-guide.html",
+      "title": "Boat Emergency Leak-Plug and Damage-Control Kit: Match Tapered Plugs, Soft Cones, Patches, Clamps and Stowage to the Actual Openings",
+      "label": "Authority-expansion"
+    },
+    {
+      "slug": "lake-cumberland-general-burnside-island-state-park-family-boat-launch-guide.html",
+      "title": "General Burnside Island State Park on Lake Cumberland: Verify the Ramp, Separate the Marina and Build a Family Launch-and-Return Plan",
+      "label": "Exploration"
+    },
+    {
+      "slug": "boat-passenger-visual-communication-board-aac-safety-briefing-guide.html",
+      "title": "Boat Passenger Visual Communication Board: Build a Respectful Point-to-Message Safety Briefing Without Replacing a Person’s AAC",
+      "label": "Exploration"
+    }
+  ],
+  "hubs": [
+    "gear.html",
+    "destinations.html",
+    "journal.html"
+  ],
+  "authorityAsset": "Sixteen-field emergency leak-control station card",
+  "status": "generated"
+}

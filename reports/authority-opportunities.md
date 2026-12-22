@@ -1,5 +1,15 @@
 # Authority opportunities
 
+## 2026-12-22 — Sixteen-field leak station and two-way communication resource
+
+No outreach was sent. Today’s main citation-ready asset is a sixteen-field emergency leak-control station joining mapped openings, plug forms, patch and clamp ranges, accessible stowage, continuous monitoring and an explicit exit threshold. The General Burnside guide adds a fifteen-gate live-source launch card, the passenger guide adds a customizable twelve-message response table, and six established pages now link reciprocally into the new clusters.
+
+| Target | Contact route | Asset match | Honest pitch angle | Status |
+|---|---|---|---|---|
+| U.S. Coast Guard Office of Auxiliary and Boating Safety | https://www.uscgboating.org/contact.aspx | `boat-emergency-leak-plug-damage-control-kit-fit-location-guide.html` | Invite correction of the conservative damage-control inventory and exit boundary; do not request endorsement. | Qualified national safety-resource opportunity; not contacted |
+| Kentucky State Parks — General Burnside | https://parks.ky.gov/contact-us | `lake-cumberland-general-burnside-island-state-park-family-boat-launch-guide.html` | Share the disclosed six-lane versus “multiple lanes” conflict and invite a canonical current-status route; do not demand a link. | Qualified local-resource opportunity; not contacted |
+| NIDCD Information Clearinghouse | https://www.nidcd.nih.gov/about/contact-us | `boat-passenger-visual-communication-board-aac-safety-briefing-guide.html` | Invite correction of the low-tech AAC framing and reinforce that the passenger’s established system remains primary; do not request endorsement. | Qualified federal information-resource opportunity; not contacted |
+
 ## 2026-12-21 — Sixteen-field bilge record and inclusive fit cluster
 
 No outreach was sent. Today’s main citation-ready authority asset is a sixteen-field bilge-discharge record joining pump identity, hose bore, rise, bends, thru-hull, anti-siphon protection, check-valve limits and acceptance testing. The museum guide adds a fourteen-gate live-source conflict resolver, the life-jacket guide adds a fourteen-field extended-size fit record, and six established pages now link reciprocally into the new clusters.
