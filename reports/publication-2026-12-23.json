@@ -1,0 +1,27 @@
+{
+  "date": "2026-12-23",
+  "pages": [
+    {
+      "slug": "onboard-marine-battery-charger-bank-chemistry-output-fit-guide.html",
+      "title": "Onboard Marine Battery Charger Fit Guide: Match Banks, Battery Chemistry, Charge Current, AC Input and Mounting Before You Buy",
+      "label": "Authority-expansion"
+    },
+    {
+      "slug": "mosquito-lake-state-park-ohio-family-boat-launch-ramp-choice-guide.html",
+      "title": "Mosquito Lake State Park Family Boating Guide: Choose the Right Ohio Ramp, Respect the SR 88 Activity Boundary and Plan the Return",
+      "label": "Exploration"
+    },
+    {
+      "slug": "used-boat-trailer-vin-title-registration-paperwork-buying-guide.html",
+      "title": "Used Boat Trailer Paperwork Check: Match the VIN, Seller, Title or Transferable Registration Before You Pay",
+      "label": "Exploration"
+    }
+  ],
+  "hubs": [
+    "gear.html",
+    "destinations.html",
+    "journal.html"
+  ],
+  "authorityAsset": "Eighteen-field onboard-charger fit worksheet",
+  "status": "generated"
+}

@@ -1,5 +1,15 @@
 # Authority opportunities
 
+## 2026-12-23 — Charger fit worksheet, official ramp matrix and purchase-hold card
+
+No outreach was sent. Today’s main citation-ready asset is an eighteen-field onboard-charger fit worksheet joining each battery and bank to chemistry, maker-approved current, AC input, cable routing, mounting and acceptance evidence. The Mosquito Lake guide adds an operator-aware official ramp matrix, the trailer guide adds a sixteen-field document hold card, and six established pages now link reciprocally into the new clusters.
+
+| Target | Contact route | Asset match | Honest pitch angle | Status |
+|---|---|---|---|---|
+| Minn Kota / Johnson Outdoors support | https://minnkota.johnsonoutdoors.com/us/support/contact-us | `onboard-marine-battery-charger-bank-chemistry-output-fit-guide.html` | Invite correction of the neutral fit worksheet’s interpretation of independent banks, current limits and installation boundaries; do not request endorsement. | Qualified manufacturer-source opportunity; not contacted |
+| Ohio DNR — Mosquito Lake State Park | https://ohiodnr.gov/help-center/contact-us | `mosquito-lake-state-park-ohio-family-boat-launch-ramp-choice-guide.html` | Share the operator-aware access matrix and invite a canonical live-status route or factual correction; do not demand a link. | Qualified local-resource opportunity; not contacted |
+| NHTSA Vehicle Product Information Catalog | https://vpic.nhtsa.dot.gov/Contact.aspx | `used-boat-trailer-vin-title-registration-paperwork-buying-guide.html` | Invite correction of the identity-versus-ownership boundary and trailer-label explanation; do not request endorsement. | Qualified federal information-resource opportunity; not contacted |
+
 ## 2026-12-22 — Sixteen-field leak station and two-way communication resource
 
 No outreach was sent. Today’s main citation-ready asset is a sixteen-field emergency leak-control station joining mapped openings, plug forms, patch and clamp ranges, accessible stowage, continuous monitoring and an explicit exit threshold. The General Burnside guide adds a fifteen-gate live-source launch card, the passenger guide adds a customizable twelve-message response table, and six established pages now link reciprocally into the new clusters.
@@ -675,4 +685,5 @@ No outreach was sent. These are corrections-first opportunities only; any future
 | American Boat & Yacht Council | https://abycinc.org/contact-us/ | `boat-cleat-fixed-folding-pop-up-backing-fit-guide.html` — twelve-field duty, line, strong-point, footprint, backing and drainage record | Ask for corrections to the H-40 strong-point boundary and offer the brand-neutral buyer worksheet as owner education without implying ABYC certification, product testing or plan approval | Qualified standards-resource opportunity; not contacted |
 | Onondaga County Parks — Jamesville Beach Park | https://onondagacountyparks.com/parks/jamesville-beach-park/ | `jamesville-beach-park-family-cartop-paddling-guide.html` — eight-gate closure, carry, facility, weather and return card | Request corrections to the November–March closure, hand-carry access, restroom winterization, fee and beach distinctions; offer the family pre-trip card only if operationally accurate | Qualified local-resource opportunity; not contacted |
 | U.S. Access Board | https://www.access-board.gov/contact/ | `wheelchair-passenger-family-boat-day-transfer-seating-plan.html` — twelve-field route, pier, transfer, seating and emergency-exit acceptance card | Invite corrections to the built-environment-versus-vessel boundary and offer the planning card as family education, never as ADA certification, clinical advice or a universal transfer method | Qualified accessibility-resource opportunity; not contacted |
+
 

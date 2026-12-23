@@ -9550,5 +9550,83 @@
     "query": "Conceptual ask, add, place, point, acknowledge and review workflow; not a clinical AAC device",
     "width": 1200,
     "height": 900
+  },
+  "onboard-charger-fit-hero": {
+    "localPath": "assets/editorial/onboard-charger-fit-hero.webp",
+    "title": "Onboard charger fit worksheet",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual battery-bank, chemistry, current, AC supply, cable and mounting fields; not a wiring diagram or product image",
+    "width": 1600,
+    "height": 900
+  },
+  "onboard-charger-fit-card": {
+    "localPath": "assets/editorial/onboard-charger-fit-card.webp",
+    "title": "Onboard charger fit card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual count, match, supply, route, mount and acceptance checks; not a product image",
+    "width": 1200,
+    "height": 900
+  },
+  "mosquito-lake-ramp-choice-hero": {
+    "localPath": "assets/editorial/mosquito-lake-ramp-choice-hero.webp",
+    "title": "Mosquito Lake ramp-choice matrix",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual access, operator, lane, dock, parking, activity-zone, weather and return checks; not a place photograph, map or current condition",
+    "width": 1600,
+    "height": 900
+  },
+  "mosquito-lake-ramp-choice-card": {
+    "localPath": "assets/editorial/mosquito-lake-ramp-choice-card.webp",
+    "title": "Mosquito Lake access card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual identity, capacity, operator, zone, condition and return checks; not a current facility view",
+    "width": 1200,
+    "height": 900
+  },
+  "trailer-paperwork-check-hero": {
+    "localPath": "assets/editorial/trailer-paperwork-check-hero.webp",
+    "title": "Used trailer paperwork board",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual VIN, seller, ownership, lien, bill of sale, state-rule and movement checks; not a title or legal opinion",
+    "width": 1600,
+    "height": 900
+  },
+  "trailer-paperwork-check-card": {
+    "localPath": "assets/editorial/trailer-paperwork-check-card.webp",
+    "title": "Used trailer purchase hold card",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual trailer, seller, document, lien, DMV and payment-release checks; not a legal document",
+    "width": 1200,
+    "height": 900
   }
 }

@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-22T16:17:51.244Z",
+  "generatedAt": "2026-12-23T16:35:10.526Z",
   "amazonConfigured": true,
   "amazonAssociateTag": "nauticaldr087-20",
   "totals": {
-    "eligiblePages": 378,
-    "commercialLinks": 597,
-    "activeAffiliateLinks": 597,
+    "eligiblePages": 381,
+    "commercialLinks": 600,
+    "activeAffiliateLinks": 600,
     "directAffiliateLinks": 0,
-    "amazonAffiliateLinks": 597,
+    "amazonAffiliateLinks": 600,
     "fallbackLinks": 0,
-    "changedPages": 10
+    "changedPages": 190
   },
   "links": [
     {
@@ -5805,6 +5805,39 @@
       "visibleText": "Compare flexible vinyl repair adhesive or filler systems",
       "originalUrl": "https://www.amazon.com/s?k=flexible+vinyl+repair+adhesive+filler+marine+upholstery",
       "destinationUrl": "https://www.amazon.com/s?k=flexible+vinyl+repair+adhesive+or+filler+system+for+compatible+marine+upholstery+with+explicit+backing+preparation+temperature+and+cure+documentation&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "onboard-marine-battery-charger-bank-chemistry-output-fit-guide.html",
+      "key": "onboard-marine-battery-charger-bank-chemistry-output-fit-guide.html::two-bank-marine-onboard-battery-charger-with-documented-independent-outputs-chemistry-prof",
+      "product": "two-bank marine onboard battery charger with documented independent outputs chemistry profiles input demand and ignition-protection status",
+      "visibleText": "Compare documented two-bank onboard chargers",
+      "originalUrl": "https://www.amazon.com/s?k=marine+onboard+battery+charger+two+bank+independent+profiles",
+      "destinationUrl": "https://www.amazon.com/s?k=two-bank+marine+onboard+battery+charger+with+documented+independent+outputs+chemistry+profiles+input+demand+and+ignition-protection+status&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "onboard-marine-battery-charger-bank-chemistry-output-fit-guide.html",
+      "key": "onboard-marine-battery-charger-bank-chemistry-output-fit-guide.html::three-bank-marine-onboard-battery-charger-with-documented-independent-outputs-supported-ch",
+      "product": "three-bank marine onboard battery charger with documented independent outputs supported chemistries lead length input demand and mounting limits",
+      "visibleText": "Compare documented three-bank onboard chargers",
+      "originalUrl": "https://www.amazon.com/s?k=marine+onboard+battery+charger+three+bank+independent",
+      "destinationUrl": "https://www.amazon.com/s?k=three-bank+marine+onboard+battery+charger+with+documented+independent+outputs+supported+chemistries+lead+length+input+demand+and+mounting+limits&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "onboard-marine-battery-charger-bank-chemistry-output-fit-guide.html",
+      "key": "onboard-marine-battery-charger-bank-chemistry-output-fit-guide.html::four-bank-marine-onboard-battery-charger-with-documented-independent-outputs-supported-pro",
+      "product": "four-bank marine onboard battery charger with documented independent outputs supported profiles input demand and installation instructions",
+      "visibleText": "Compare documented four-bank onboard chargers",
+      "originalUrl": "https://www.amazon.com/s?k=marine+onboard+battery+charger+four+bank+independent",
+      "destinationUrl": "https://www.amazon.com/s?k=four-bank+marine+onboard+battery+charger+with+documented+independent+outputs+supported+profiles+input+demand+and+installation+instructions&tag=nauticaldr087-20",
       "retailer": "Amazon",
       "active": true,
       "source": "amazon-search"
