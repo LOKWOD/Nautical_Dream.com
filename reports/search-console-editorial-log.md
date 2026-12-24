@@ -1,5 +1,9 @@
 # Search Console editorial decisions
 
+## 2026-12-24
+
+The December 23 report covered November 23–December 20. The homepage had 12 impressions, zero clicks and average position 5; used as a discovery-path signal only, not a page-selection or rewrite trigger. Ignored the 2- and 4-impression branded variants and single-impression hub rows. The report’s August sitemap snapshot is not evidence of current index counts; strengthened direct homepage, hub, sitemap and reciprocal discovery paths. No Data-led page.
+
 ## 2026-12-23
 
 - Report checked: `LOKWOD/site-analytics` generated 2026-12-16, covering 2026-11-16 through 2026-12-13. It is current at seven days old.

@@ -1,5 +1,9 @@
 # Authority opportunities
 
+## 2026-12-24
+
+Added a four-tab shared-boat operating ledger, a dockside eyewear compatibility check and an official-source split-party local planning matrix. Six reciprocal links extend the helm visibility, inland family planning and ownership records clusters. No outreach sent. One qualified opportunity: Pennsylvania DCNR, Beltzville State Park office (contact on the official park overview). Asset: Beltzville boat-and-beach meetup matrix. Angle: invite correction of the separate dock, beach and rental records and ask for the best official same-day information route. Not contacted.
+
 ## 2026-12-23 — Charger fit worksheet, official ramp matrix and purchase-hold card
 
 No outreach was sent. Today’s main citation-ready asset is an eighteen-field onboard-charger fit worksheet joining each battery and bank to chemistry, maker-approved current, AC input, cable routing, mounting and acceptance evidence. The Mosquito Lake guide adds an operator-aware official ramp matrix, the trailer guide adds a sixteen-field document hold card, and six established pages now link reciprocally into the new clusters.

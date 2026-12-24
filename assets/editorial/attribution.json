@@ -9628,5 +9628,83 @@
     "query": "Conceptual trailer, seller, document, lien, DMV and payment-release checks; not a legal document",
     "width": 1200,
     "height": 900
+  },
+  "helm-eyewear-check-hero": {
+    "localPath": "assets/editorial/helm-eyewear-check-hero.webp",
+    "title": "Boating Sunglasses: Check the Glare and Read the Helm",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Original illustration of the glare-versus-display decision. It does not depict a specific lens, chartplotter or test result.",
+    "width": 1600,
+    "height": 900
+  },
+  "helm-eyewear-check-card": {
+    "localPath": "assets/editorial/helm-eyewear-check-card.webp",
+    "title": "Can You Read the Helm Through Those Lenses?",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual water reflections and display panel beside an eyeglass outline",
+    "width": 1200,
+    "height": 900
+  },
+  "beltzville-split-day-hero": {
+    "localPath": "assets/editorial/beltzville-split-day-hero.webp",
+    "title": "Beltzville State Park: A Family Boat-and-Beach Day",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Original editorial planning diagram for Beltzville. It is not a map, a photo of the lake or a depiction of facility locations.",
+    "width": 1600,
+    "height": 900
+  },
+  "beltzville-split-day-card": {
+    "localPath": "assets/editorial/beltzville-split-day-card.webp",
+    "title": "Beltzville: Meet on Land, Not in the Rental Cove",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual parallel routes converging at a shore meetup point",
+    "width": 1200,
+    "height": 900
+  },
+  "shared-boat-ledger-hero": {
+    "localPath": "assets/editorial/shared-boat-ledger-hero.webp",
+    "title": "Shared Boat Ownership: A Booking, Expense and Maintenance Ledger",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Original editorial illustration. The depicted records are conceptual, not legal documents, bills or evidence of insurance coverage.",
+    "width": 1600,
+    "height": 900
+  },
+  "shared-boat-ledger-card": {
+    "localPath": "assets/editorial/shared-boat-ledger-card.webp",
+    "title": "One Boat, Two Households, One Ledger",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Conceptual shared-boat calendar, expense record and maintenance hold tiles",
+    "width": 1200,
+    "height": 900
   }
 }

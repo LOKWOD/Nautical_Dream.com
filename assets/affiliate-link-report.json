@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-23T16:35:10.526Z",
+  "generatedAt": "2026-12-24T16:54:15.450Z",
   "amazonConfigured": true,
   "amazonAssociateTag": "nauticaldr087-20",
   "totals": {
-    "eligiblePages": 381,
-    "commercialLinks": 600,
-    "activeAffiliateLinks": 600,
+    "eligiblePages": 383,
+    "commercialLinks": 602,
+    "activeAffiliateLinks": 602,
     "directAffiliateLinks": 0,
-    "amazonAffiliateLinks": 600,
+    "amazonAffiliateLinks": 602,
     "fallbackLinks": 0,
-    "changedPages": 190
+    "changedPages": 191
   },
   "links": [
     {
@@ -4243,6 +4243,28 @@
       "visibleText": "Check current price",
       "originalUrl": "https://www.kidde.com/home-safety/en/us/products/fire-safety/fire-extinguishers/marine-fire-extinguishers/",
       "destinationUrl": "https://www.amazon.com/s?k=Kidde+Marine+5-B%3AC+Fire+Extinguisher&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boating-sunglasses-polarized-chartplotter-helm-fit-guide.html",
+      "key": "boating-sunglasses-polarized-chartplotter-helm-fit-guide.html::polarized-uv400-wraparound-sunglasses",
+      "product": "polarized UV400 wraparound sunglasses",
+      "visibleText": "Compare polarized wraparound sunglasses with UV protection",
+      "originalUrl": "https://www.amazon.com/s?k=polarized%20UV400%20wraparound%20sunglasses",
+      "destinationUrl": "https://www.amazon.com/s?k=polarized+UV400+wraparound+sunglasses&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boating-sunglasses-polarized-chartplotter-helm-fit-guide.html",
+      "key": "boating-sunglasses-polarized-chartplotter-helm-fit-guide.html::non-polarized-uv400-wraparound-sunglasses",
+      "product": "non polarized UV400 wraparound sunglasses",
+      "visibleText": "Compare non-polarized wraparound sunglasses with UV protection",
+      "originalUrl": "https://www.amazon.com/s?k=non%20polarized%20UV400%20wraparound%20sunglasses",
+      "destinationUrl": "https://www.amazon.com/s?k=non+polarized+UV400+wraparound+sunglasses&tag=nauticaldr087-20",
       "retailer": "Amazon",
       "active": true,
       "source": "amazon-search"

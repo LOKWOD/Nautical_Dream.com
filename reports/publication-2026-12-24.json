@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-24",
+  "pages": [
+    {
+      "slug": "boating-sunglasses-polarized-chartplotter-helm-fit-guide.html",
+      "title": "Boating Sunglasses: Check the Glare and Read the Helm",
+      "label": "Authority-expansion"
+    },
+    {
+      "slug": "beltzville-state-park-family-boat-beach-day-plan.html",
+      "title": "Beltzville State Park: A Family Boat-and-Beach Day",
+      "label": "Exploration"
+    },
+    {
+      "slug": "shared-boat-co-owner-booking-expense-maintenance-ledger.html",
+      "title": "Shared Boat Ownership: A Booking, Expense and Maintenance Ledger",
+      "label": "Exploration"
+    }
+  ],
+  "hubs": [
+    "gear.html",
+    "destinations.html",
+    "journal.html"
+  ],
+  "authorityAsset": "Four-tab shared-boat operating ledger"
+}
