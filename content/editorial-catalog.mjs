@@ -1,5 +1,6 @@
 export const catalog = {
   destinations: [
+    ["corkers-creek-shad-landing-family-paddle-loop-guide.html", "Corkers Creek From Shad Landing: A Family Paddle With a Turnaround Plan"],
     ["beltzville-state-park-family-boat-beach-day-plan.html", "Beltzville State Park: A Family Boat-and-Beach Day"],
     ["mosquito-lake-state-park-ohio-family-boat-launch-ramp-choice-guide.html", "Mosquito Lake State Park Family Boating Guide: Choose the Right Ohio Ramp, Respect the SR 88 Activity Boundary and Plan the Return"],
     ["deans-cove-cayuga-lake-family-boat-launch-guide.html", "Dean's Cove Boat Launch With a Family Boat: Verify the Route 89 Ramp, West-Shore Wind and an Easy Return"],
@@ -92,6 +93,7 @@ export const catalog = {
     ["erie-canal-guide.html", "Erie Canal Boating Guide"],
   ],
   guides: [
+    ["marine-canvas-zipper-slider-molded-coil-fit-guide.html", "Marine Canvas Zipper Sliders: Match the Chain Before You Buy"],
     ["boating-sunglasses-polarized-chartplotter-helm-fit-guide.html", "Boating Sunglasses: Check the Glare and Read the Helm"],
     ["onboard-marine-battery-charger-bank-chemistry-output-fit-guide.html", "Onboard Marine Battery Charger Fit Guide: Match Banks, Battery Chemistry, Charge Current, AC Input and Mounting Before You Buy"],
     ["boat-storage-net-gear-hammock-pocket-fit-buying-guide.html", "Boat Storage Nets and Gear Hammocks: Match the Load, Mount, Reach, Drainage and Escape Path Before Buying"],
@@ -183,6 +185,7 @@ export const catalog = {
     ["best-life-jackets.html", "Best Life Jackets for Boating"],
   ],
   journal: [
+    ["nautical-chart-zoom-source-scale-tabletop-exercise.html", "What Chart Zoom Can’t Tell You: A Two-Print Tabletop Exercise"],
     ["shared-boat-co-owner-booking-expense-maintenance-ledger.html", "Shared Boat Ownership: A Booking, Expense and Maintenance Ledger"],
     ["used-boat-trailer-vin-title-registration-paperwork-buying-guide.html", "Used Boat Trailer Paperwork Check: Match the VIN, Seller, Title or Transferable Registration Before You Pay"],
     ["taking-another-familys-child-boating-parent-handoff-plan.html", "Taking Another Family’s Child Boating: Build the Parent Handoff, PFD Fit, Crew Limits and Return Plan Before Departure"],

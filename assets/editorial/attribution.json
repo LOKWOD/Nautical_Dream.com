@@ -9706,5 +9706,83 @@
     "query": "Conceptual shared-boat calendar, expense record and maintenance hold tiles",
     "width": 1200,
     "height": 900
+  },
+  "canvas-slider-fit-hero": {
+    "localPath": "assets/editorial/canvas-slider-fit-hero.webp",
+    "title": "Marine Canvas Zipper Sliders: Match the Chain Before You Buy",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Original editorial illustration comparing chain patterns. The drawing is not to scale and does not depict either linked replacement part.",
+    "width": 1600,
+    "height": 900
+  },
+  "canvas-slider-fit-card": {
+    "localPath": "assets/editorial/canvas-slider-fit-card.webp",
+    "title": "Don’t Buy a Slider by the Number Alone",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Stylized zipper pull between block teeth and a wavy coil pattern",
+    "width": 1200,
+    "height": 900
+  },
+  "corkers-turnaround-hero": {
+    "localPath": "assets/editorial/corkers-turnaround-hero.webp",
+    "title": "Corkers Creek From Shad Landing: A Family Paddle With a Turnaround Plan",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Made for the Corkers Creek planning guide. This is an abstract illustration, not a photograph or route map; it does not mark actual navigable water.",
+    "width": 1600,
+    "height": 900
+  },
+  "corkers-turnaround-card": {
+    "localPath": "assets/editorial/corkers-turnaround-card.webp",
+    "title": "Corkers Creek: Know Where You’ll Turn Back",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Stylized creek bend, paddle and turnaround marker",
+    "width": 1200,
+    "height": 900
+  },
+  "chart-source-detail-hero": {
+    "localPath": "assets/editorial/chart-source-detail-hero.webp",
+    "title": "What Chart Zoom Can’t Tell You: A Two-Print Tabletop Exercise",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Original exercise illustration. The grids are invented and intentionally lack real navigation data.",
+    "width": 1600,
+    "height": 900
+  },
+  "chart-source-detail-card": {
+    "localPath": "assets/editorial/chart-source-detail-card.webp",
+    "title": "Bigger Isn’t the Same as More Detailed",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Small and large grids containing the same three dots",
+    "width": 1200,
+    "height": 900
   }
 }

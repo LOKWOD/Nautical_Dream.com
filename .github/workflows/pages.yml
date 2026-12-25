@@ -153,6 +153,7 @@ jobs:
           node scripts/build-publication-2026-12-20.mjs
           node scripts/build-publication-2026-12-23.mjs
           node scripts/build-publication-2026-12-24.mjs
+          node scripts/build-publication-2026-12-25.mjs
           node scripts/inventory-2026-12-11.mjs
           node scripts/inventory-2026-12-13.mjs
           node scripts/inventory-2026-12-14.mjs
@@ -173,8 +174,8 @@ jobs:
       - name: Validate the published static site
         run: |
           node scripts/audit-hub-images.mjs
-          node scripts/inventory-2026-12-24.mjs
-          node scripts/audit-daily-2026-12-24.mjs
+          node scripts/inventory-2026-12-25.mjs
+          node scripts/audit-daily-2026-12-25.mjs
           node scripts/audit-static-site.mjs
           node scripts/audit-seo.mjs .
       - name: Assemble GitHub Pages artifact

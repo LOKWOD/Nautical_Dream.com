@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-24T16:54:15.450Z",
+  "generatedAt": "2026-12-25T16:17:00.932Z",
   "amazonConfigured": true,
   "amazonAssociateTag": "nauticaldr087-20",
   "totals": {
-    "eligiblePages": 383,
-    "commercialLinks": 602,
-    "activeAffiliateLinks": 602,
+    "eligiblePages": 385,
+    "commercialLinks": 604,
+    "activeAffiliateLinks": 604,
     "directAffiliateLinks": 0,
-    "amazonAffiliateLinks": 602,
+    "amazonAffiliateLinks": 604,
     "fallbackLinks": 0,
-    "changedPages": 191
+    "changedPages": 192
   },
   "links": [
     {
@@ -5321,6 +5321,28 @@
       "visibleText": "Compare compatible presses and dies",
       "originalUrl": "https://www.amazon.com/s?k=marine+canvas+snap+fastener+press+die",
       "destinationUrl": "https://www.amazon.com/s?k=marine+canvas+snap+fastener+presses+and+dies+documented+for+the+selected+fastener+family+component+material+and+installation+method&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "marine-canvas-zipper-slider-molded-coil-fit-guide.html",
+      "key": "marine-canvas-zipper-slider-molded-coil-fit-guide.html::marine-canvas-molded-tooth-zipper-replacement-slider",
+      "product": "marine canvas molded tooth zipper replacement slider",
+      "visibleText": "Compare molded-tooth marine-canvas replacement sliders",
+      "originalUrl": "https://www.amazon.com/s?k=marine%20canvas%20molded%20tooth%20zipper%20replacement%20slider",
+      "destinationUrl": "https://www.amazon.com/s?k=marine+canvas+molded+tooth+zipper+replacement+slider&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "marine-canvas-zipper-slider-molded-coil-fit-guide.html",
+      "key": "marine-canvas-zipper-slider-molded-coil-fit-guide.html::marine-canvas-coil-zipper-replacement-slider",
+      "product": "marine canvas coil zipper replacement slider",
+      "visibleText": "Compare coil marine-canvas replacement sliders",
+      "originalUrl": "https://www.amazon.com/s?k=marine%20canvas%20coil%20zipper%20replacement%20slider",
+      "destinationUrl": "https://www.amazon.com/s?k=marine+canvas+coil+zipper+replacement+slider&tag=nauticaldr087-20",
       "retailer": "Amazon",
       "active": true,
       "source": "amazon-search"

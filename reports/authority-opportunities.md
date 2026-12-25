@@ -1,5 +1,9 @@
 # Authority opportunities
 
+## 2026-12-25
+
+Added a six-field canvas-slider fit card, a Corkers Creek official-source comparison and turnaround matrix, and a chart-scale teach-back exercise. Six reciprocal links connect canvas maintenance, paddling plans and chart literacy. No outreach sent. One opportunity: Maryland DNR Pocomoke River State Park, 410-632-2566 via https://dnr.maryland.gov/publiclands/pages/eastern/pocomoke/boating-fishing.aspx. Asset: Corkers Creek route comparison. Angle: ask which marked loop the two published mileages reflect and how families should get the current map. Not contacted.
+
 ## 2026-12-24
 
 Added a four-tab shared-boat operating ledger, a dockside eyewear compatibility check and an official-source split-party local planning matrix. Six reciprocal links extend the helm visibility, inland family planning and ownership records clusters. No outreach sent. One qualified opportunity: Pennsylvania DCNR, Beltzville State Park office (contact on the official park overview). Asset: Beltzville boat-and-beach meetup matrix. Angle: invite correction of the separate dock, beach and rental records and ask for the best official same-day information route. Not contacted.
