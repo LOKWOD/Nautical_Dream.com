@@ -9784,5 +9784,83 @@
     "query": "Small and large grids containing the same three dots",
     "width": 1200,
     "height": 900
+  },
+  "tongue-load-record-hero": {
+    "localPath": "assets/editorial/tongue-load-record-hero.webp",
+    "title": "Boat Trailer Tongue-Weight Scales: What to Buy and What to Measure",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Original conceptual illustration. No measuring support, hitch model, jack placement or installation is shown.",
+    "width": 1600,
+    "height": 900
+  },
+  "tongue-load-record-card": {
+    "localPath": "assets/editorial/tongue-load-record-card.webp",
+    "title": "Measure the Load You Actually Tow",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Downward load arrow, blank gauge and record card",
+    "width": 1200,
+    "height": 900
+  },
+  "soo-shore-watch-hero": {
+    "localPath": "assets/editorial/soo-shore-watch-hero.webp",
+    "title": "Watching the Soo Locks: A Family Lockage Plan From Shore",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Original lockage concept illustration, not a photograph or map of the Soo Locks; it does not show their layout or access routes.",
+    "width": 1600,
+    "height": 900
+  },
+  "soo-shore-watch-card": {
+    "localPath": "assets/editorial/soo-shore-watch-card.webp",
+    "title": "Watch the Lock, Not Just the Clock",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Stylized ship and lock gate pair with a land-side viewing line",
+    "width": 1200,
+    "height": 900
+  },
+  "secchi-lake-log-hero": {
+    "localPath": "assets/editorial/secchi-lake-log-hero.webp",
+    "title": "How Clear Is the Lake? A Family Secchi Disk Observation Log",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Original conceptual Secchi disk illustration. The markings are illustrative and contain no lake measurements.",
+    "width": 1600,
+    "height": 900
+  },
+  "secchi-lake-log-card": {
+    "localPath": "assets/editorial/secchi-lake-log-card.webp",
+    "title": "A Clear Lake Is Not a Safety Test",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Quartered Secchi disk, marked line and a small observation record",
+    "width": 1200,
+    "height": 900
   }
 }

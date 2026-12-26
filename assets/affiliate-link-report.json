@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-25T16:17:00.932Z",
+  "generatedAt": "2026-12-26T16:25:21.713Z",
   "amazonConfigured": true,
   "amazonAssociateTag": "nauticaldr087-20",
   "totals": {
-    "eligiblePages": 385,
-    "commercialLinks": 604,
-    "activeAffiliateLinks": 604,
+    "eligiblePages": 387,
+    "commercialLinks": 606,
+    "activeAffiliateLinks": 606,
     "directAffiliateLinks": 0,
-    "amazonAffiliateLinks": 604,
+    "amazonAffiliateLinks": 606,
     "fallbackLinks": 0,
-    "changedPages": 192
+    "changedPages": 193
   },
   "links": [
     {
@@ -3759,6 +3759,28 @@
       "visibleText": "Compare fixed-foot trailer jacks on Amazon",
       "originalUrl": "https://www.dutton-lainson.com/products.php?cat=35",
       "destinationUrl": "https://www.amazon.com/s?k=fixed+foot+drop+leg+boat+trailer+tongue+jack&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-trailer-tongue-weight-scale-buying-guide.html",
+      "key": "boat-trailer-tongue-weight-scale-buying-guide.html::dedicated-trailer-tongue-weight-scale-hydraulic",
+      "product": "dedicated trailer tongue weight scale hydraulic",
+      "visibleText": "Compare dedicated trailer tongue-weight scales",
+      "originalUrl": "https://www.amazon.com/s?k=dedicated%20trailer%20tongue%20weight%20scale%20hydraulic",
+      "destinationUrl": "https://www.amazon.com/s?k=dedicated+trailer+tongue+weight+scale+hydraulic&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-trailer-tongue-weight-scale-buying-guide.html",
+      "key": "boat-trailer-tongue-weight-scale-buying-guide.html::trailer-ball-mount-hitch-built-in-tongue-weight-scale",
+      "product": "trailer ball mount hitch built in tongue weight scale",
+      "visibleText": "Compare rated ball mounts with integrated tongue-weight scales",
+      "originalUrl": "https://www.amazon.com/s?k=trailer%20ball%20mount%20hitch%20built%20in%20tongue%20weight%20scale",
+      "destinationUrl": "https://www.amazon.com/s?k=trailer+ball+mount+hitch+built+in+tongue+weight+scale&tag=nauticaldr087-20",
       "retailer": "Amazon",
       "active": true,
       "source": "amazon-search"

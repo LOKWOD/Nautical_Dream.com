@@ -1,5 +1,6 @@
 export const catalog = {
   destinations: [
+    ["soo-locks-family-lockage-viewing-guide.html", "Watching the Soo Locks: A Family Lockage Plan From Shore"],
     ["corkers-creek-shad-landing-family-paddle-loop-guide.html", "Corkers Creek From Shad Landing: A Family Paddle With a Turnaround Plan"],
     ["beltzville-state-park-family-boat-beach-day-plan.html", "Beltzville State Park: A Family Boat-and-Beach Day"],
     ["mosquito-lake-state-park-ohio-family-boat-launch-ramp-choice-guide.html", "Mosquito Lake State Park Family Boating Guide: Choose the Right Ohio Ramp, Respect the SR 88 Activity Boundary and Plan the Return"],
@@ -93,6 +94,7 @@ export const catalog = {
     ["erie-canal-guide.html", "Erie Canal Boating Guide"],
   ],
   guides: [
+    ["boat-trailer-tongue-weight-scale-buying-guide.html", "Boat Trailer Tongue-Weight Scales: What to Buy and What to Measure"],
     ["marine-canvas-zipper-slider-molded-coil-fit-guide.html", "Marine Canvas Zipper Sliders: Match the Chain Before You Buy"],
     ["boating-sunglasses-polarized-chartplotter-helm-fit-guide.html", "Boating Sunglasses: Check the Glare and Read the Helm"],
     ["onboard-marine-battery-charger-bank-chemistry-output-fit-guide.html", "Onboard Marine Battery Charger Fit Guide: Match Banks, Battery Chemistry, Charge Current, AC Input and Mounting Before You Buy"],
@@ -185,6 +187,7 @@ export const catalog = {
     ["best-life-jackets.html", "Best Life Jackets for Boating"],
   ],
   journal: [
+    ["lake-clarity-secchi-disk-family-observation-log.html", "How Clear Is the Lake? A Family Secchi Disk Observation Log"],
     ["nautical-chart-zoom-source-scale-tabletop-exercise.html", "What Chart Zoom Can’t Tell You: A Two-Print Tabletop Exercise"],
     ["shared-boat-co-owner-booking-expense-maintenance-ledger.html", "Shared Boat Ownership: A Booking, Expense and Maintenance Ledger"],
     ["used-boat-trailer-vin-title-registration-paperwork-buying-guide.html", "Used Boat Trailer Paperwork Check: Match the VIN, Seller, Title or Transferable Registration Before You Pay"],

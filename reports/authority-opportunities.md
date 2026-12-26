@@ -1,5 +1,9 @@
 # Authority opportunities
 
+## 2026-12-26
+
+Added a copyable loaded-trailer measurement record, a Soo Locks three-clock planning table, and a repeatable Secchi log with an explicit clear-to-bottom notation. Six reciprocal links strengthen trailer measurement, Great Lakes shore planning and lake observation. No outreach sent. One qualified opportunity: NYSDEC Bureau of Water Assessment and Management / CSLAP, 518-402-8179 listed at https://dec.ny.gov/environmental-protection/water/water-quality/sampling-activities. Asset: Secchi observation log. Ask whether its distinction between family demonstration, clear-to-bottom and official monitoring is useful for introductory education. Not contacted.
+
 ## 2026-12-25
 
 Added a six-field canvas-slider fit card, a Corkers Creek official-source comparison and turnaround matrix, and a chart-scale teach-back exercise. Six reciprocal links connect canvas maintenance, paddling plans and chart literacy. No outreach sent. One opportunity: Maryland DNR Pocomoke River State Park, 410-632-2566 via https://dnr.maryland.gov/publiclands/pages/eastern/pocomoke/boating-fishing.aspx. Asset: Corkers Creek route comparison. Angle: ask which marked loop the two published mileages reflect and how families should get the current map. Not contacted.

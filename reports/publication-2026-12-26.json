@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-26",
+  "pages": [
+    {
+      "slug": "boat-trailer-tongue-weight-scale-buying-guide.html",
+      "title": "Boat Trailer Tongue-Weight Scales: What to Buy and What to Measure",
+      "label": "Authority-expansion"
+    },
+    {
+      "slug": "soo-locks-family-lockage-viewing-guide.html",
+      "title": "Watching the Soo Locks: A Family Lockage Plan From Shore",
+      "label": "Exploration"
+    },
+    {
+      "slug": "lake-clarity-secchi-disk-family-observation-log.html",
+      "title": "How Clear Is the Lake? A Family Secchi Disk Observation Log",
+      "label": "Exploration"
+    }
+  ],
+  "hubs": [
+    "gear.html",
+    "destinations.html",
+    "journal.html"
+  ],
+  "authorityAsset": "Family Secchi observation log with clear-to-bottom distinction"
+}
