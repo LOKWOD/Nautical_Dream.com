@@ -18,6 +18,7 @@ for(const f of files){
 ensure(today.length===3&&pages.length===3&&pages.every(p=>today.includes(p.slug)),'Exactly three expected edition URLs');
 const home=read('index.html').match(/<section class="gear" aria-labelledby="latest-guides">[\s\S]*?<\/section>/)?.[0];
 ensure(home?.includes('December 27, 2026')&&[...home.matchAll(/class="gear-card"/g)].length===3,'Three current homepage cards');
+ensure(read('destinations.html').includes('>Northeast and Great Lakes favorites</div>'),'Destination heading must fit the regional cards');
 const credits=JSON.parse(read('assets/editorial/attribution.json'));
 const digest=new Map();
 for(const v of Object.values(credits))if(v.localPath){
