@@ -1,5 +1,9 @@
 # Authority opportunities
 
+## 2026-12-27
+
+Added a localized-tread selection matrix, a short lagoon turnaround plan, a rental quote worksheet, and six reciprocal links connecting deck access, family paddling and rental planning. No outreach sent. One qualified opportunity: Presque Isle State Park office, 814-833-7424 or presqueislesp@pa.gov via https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/presque-isle-state-park. Asset: family lagoon turnaround worksheet. Ask whether it points families to the best official map and current access information. Not contacted.
+
 ## 2026-12-26
 
 Added a copyable loaded-trailer measurement record, a Soo Locks three-clock planning table, and a repeatable Secchi log with an explicit clear-to-bottom notation. Six reciprocal links strengthen trailer measurement, Great Lakes shore planning and lake observation. No outreach sent. One qualified opportunity: NYSDEC Bureau of Water Assessment and Management / CSLAP, 518-402-8179 listed at https://dec.ny.gov/environmental-protection/water/water-quality/sampling-activities. Asset: Secchi observation log. Ask whether its distinction between family demonstration, clear-to-bottom and official monitoring is useful for introductory education. Not contacted.

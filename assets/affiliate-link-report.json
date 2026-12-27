@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-26T16:25:21.713Z",
+  "generatedAt": "2026-12-27T16:59:07.161Z",
   "amazonConfigured": true,
   "amazonAssociateTag": "nauticaldr087-20",
   "totals": {
-    "eligiblePages": 387,
-    "commercialLinks": 606,
-    "activeAffiliateLinks": 606,
+    "eligiblePages": 389,
+    "commercialLinks": 607,
+    "activeAffiliateLinks": 607,
     "directAffiliateLinks": 0,
-    "amazonAffiliateLinks": 606,
+    "amazonAffiliateLinks": 607,
     "fallbackLinks": 0,
-    "changedPages": 193
+    "changedPages": 194
   },
   "links": [
     {
@@ -2967,6 +2967,17 @@
       "visibleText": "Compare marine propeller wrench and hardware kits on Amazon",
       "originalUrl": "https://www.mercurymarine.com/us/en/service-and-support/owners-resources/owners-manual.html",
       "destinationUrl": "https://www.amazon.com/s?k=marine+propeller+wrench+and+spare+retaining+hardware+kit+matched+to+outboard&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-step-traction-tape-barefoot-abrasive-fit-guide.html",
+      "key": "boat-step-traction-tape-barefoot-abrasive-fit-guide.html::non-abrasive-marine-anti-slip-boat-step-tread-tape",
+      "product": "non abrasive marine anti slip boat step tread tape",
+      "visibleText": "Compare nonabrasive marine step traction tape",
+      "originalUrl": "https://www.amazon.com/s?k=non%20abrasive%20marine%20anti%20slip%20boat%20step%20tread%20tape",
+      "destinationUrl": "https://www.amazon.com/s?k=non+abrasive+marine+anti+slip+boat+step+tread+tape&tag=nauticaldr087-20",
       "retailer": "Amazon",
       "active": true,
       "source": "amazon-search"

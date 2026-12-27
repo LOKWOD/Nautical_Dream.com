@@ -1,5 +1,6 @@
 export const catalog = {
   destinations: [
+    ["presque-isle-state-park-lagoon-launch-family-paddle-guide.html", "Presque Isle With Kids: A Lagoon Paddle, Not a Lake Erie Crossing"],
     ["soo-locks-family-lockage-viewing-guide.html", "Watching the Soo Locks: A Family Lockage Plan From Shore"],
     ["corkers-creek-shad-landing-family-paddle-loop-guide.html", "Corkers Creek From Shad Landing: A Family Paddle With a Turnaround Plan"],
     ["beltzville-state-park-family-boat-beach-day-plan.html", "Beltzville State Park: A Family Boat-and-Beach Day"],
@@ -94,6 +95,7 @@ export const catalog = {
     ["erie-canal-guide.html", "Erie Canal Boating Guide"],
   ],
   guides: [
+    ["boat-step-traction-tape-barefoot-abrasive-fit-guide.html", "Boat Step Traction Tape: Match the Tread to the Foot and the Surface"],
     ["boat-trailer-tongue-weight-scale-buying-guide.html", "Boat Trailer Tongue-Weight Scales: What to Buy and What to Measure"],
     ["marine-canvas-zipper-slider-molded-coil-fit-guide.html", "Marine Canvas Zipper Sliders: Match the Chain Before You Buy"],
     ["boating-sunglasses-polarized-chartplotter-helm-fit-guide.html", "Boating Sunglasses: Check the Glare and Read the Helm"],
@@ -187,6 +189,7 @@ export const catalog = {
     ["best-life-jackets.html", "Best Life Jackets for Boating"],
   ],
   journal: [
+    ["boat-rental-total-cost-quote-comparison-before-paying.html", "What Will the Boat Rental Actually Cost? A Two-Quote Worksheet"],
     ["lake-clarity-secchi-disk-family-observation-log.html", "How Clear Is the Lake? A Family Secchi Disk Observation Log"],
     ["nautical-chart-zoom-source-scale-tabletop-exercise.html", "What Chart Zoom Can’t Tell You: A Two-Print Tabletop Exercise"],
     ["shared-boat-co-owner-booking-expense-maintenance-ledger.html", "Shared Boat Ownership: A Booking, Expense and Maintenance Ledger"],

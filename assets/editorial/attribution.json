@@ -9862,5 +9862,83 @@
     "query": "Quartered Secchi disk, marked line and a small observation record",
     "width": 1200,
     "height": 900
+  },
+  "step-tread-fit-hero": {
+    "localPath": "assets/editorial/step-tread-fit-hero.webp",
+    "title": "Boat Step Traction Tape: Match the Tread to the Foot and the Surface",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Original material-swatch illustration. No tread model, step geometry or installation is shown.",
+    "width": 1600,
+    "height": 900
+  },
+  "step-tread-fit-card": {
+    "localPath": "assets/editorial/step-tread-fit-card.webp",
+    "title": "Match the Tread to the Foot",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Abstract ribbed and stippled traction-tape swatches",
+    "width": 1200,
+    "height": 900
+  },
+  "lagoon-turnaround-card-hero": {
+    "localPath": "assets/editorial/lagoon-turnaround-card-hero.webp",
+    "title": "Presque Isle With Kids: A Lagoon Paddle, Not a Lake Erie Crossing",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Original paddle-planning illustration, not a photograph or map of Presque Isle. It depicts no actual route, shore or navigation mark.",
+    "width": 1600,
+    "height": 900
+  },
+  "lagoon-turnaround-card-card": {
+    "localPath": "assets/editorial/lagoon-turnaround-card-card.webp",
+    "title": "Give the Lagoon Paddle a Turnaround",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Paddle and turnaround arrows above abstract water lines",
+    "width": 1200,
+    "height": 900
+  },
+  "rental-quote-three-numbers-hero": {
+    "localPath": "assets/editorial/rental-quote-three-numbers-hero.webp",
+    "title": "What Will the Boat Rental Actually Cost? A Two-Quote Worksheet",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Original quote illustration. It shows no actual platform checkout, currency amounts or rental offer.",
+    "width": 1600,
+    "height": 900
+  },
+  "rental-quote-three-numbers-card": {
+    "localPath": "assets/editorial/rental-quote-three-numbers-card.webp",
+    "title": "Compare Three Rental Numbers",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Two illustrated quote sheets and three unpriced boxes",
+    "width": 1200,
+    "height": 900
   }
 }

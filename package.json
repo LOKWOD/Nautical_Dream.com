@@ -4,6 +4,8 @@
   "private": true,
   "scripts": {
     "build:publication:2026-12-26": "node scripts/build-publication-2026-12-26.mjs",
+    "build:publication:2026-12-27": "node scripts/build-publication-2026-12-27.mjs",
+    "audit:daily:2026-12-27": "node scripts/audit-daily-2026-12-27.mjs",
     "audit:daily:2026-12-26": "node scripts/audit-daily-2026-12-26.mjs",
     "build:publication:2026-12-25": "node scripts/build-publication-2026-12-25.mjs",
     "audit:daily:2026-12-25": "node scripts/audit-daily-2026-12-25.mjs",
