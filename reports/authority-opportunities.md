@@ -1,5 +1,9 @@
 # Authority opportunities
 
+## 2026-12-28
+
+Added a windshield compatibility matrix, a campsite landing-and-return worksheet and a six-field aquatic plant sighting record. Six reciprocal links strengthen marine maintenance, boat-in trip planning and invasive-species stewardship. No outreach sent. One qualified opportunity: Vermont State Parks, Waterbury Reservoir Remote Sites, 802-585-4855 via https://www.vtstateparks.com/parks/waterbury-reservoir-remote-sites. Asset: the family landing-and-return worksheet. Ask whether the access and parking prompts would complement the park’s map and which official page is best for updates. Not contacted.
+
 ## 2026-12-27
 
 Added a localized-tread selection matrix, a short lagoon turnaround plan, a rental quote worksheet, and six reciprocal links connecting deck access, family paddling and rental planning. No outreach sent. One qualified opportunity: Presque Isle State Park office, 814-833-7424 or presqueislesp@pa.gov via https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/presque-isle-state-park. Asset: family lagoon turnaround worksheet. Ask whether it points families to the best official map and current access information. Not contacted.

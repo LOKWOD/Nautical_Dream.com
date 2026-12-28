@@ -9940,5 +9940,83 @@
     "query": "Two illustrated quote sheets and three unpriced boxes",
     "width": 1200,
     "height": 900
+  },
+  "windshield-care-panel-hero": {
+    "localPath": "assets/editorial/windshield-care-panel-hero.webp",
+    "title": "Plastic Boat Windshield Cleaner: Identify the Panel Before You Buy",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Original care illustration, not a product photo or a representation of any boat model or glazing construction.",
+    "width": 1600,
+    "height": 900
+  },
+  "windshield-care-panel-card": {
+    "localPath": "assets/editorial/windshield-care-panel-card.webp",
+    "title": "Know the Panel Before You Wipe",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Outlined plastic panel with glints and a folded cloth",
+    "width": 1200,
+    "height": 900
+  },
+  "boat-in-camp-plan-hero": {
+    "localPath": "assets/editorial/boat-in-camp-plan-hero.webp",
+    "title": "Waterbury Reservoir Boat-In Camping: Plan the Landing Before the Night",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Original boat-in camping illustration. It is not a photo, map, campsite layout or marker for Waterbury Reservoir.",
+    "width": 1600,
+    "height": 900
+  },
+  "boat-in-camp-plan-card": {
+    "localPath": "assets/editorial/boat-in-camp-plan-card.webp",
+    "title": "Reserve the Site, Plan the Landing",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Tent and small boat symbols beside abstract lines",
+    "width": 1200,
+    "height": 900
+  },
+  "plant-sighting-record-hero": {
+    "localPath": "assets/editorial/plant-sighting-record-hero.webp",
+    "title": "Saw an Unfamiliar Lake Plant? Make a Useful New York Invasive-Species Report",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Original sighting illustration; the leaf is a symbol, not an identification drawing of any species.",
+    "width": 1600,
+    "height": 900
+  },
+  "plant-sighting-record-card": {
+    "localPath": "assets/editorial/plant-sighting-record-card.webp",
+    "title": "Photograph, Locate, Report",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic plant symbol in camera brackets beside a location pin",
+    "width": 1200,
+    "height": 900
   }
 }

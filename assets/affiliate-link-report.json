@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-27T16:59:07.161Z",
+  "generatedAt": "2026-12-28T16:22:01.086Z",
   "amazonConfigured": true,
   "amazonAssociateTag": "nauticaldr087-20",
   "totals": {
-    "eligiblePages": 389,
-    "commercialLinks": 607,
-    "activeAffiliateLinks": 607,
+    "eligiblePages": 392,
+    "commercialLinks": 608,
+    "activeAffiliateLinks": 608,
     "directAffiliateLinks": 0,
-    "amazonAffiliateLinks": 607,
+    "amazonAffiliateLinks": 608,
     "fallbackLinks": 0,
-    "changedPages": 194
+    "changedPages": 195
   },
   "links": [
     {
@@ -2703,6 +2703,17 @@
       "visibleText": "Compare oil-only boom and spill-kit categories",
       "originalUrl": "https://www.amazon.com/s?k=oil-only+absorbent+boom+spill+kit",
       "destinationUrl": "https://www.amazon.com/s?k=oil-only+absorbent+boom+spill+kit&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "boat-plastic-windshield-cleaner-acrylic-polycarbonate-fit-guide.html",
+      "key": "boat-plastic-windshield-cleaner-acrylic-polycarbonate-fit-guide.html::non-abrasive-acrylic-plastic-windshield-cleaner-polish",
+      "product": "non abrasive acrylic plastic windshield cleaner polish",
+      "visibleText": "Compare nonabrasive acrylic windshield cleaners",
+      "originalUrl": "https://www.amazon.com/s?k=non%20abrasive%20acrylic%20plastic%20windshield%20cleaner%20polish",
+      "destinationUrl": "https://www.amazon.com/s?k=non+abrasive+acrylic+plastic+windshield+cleaner+polish&tag=nauticaldr087-20",
       "retailer": "Amazon",
       "active": true,
       "source": "amazon-search"
