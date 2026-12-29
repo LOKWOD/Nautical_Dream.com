@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-29",
+  "pages": [
+    {
+      "slug": "kayak-roof-carrier-j-cradle-saddle-crossbar-fit-guide.html",
+      "title": "Kayak Roof Carriers: J-Cradle or Saddle, and Will It Fit?",
+      "label": "Authority-expansion"
+    },
+    {
+      "slug": "dillon-reservoir-boat-launch-frisco-dillon-ramp-status-planning-guide.html",
+      "title": "Dillon Reservoir With a Trailer: Verify the Ramp Before You Drive",
+      "label": "Exploration"
+    },
+    {
+      "slug": "great-lakes-ice-chart-concentration-thickness-shore-reading-guide.html",
+      "title": "Great Lakes Ice Charts: Ice Cover Is Not Ice Thickness",
+      "label": "Exploration"
+    }
+  ],
+  "hubs": [
+    "gear.html",
+    "destinations.html",
+    "journal.html"
+  ],
+  "authorityAsset": "Dillon Reservoir dated launch verification matrix"
+}

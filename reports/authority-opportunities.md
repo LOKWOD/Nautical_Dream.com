@@ -1,5 +1,9 @@
 # Authority opportunities
 
+## 2026-12-29
+
+Added a kayak roof-fit worksheet, a launch verification matrix for drought-affected Dillon Reservoir, and a Great Lakes ice product comparison exercise. Six reciprocal links strengthen cartop transport, reservoir access and winter map literacy. No outreach sent. One qualified opportunity: Town of Frisco, Frisco Bay Marina (contact route on the town launch update at https://www.townoffrisco.com/things-to-do/frisco-bay-marina/boat-slips-moorings-storage/getting-your-boat-in-the-water/). Asset: trailer launch verification matrix. Ask whether it directs first-time visitors to the right status notice and retrieval questions. Not contacted.
+
 ## 2026-12-28
 
 Added a windshield compatibility matrix, a campsite landing-and-return worksheet and a six-field aquatic plant sighting record. Six reciprocal links strengthen marine maintenance, boat-in trip planning and invasive-species stewardship. No outreach sent. One qualified opportunity: Vermont State Parks, Waterbury Reservoir Remote Sites, 802-585-4855 via https://www.vtstateparks.com/parks/waterbury-reservoir-remote-sites. Asset: the family landing-and-return worksheet. Ask whether the access and parking prompts would complement the park’s map and which official page is best for updates. Not contacted.

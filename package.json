@@ -8,6 +8,8 @@
     "audit:daily:2026-12-27": "node scripts/audit-daily-2026-12-27.mjs",
     "build:publication:2026-12-28": "node scripts/build-publication-2026-12-28.mjs",
     "audit:daily:2026-12-28": "node scripts/audit-daily-2026-12-28.mjs",
+    "build:publication:2026-12-29": "node scripts/build-publication-2026-12-29.mjs",
+    "audit:daily:2026-12-29": "node scripts/audit-daily-2026-12-29.mjs",
     "audit:daily:2026-12-26": "node scripts/audit-daily-2026-12-26.mjs",
     "build:publication:2026-12-25": "node scripts/build-publication-2026-12-25.mjs",
     "audit:daily:2026-12-25": "node scripts/audit-daily-2026-12-25.mjs",

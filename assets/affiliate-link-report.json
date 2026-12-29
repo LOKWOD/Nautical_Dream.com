@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-28T16:22:01.086Z",
+  "generatedAt": "2026-12-29T16:59:24.168Z",
   "amazonConfigured": true,
   "amazonAssociateTag": "nauticaldr087-20",
   "totals": {
-    "eligiblePages": 392,
-    "commercialLinks": 608,
-    "activeAffiliateLinks": 608,
+    "eligiblePages": 395,
+    "commercialLinks": 609,
+    "activeAffiliateLinks": 609,
     "directAffiliateLinks": 0,
-    "amazonAffiliateLinks": 608,
+    "amazonAffiliateLinks": 609,
     "fallbackLinks": 0,
-    "changedPages": 195
+    "changedPages": 76
   },
   "links": [
     {
@@ -5079,6 +5079,17 @@
       "visibleText": "Compare documented wide-wheel soft-terrain carts",
       "originalUrl": "https://www.amazon.com/s?k=wide+sand+wheel+kayak+canoe+cart+instructions",
       "destinationUrl": "https://www.amazon.com/s?k=wide+soft-terrain+wheel+kayak+or+canoe+cart+with+published+capacity+axle+details+hull+contact+and+instructions&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "kayak-roof-carrier-j-cradle-saddle-crossbar-fit-guide.html",
+      "key": "kayak-roof-carrier-j-cradle-saddle-crossbar-fit-guide.html::j-cradle-rooftop-kayak-carrier-crossbars",
+      "product": "J cradle rooftop kayak carrier crossbars",
+      "visibleText": "Compare J-cradle rooftop kayak carriers",
+      "originalUrl": "https://www.amazon.com/s?k=J%20cradle%20rooftop%20kayak%20carrier%20crossbars",
+      "destinationUrl": "https://www.amazon.com/s?k=J+cradle+rooftop+kayak+carrier+crossbars&tag=nauticaldr087-20",
       "retailer": "Amazon",
       "active": true,
       "source": "amazon-search"
