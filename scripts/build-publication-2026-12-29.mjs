@@ -24,7 +24,7 @@ for(const p of pages) {
   update(p.backHref,h=>{
     const marker=p.backHref==='destinations.html'?'<div class="all-grid ny-grid">':'<div class="grid">';
     if(!h.includes(marker))throw Error('Hub marker '+p.backHref);
-    if(h.includes(p.slug))return h;
+    if(h.includes(p.slug))return h.replace(/<img\b[^>]*>/g, tag=>tag.includes(`src="assets/editorial/${cardKey(p)}.webp"`)?tag.replace(/alt="[^"]*"/,`alt="${esc(p.card.alt)}"`):tag);
     return h.replace(marker,`${marker}<article class="card">${cardImage(p,' loading="lazy"')}<div class="card-body"><small>December 29 guide · Editorial illustration</small><h3>${esc(p.card.title)}</h3><p>${esc(p.description)}</p><a class="button" href="${p.slug}">${esc(p.card.label)}</a></div></article>`);
   });
 }

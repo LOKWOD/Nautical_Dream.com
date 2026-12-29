@@ -40,6 +40,8 @@ for(const [i,p] of pages.entries()){
     ensure(c?.license==='Original editorial illustration'&&digest.get(sha(c.localPath)).size===1,'Credit or duplicate asset '+key);
   }
   for(const f of [p.backHref,'sitemap.xml','feed.xml','llms.txt','content/editorial-catalog.mjs'])ensure(read(f).includes(p.slug),'Missing discovery link '+f+' '+p.slug);
+  const img=`src="assets/editorial/${p.hero.key.replace(/-hero$/,'-card')}.webp"`;
+  for(const [surface,html] of [['homepage',home],[p.backHref,read(p.backHref)]])ensure([...html.matchAll(/<img\b[^>]*>/g)].some(x=>x[0].includes(img)&&x[0].includes(`alt="${p.card.alt}"`)),'Stale card label '+surface+' '+p.slug);
   ensure(home.includes(p.slug)&&home.includes(p.hero.key.replace(/-hero$/,'-card')),'Homepage card mismatch');
 }
 ensure(files.filter(f=>read(f).includes('data-cluster-note="daily-2026-12-29-')).length===6,'Missing reciprocal cluster links');
