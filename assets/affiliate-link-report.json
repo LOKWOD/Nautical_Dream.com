@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-29T16:59:24.168Z",
+  "generatedAt": "2026-12-30T16:17:35.409Z",
   "amazonConfigured": true,
   "amazonAssociateTag": "nauticaldr087-20",
   "totals": {
-    "eligiblePages": 395,
-    "commercialLinks": 609,
-    "activeAffiliateLinks": 609,
+    "eligiblePages": 397,
+    "commercialLinks": 610,
+    "activeAffiliateLinks": 610,
     "directAffiliateLinks": 0,
-    "amazonAffiliateLinks": 609,
+    "amazonAffiliateLinks": 610,
     "fallbackLinks": 0,
-    "changedPages": 76
+    "changedPages": 197
   },
   "links": [
     {
@@ -4771,6 +4771,17 @@
       "visibleText": "Check current price",
       "originalUrl": "https://www.ancorproducts.com/en/products/terminals-connectors/heat-shrink",
       "destinationUrl": "https://www.amazon.com/s?k=Ancor+Marine+Heat-Shrink+Connector+Kit&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "fishing-landing-net-small-boat-hoop-mesh-handle-buying-guide.html",
+      "key": "fishing-landing-net-small-boat-hoop-mesh-handle-buying-guide.html::knotless-rubber-fishing-landing-net-boat-compact-folding",
+      "product": "knotless rubber fishing landing net boat compact folding",
+      "visibleText": "Compare compact knotless fishing landing nets",
+      "originalUrl": "https://www.amazon.com/s?k=knotless%20rubber%20fishing%20landing%20net%20boat%20compact%20folding",
+      "destinationUrl": "https://www.amazon.com/s?k=knotless+rubber+fishing+landing+net+boat+compact+folding&tag=nauticaldr087-20",
       "retailer": "Amazon",
       "active": true,
       "source": "amazon-search"

@@ -10096,5 +10096,83 @@
     "query": "Illustrative square tiles beside a ruler, not an ice map",
     "width": 1200,
     "height": 900
+  },
+  "landing-net-fit-hero": {
+    "localPath": "assets/editorial/landing-net-fit-hero.webp",
+    "title": "Fishing Landing Nets for Small Boats: Match the Hoop, Mesh and Handle",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Original landing-net illustration, not a photograph or a claimed fit for any retailer listing.",
+    "width": 1600,
+    "height": 900
+  },
+  "landing-net-fit-card": {
+    "localPath": "assets/editorial/landing-net-fit-card.webp",
+    "title": "Fit the Net to the Fish and the Deck",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Generic fishing landing net outline with mesh and handle",
+    "width": 1200,
+    "height": 900
+  },
+  "lake-union-three-choices-hero": {
+    "localPath": "assets/editorial/lake-union-three-choices-hero.webp",
+    "title": "Seattle’s Center for Wooden Boats: Public Sail, Peapod Row or Docks?",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Original options illustration, not a photograph or site map of Lake Union or a depiction of the center’s fleet.",
+    "width": 1600,
+    "height": 900
+  },
+  "lake-union-three-choices-card": {
+    "localPath": "assets/editorial/lake-union-three-choices-card.webp",
+    "title": "Pick the Lake Union Outing That Fits",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Simple sailboat, oar and dock symbols",
+    "width": 1200,
+    "height": 900
+  },
+  "engine-hours-evidence-hero": {
+    "localPath": "assets/editorial/engine-hours-evidence-hero.webp",
+    "title": "Used Boat Engine Hours: Verify What the Number Actually Measures",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Original illustration, not a real meter reading, diagnostic record, interface or model configuration.",
+    "width": 1600,
+    "height": 900
+  },
+  "engine-hours-evidence-card": {
+    "localPath": "assets/editorial/engine-hours-evidence-card.webp",
+    "title": "Read Past the Hourmeter",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Abstract meter and two unfilled maintenance sheets",
+    "width": 1200,
+    "height": 900
   }
 }

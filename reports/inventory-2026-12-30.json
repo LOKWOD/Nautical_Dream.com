@@ -1,0 +1,488 @@
+{
+  "date": "2026-12-30",
+  "stage": "post-generation",
+  "pageCount": 628,
+  "imageCount": 818,
+  "checkedFields": [
+    "title",
+    "slug",
+    "h1 subject",
+    "description/search intent",
+    "datePublished",
+    "section angles",
+    "image src/alt associations",
+    "commercial categories"
+  ],
+  "completeInventoryHashes": {
+    "pages": "36d0c764dac784d11ac1a88b0b797f4cdd31d70dd8dddfb69f0f6e0175aaea9f",
+    "titleSlugSubjectIntent": "feeaf8a5cdbf75b3c272d1cb4885dbf47fe142ff2684d4578b24e267b124693d",
+    "imageAssociations": "fc9f869a2e9bc4042b29dfdac324cee0148065af2bec53de4c25c936182c4cc5",
+    "commercialCategories": "483f789eceffe9c62a2adcb6b394bd14d1d7305d8d4f0a644edc1ff199a8c1b7",
+    "creditedAssets": "4aafd4b2684cd277248c6eca590eb53038b61cfb0987c8622fd186d25a203140"
+  },
+  "previousFourteenDays": [
+    {
+      "slug": "alcohol-free-boat-day-sober-operator-passenger-risk-dockside-handoff-plan.html",
+      "title": "Alcohol-Free Boat Day: Sober Operator and Handoff Plan",
+      "heading": "Alcohol-Free Boat Day Plan: Sober Operator, Passenger Risk, Dockside Pause and Safe Ride Home",
+      "datePublished": "2026-12-20",
+      "description": "Create an alcohol-free underway plan with a named sober operator, passenger boundaries, dockside pause, no-relaunch rule, safe ride home and emergency handoff.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "beltzville-state-park-family-boat-beach-day-plan.html",
+      "title": "Beltzville State Park Boat-and-Beach Day Plan",
+      "heading": "Beltzville State Park: A Family Boat-and-Beach Day",
+      "datePublished": "2026-12-24",
+      "description": "Plan a split family visit to Beltzville Lake with a land-side meetup, separate ramp and beach checks, and a no-boat or no-swim fallback.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "boat-battery-cable-lug-gauge-length-stud-crimp-fit-guide.html",
+      "title": "Boat Battery Cables &amp; Lugs: Gauge, Length and Stud Fit",
+      "heading": "Boat Battery Cables and Lugs: Match Gauge, Length, Stud, Crimp and Circuit Before Buying",
+      "datePublished": "2026-12-18",
+      "description": "Choose a boat battery cable by circuit role, current, round-trip length, voltage drop, conductor rating, lug stud, crimp system, routing and acceptance test.",
+      "commercialCategories": [
+        "custom preassembled marine battery cable with published conductor gauge exact length closed-end tinned copper lug stud sizes adhesive heat shrink and manufacturing specifications",
+        "bulk marine battery cable with published tinned stranded copper construction conductor gauge insulation temperature voltage and compliance documentation",
+        "closed-end tinned copper marine battery cable lugs matched by exact cable gauge barrel dimensions stud hole and specified crimp system with adhesive heat shrink"
+      ]
+    },
+    {
+      "slug": "boat-bilge-pump-discharge-hose-thru-hull-vented-loop-check-valve-fit-guide.html",
+      "title": "Bilge-Pump Discharge Hose: Size, Rise and Fitting Fit",
+      "heading": "Boat Bilge-Pump Discharge Plumbing: Match Hose, Rise, Bends, Thru-Hull, Anti-Siphon Protection and Check-Valve Limits",
+      "datePublished": "2026-12-21",
+      "description": "Match bilge-pump discharge hose, rise, bends, thru-hull, anti-siphon protection and check-valve limits before buying fittings or changing the route.",
+      "commercialCategories": [
+        "smooth-bore reinforced marine bilge-pump hose with published inside diameter bend radius and pump compatibility",
+        "marine bilge-pump discharge fitting with published pump model fit hose-barb diameter material and geometry",
+        "marine stainless hose clamp with published band material width and clamping range for matched bilge hose and barb"
+      ]
+    },
+    {
+      "slug": "boat-dash-gauge-sender-signal-voltage-cutout-alarm-fit-guide.html",
+      "title": "Boat Dash Gauges: Sender, Signal &amp; Cutout Fit Guide",
+      "heading": "Boat Dash Gauge Replacement: Match the Sender, Signal, Voltage, Cutout and Alarm Function Before You Buy",
+      "datePublished": "2026-12-16",
+      "description": "Replace a boat dash gauge by recording its signal source, sender range, engine protocol, voltage, cutout, clearance, alarm role and acceptance test before purchase.",
+      "commercialCategories": [
+        "analog marine instrument gauge matched by exact signal source sender range voltage cutout terminals and manufacturer manual",
+        "marine multifunction engine display matched by exact engine network protocol gateway messages voltage and manufacturer manual",
+        "marine gauge sender matched by exact resistance or pressure curve geometry thread material installation and manufacturer manual"
+      ]
+    },
+    {
+      "slug": "boat-emergency-leak-plug-damage-control-kit-fit-location-guide.html",
+      "title": "Boat Emergency Leak Plugs: Fit, Stage and Label a Kit",
+      "heading": "Boat Emergency Leak-Plug and Damage-Control Kit: Match Tapered Plugs, Soft Cones, Patches, Clamps and Stowage to the Actual Openings",
+      "datePublished": "2026-12-22",
+      "description": "Build a boat leak-control kit around mapped openings, correct plug sizes, temporary-use limits, accessible stowage and a practiced abandon threshold.",
+      "commercialCategories": [
+        "marine tapered softwood emergency plugs with published diameter range and individual tethering for mapped through-hulls",
+        "marine compressible emergency leak-control cone with published dimensions temporary-use instructions and storage limits",
+        "marine temporary hose patch and clamp kit with published hose diameter range band material and compatibility limits"
+      ]
+    },
+    {
+      "slug": "boat-marine-hose-clamp-system-hose-fitting-band-range-material-fit-guide.html",
+      "title": "Marine Hose Clamps: System, Band &amp; Range Fit Guide",
+      "heading": "Marine Hose Clamps on a Boat: Match the System, Hose, Fitting, Band, Material and Range Before Buying",
+      "datePublished": "2026-12-17",
+      "description": "Choose a marine hose clamp by identifying the boat system, exact hose and fitting, clamp rule, band width, material, working range, access and acceptance check.",
+      "commercialCategories": [
+        "316 stainless marine worm-drive hose clamp with published band housing screw material working range band width and installation specification",
+        "non-perforated embossed marine hose clamp with published working range band width band housing screw material and installation torque",
+        "heavy-duty marine T-bolt hose clamp with published working range band width full material specification and system-specific installation instructions"
+      ]
+    },
+    {
+      "slug": "boat-passenger-visual-communication-board-aac-safety-briefing-guide.html",
+      "title": "Boat Passenger Visual Communication Board: Safety Briefing",
+      "heading": "Boat Passenger Visual Communication Board: Build a Respectful Point-to-Message Safety Briefing Without Replacing a Person’s AAC",
+      "datePublished": "2026-12-22",
+      "description": "Create a boat-specific visual communication board for stop, slow, pain, cold, bathroom, life jacket, help and return while preserving the passenger’s own AAC.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "boat-plastic-windshield-cleaner-acrylic-polycarbonate-fit-guide.html",
+      "title": "Boat Windshield Cleaner: Acrylic vs. Polycarbonate",
+      "heading": "Plastic Boat Windshield Cleaner: Identify the Panel Before You Buy",
+      "datePublished": "2026-12-28",
+      "description": "Identify acrylic, polycarbonate and coated boat windshields before choosing a cleaner; distinguish grime, scratches and damage that needs professional help.",
+      "commercialCategories": [
+        "non abrasive acrylic plastic windshield cleaner polish"
+      ]
+    },
+    {
+      "slug": "boat-rental-total-cost-quote-comparison-before-paying.html",
+      "title": "Boat Rental Total Cost: Compare Two Quotes Before Paying",
+      "heading": "What Will the Boat Rental Actually Cost? A Two-Quote Worksheet",
+      "datePublished": "2026-12-27",
+      "description": "Compare boat-rental quotes by fixed charges, estimated extras, deposit holds and cancellation exposure before putting money down.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "boat-step-traction-tape-barefoot-abrasive-fit-guide.html",
+      "title": "Boat Step Traction Tape: Barefoot vs. Abrasive Treads",
+      "heading": "Boat Step Traction Tape: Match the Tread to the Foot and the Surface",
+      "datePublished": "2026-12-27",
+      "description": "Choose a small-area marine traction tread by footwear, substrate, water exposure and the shape of the step; know when to skip tape.",
+      "commercialCategories": [
+        "non abrasive marine anti slip boat step tread tape"
+      ]
+    },
+    {
+      "slug": "boat-throttle-shift-control-cable-type-end-fitting-travel-length-route-guide.html",
+      "title": "Boat Throttle &amp; Shift Cables: Type, Travel and Length",
+      "heading": "Boat Throttle and Shift Cables: Match Control Type, End Fittings, Travel, Length and Route Before Replacement",
+      "datePublished": "2026-12-19",
+      "description": "Replace a boat throttle or shift cable by documenting the control, engine, end fittings, travel, route, measured length, adjustment and acceptance test.",
+      "commercialCategories": [
+        "OEM-type marine throttle or shift control cable with published control engine application exact end fittings travel and finished length",
+        "universal 3300 33C marine control cable with published travel threaded ends construction and finished length",
+        "marine throttle shift control cable connection hardware kit matched to exact engine control model and cable family"
+      ]
+    },
+    {
+      "slug": "boat-trailer-tire-size-load-range-service-description-wheel-valve-inflation-fit-guide.html",
+      "title": "Boat Trailer Tires: Size, Load, Wheel and Inflation Fit",
+      "heading": "Boat Trailer Tire Replacement: Match Size, Load Capacity, Service Description, Wheel, Valve and Cold Inflation",
+      "datePublished": "2026-12-20",
+      "description": "Replace boat-trailer tires by documenting the certification label, size, load, service description, wheel, valve, clearance, axle load and cold inflation before.",
+      "commercialCategories": [
+        "ST boat trailer tire with published size load index speed rating maximum load and cold inflation",
+        "boat trailer tire and wheel assembly with published tire capacity wheel dimensions load rating pressure rating and bolt pattern",
+        "trailer tire valve stem with published wheel hole fit construction and pressure rating"
+      ]
+    },
+    {
+      "slug": "boat-trailer-tongue-weight-scale-buying-guide.html",
+      "title": "Boat Trailer Tongue-Weight Scale Buying Guide",
+      "heading": "Boat Trailer Tongue-Weight Scales: What to Buy and What to Measure",
+      "datePublished": "2026-12-26",
+      "description": "Compare stand-alone and hitch-integrated tongue-weight scales, verify fit and range, and keep a towing-ready measurement record.",
+      "commercialCategories": [
+        "dedicated trailer tongue weight scale hydraulic",
+        "trailer ball mount hitch built in tongue weight scale"
+      ]
+    },
+    {
+      "slug": "boating-sunglasses-polarized-chartplotter-helm-fit-guide.html",
+      "title": "Boating Sunglasses: Polarized vs. Non-Polarized at the Helm",
+      "heading": "Boating Sunglasses: Check the Glare and Read the Helm",
+      "datePublished": "2026-12-24",
+      "description": "Choose boating sunglasses by UV protection, glare, display readability and fit, then run a dockside check before relying on them at the helm.",
+      "commercialCategories": [
+        "polarized UV400 wraparound sunglasses",
+        "non polarized UV400 wraparound sunglasses"
+      ]
+    },
+    {
+      "slug": "cold-water-boating-go-no-go-immersion-recovery-plan.html",
+      "title": "Cold-Water Boating: Go/No-Go and Recovery Plan",
+      "heading": "Cold-Water Boating: Build a Go/No-Go, Immersion and Recovery Plan Before Launch",
+      "datePublished": "2026-12-18",
+      "description": "Plan a cold-water boat trip by checking water temperature, cold shock, life jackets, clothing, reboarding, communications, route, crew and post-immersion response.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "corkers-creek-shad-landing-family-paddle-loop-guide.html",
+      "title": "Corkers Creek Paddle Trail: Shad Landing Family Plan",
+      "heading": "Corkers Creek From Shad Landing: A Family Paddle With a Turnaround Plan",
+      "datePublished": "2026-12-25",
+      "description": "Plan a short Corkers Creek paddle from Shad Landing, resolve conflicting Maryland DNR loop distances and keep a dry-land fallback.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "dillon-reservoir-boat-launch-frisco-dillon-ramp-status-planning-guide.html",
+      "title": "Dillon Reservoir Boat Launch: Dillon vs. Frisco Ramp Status",
+      "heading": "Dillon Reservoir With a Trailer: Verify the Ramp Before You Drive",
+      "datePublished": "2026-12-29",
+      "description": "Plan a Colorado Dillon Reservoir boat day around current Dillon and Frisco ramp notices, inspections, trailer routing and a shore fallback.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "family-boat-day-epilepsy-seizure-action-water-safety-handoff-plan.html",
+      "title": "Epilepsy on a Family Boat Day: Seizure &amp; Water Plan",
+      "heading": "Family Boat Day With Epilepsy: Build a Seizure Action, Water-Safety and Emergency Handoff Plan",
+      "datePublished": "2026-12-17",
+      "description": "Plan a family boat day with epilepsy using a seizure action plan, one-to-one water supervision, fitted PFD, medication access and emergency handoff.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "finger-lakes-boating-museum-family-shore-day-hammondsport-guide.html",
+      "title": "Finger Lakes Boating Museum: Family Shore-Day Plan",
+      "heading": "Finger Lakes Boating Museum in Hammondsport: Resolve the Hours, Build a 90-Minute Family Route and Treat Pat II as a Seasonal Add-On",
+      "datePublished": "2026-12-21",
+      "description": "Plan a Finger Lakes Boating Museum family visit: resolve conflicting official hours, choose a focused gallery route and treat Pat II as a seasonal add-on.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "great-lakes-ice-chart-concentration-thickness-shore-reading-guide.html",
+      "title": "Great Lakes Ice Charts: Concentration vs. Thickness",
+      "heading": "Great Lakes Ice Charts: Ice Cover Is Not Ice Thickness",
+      "datePublished": "2026-12-29",
+      "description": "Read a Great Lakes ice concentration map from shore: check the legend and date, separate cover from thickness, and compare days without claiming safe ice.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "j-percy-priest-lake-anderson-road-day-use-family-boat-launch-guide.html",
+      "title": "J. Percy Priest Lake Anderson Road Family Launch Guide",
+      "heading": "J. Percy Priest Lake From Anderson Road Day Use: A Family Launch Plan for Fees, Weekend Capacity and a Short Return",
+      "datePublished": "2026-12-17",
+      "description": "Plan an Anderson Road family launch on J. Percy Priest Lake: verify the fee, weekend capacity, ramp, forecast, water level, alternate and short return.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "kayak-roof-carrier-j-cradle-saddle-crossbar-fit-guide.html",
+      "title": "Kayak Roof Carrier Buying Guide: J-Cradle vs. Saddle",
+      "heading": "Kayak Roof Carriers: J-Cradle or Saddle, and Will It Fit?",
+      "datePublished": "2026-12-29",
+      "description": "Use your kayak weight, roof limits and actual crossbar fit to compare J-cradles, saddles and load-assist options before ordering.",
+      "commercialCategories": [
+        "J cradle rooftop kayak carrier crossbars"
+      ]
+    },
+    {
+      "slug": "keuka-lake-state-park-family-boat-launch-guide.html",
+      "title": "Keuka Lake State Park Family Boat Launch Guide",
+      "heading": "Keuka Lake State Park With a Family Boat: Ramp, Trailer Lot, Slip and Short Branchport Run",
+      "datePublished": "2026-12-18",
+      "description": "Plan a family launch from Keuka Lake State Park by confirming seasonal fees, concrete ramps, trailer parking, dockage, campground restrictions, weather and a.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "lake-anna-state-park-boat-launch-low-water-capacity-family-guide.html",
+      "title": "Lake Anna State Park Boat Launch: Low-Water Family Gate",
+      "heading": "Lake Anna State Park Boat Launch: Low-Water Ramp Gate, Park Capacity and a Short Family Proof Run",
+      "datePublished": "2026-12-20",
+      "description": "Plan a family launch at Lake Anna State Park using the current low-water ramp warning, parking/capacity gate, hours, fees, weather, safety and short proof-run.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "lake-clarity-secchi-disk-family-observation-log.html",
+      "title": "Secchi Disk Lake Clarity: A Family Observation Log",
+      "heading": "How Clear Is the Lake? A Family Secchi Disk Observation Log",
+      "datePublished": "2026-12-26",
+      "description": "Learn what Secchi disk depth measures, build repeatable family observations, and distinguish transparency from water safety.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "lake-cumberland-general-burnside-island-state-park-family-boat-launch-guide.html",
+      "title": "General Burnside Island: Family Boat-Launch Plan",
+      "heading": "General Burnside Island State Park on Lake Cumberland: Verify the Ramp, Separate the Marina and Build a Family Launch-and-Return Plan",
+      "datePublished": "2026-12-22",
+      "description": "Plan a family boat launch at General Burnside Island State Park with the official ramp record, live-status checks, Kentucky rules and a return threshold.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "lake-st-clair-metropark-family-boat-launch-guide.html",
+      "title": "Lake St. Clair Metropark Family Boat Launch Guide",
+      "heading": "Lake St. Clair From Lake St. Clair Metropark: Eight Ramps, a Black Creek Exit and a Short Family Weather Gate",
+      "datePublished": "2026-12-16",
+      "description": "Plan a Lake St. Clair Metropark family launch by resolving eight ramps, two passes, Black Creek, the marine forecast, local rules and clean-drain steps.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "life-jacket-fit-large-adults-extended-size-chest-range-buoyancy-activity-guide.html",
+      "title": "Life Jackets for Larger Adults: Extended-Size Fit Guide",
+      "heading": "Life Jackets for Larger Adults: Match the Published Chest Range, Buoyancy, Activity Limits and Ride-Up Fit",
+      "datePublished": "2026-12-21",
+      "description": "Choose an extended-size adult life jacket using the approval label, chest range, buoyancy, activity limits, seat compatibility and ride-up fit.",
+      "commercialCategories": [
+        "USCG-approved extended-size adult foam life jacket with published chest range user limits activity warnings and closure instructions",
+        "USCG-approved extended-size adult inflatable life jacket with published chest range performance level wear conditions and rearm instructions",
+        "USCG-approved extended-size high-back adult boating life jacket with published chest range activity limits and seat-compatible design"
+      ]
+    },
+    {
+      "slug": "marine-canvas-zipper-slider-molded-coil-fit-guide.html",
+      "title": "Marine Canvas Zipper Slider: Molded vs. Coil Fit Guide",
+      "heading": "Marine Canvas Zipper Sliders: Match the Chain Before You Buy",
+      "datePublished": "2026-12-25",
+      "description": "Identify the zipper chain, size, pull side and end construction before buying a replacement slider for removable boat canvas.",
+      "commercialCategories": [
+        "marine canvas molded tooth zipper replacement slider",
+        "marine canvas coil zipper replacement slider"
+      ]
+    },
+    {
+      "slug": "mosquito-lake-state-park-ohio-family-boat-launch-ramp-choice-guide.html",
+      "title": "Mosquito Lake State Park: Family Ramp-Choice Guide",
+      "heading": "Mosquito Lake State Park Family Boating Guide: Choose the Right Ohio Ramp, Respect the SR 88 Activity Boundary and Plan the Return",
+      "datePublished": "2026-12-23",
+      "description": "Choose among Mosquito Lake access points using official ramp, parking, dock and facility records, then verify live conditions and the SR 88 activity boundary.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "nautical-chart-zoom-source-scale-tabletop-exercise.html",
+      "title": "Nautical Chart Zoom vs. Source Detail: Tabletop Exercise",
+      "heading": "What Chart Zoom Can’t Tell You: A Two-Print Tabletop Exercise",
+      "datePublished": "2026-12-25",
+      "description": "Use a simple two-print exercise to separate display zoom, chart scale and source detail before anyone relies on a screen for navigation.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "new-york-suspected-aquatic-invasive-plant-photo-report-guide.html",
+      "title": "Report a Suspected Aquatic Invasive Plant in New York",
+      "heading": "Saw an Unfamiliar Lake Plant? Make a Useful New York Invasive-Species Report",
+      "datePublished": "2026-12-28",
+      "description": "Make a useful photo-and-location record for New York iMapInvasives without collecting, disturbing or guessing the identity of a lake plant.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "onboard-marine-battery-charger-bank-chemistry-output-fit-guide.html",
+      "title": "Onboard Marine Battery Chargers: Bank, Chemistry &amp; Output Fit",
+      "heading": "Onboard Marine Battery Charger Fit Guide: Match Banks, Battery Chemistry, Charge Current, AC Input and Mounting Before You Buy",
+      "datePublished": "2026-12-23",
+      "description": "Choose an onboard marine battery charger with a bank-by-bank worksheet for battery voltage and chemistry, safe charge current, AC input, cable reach and.",
+      "commercialCategories": [
+        "two-bank marine onboard battery charger with documented independent outputs chemistry profiles input demand and ignition-protection status",
+        "three-bank marine onboard battery charger with documented independent outputs supported chemistries lead length input demand and mounting limits",
+        "four-bank marine onboard battery charger with documented independent outputs supported profiles input demand and installation instructions"
+      ]
+    },
+    {
+      "slug": "presque-isle-state-park-lagoon-launch-family-paddle-guide.html",
+      "title": "Presque Isle Lagoon Launch: Erie Family Paddle Plan",
+      "heading": "Presque Isle With Kids: A Lagoon Paddle, Not a Lake Erie Crossing",
+      "datePublished": "2026-12-27",
+      "description": "Plan a family outing from the Lagoon Launch at Presque Isle State Park in Erie, Pennsylvania, with a pre-set turnaround and a shore fallback.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "recreational-boat-safe-speed-navigation-rule-six-decision-card.html",
+      "title": "Boat Safe Speed: Navigation Rule 6 Decision Card",
+      "heading": "Safe Speed on a Recreational Boat: Turn Navigation Rule 6 Into a Twelve-Field Decision Card",
+      "datePublished": "2026-12-16",
+      "description": "Apply Navigation Rule 6 with a twelve-field boat decision card for visibility, traffic, handling, lights, weather, hazards, draft, radar and reevaluation.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "shared-boat-co-owner-booking-expense-maintenance-ledger.html",
+      "title": "Shared Boat Ownership Ledger: Bookings, Expenses &amp; Holds",
+      "heading": "Shared Boat Ownership: A Booking, Expense and Maintenance Ledger",
+      "datePublished": "2026-12-24",
+      "description": "Set up one operating ledger for two households sharing a boat: calendar priority, expense approvals, open defects and documented return to service.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "skaneateles-lake-dec-fire-lane-15-family-boat-launch-guide.html",
+      "title": "Skaneateles Lake DEC Launch: Fire Lane 15 Family Guide",
+      "heading": "Skaneateles Lake From the DEC Launch: Fire Lane 15, 24 Trailer Spaces and a Short Family Proof Run",
+      "datePublished": "2026-12-19",
+      "description": "Plan a family boat launch at Skaneateles Lake’s NYSDEC Fire Lane 15 access with current capacity, ramp, education, weather, route and Clean Drain Dry checks.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "soo-locks-family-lockage-viewing-guide.html",
+      "title": "Soo Locks With Kids: Shore-Side Lockage Viewing Guide",
+      "heading": "Watching the Soo Locks: A Family Lockage Plan From Shore",
+      "datePublished": "2026-12-26",
+      "description": "Plan a shore-side Soo Locks visit in Sault Ste. Marie around Canal Park access, estimated vessel movements and a no-ship fallback.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "stolen-boat-theft-report-hin-engine-trailer-evidence-recovery-plan.html",
+      "title": "Stolen Boat Recovery File: HIN, Engine and Trailer Evidence",
+      "heading": "If a Boat Is Stolen: Build the HIN, Engine, Trailer, Police and Insurance Recovery File Before You Need It",
+      "datePublished": "2026-12-19",
+      "description": "Create a stolen-boat evidence file with HIN, engine and trailer identifiers, photos, documents, police and insurer call order, access control and recovery.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "used-boat-trailer-vin-title-registration-paperwork-buying-guide.html",
+      "title": "Used Boat Trailer Paperwork: VIN, Title &amp; Registration Check",
+      "heading": "Used Boat Trailer Paperwork Check: Match the VIN, Seller, Title or Transferable Registration Before You Pay",
+      "datePublished": "2026-12-23",
+      "description": "Use a state-specific pre-purchase record to match a used boat trailer VIN, certification label, seller identity, ownership document, liens and bill of sale.",
+      "commercialCategories": []
+    },
+    {
+      "slug": "waterbury-reservoir-boat-in-campsites-family-planning-guide.html",
+      "title": "Waterbury Reservoir Boat-In Camping: Family Planning Guide",
+      "heading": "Waterbury Reservoir Boat-In Camping: Plan the Landing Before the Night",
+      "datePublished": "2026-12-28",
+      "description": "Plan Vermont’s remote Waterbury Reservoir campsites around the reservation, overnight parking, safe landings, drinking water and the return trip.",
+      "commercialCategories": []
+    }
+  ],
+  "newPages": [
+    {
+      "slug": "fishing-landing-net-small-boat-hoop-mesh-handle-buying-guide.html",
+      "title": "Small-Boat Fishing Landing Nets: Hoop, Mesh and Handle Fit",
+      "heading": "Fishing Landing Nets for Small Boats: Match the Hoop, Mesh and Handle",
+      "description": "Choose a fishing landing net that fits the target fish, your seated or standing reach and the space you can safely spare on deck.",
+      "angles": [
+        "Compare net choices by the job",
+        "Make a fit record before ordering",
+        "Shop the category and practice the handoff",
+        "Primary sources",
+        "Keep exploring"
+      ],
+      "images": [
+        {
+          "src": "assets/nautical-dream-logo.png",
+          "alt": "Nautical Dream"
+        },
+        {
+          "src": "assets/nautical-dream-logo.png",
+          "alt": "Nautical Dream"
+        }
+      ],
+      "commercialCategories": [
+        "knotless rubber fishing landing net boat compact folding"
+      ]
+    },
+    {
+      "slug": "seattle-lake-union-center-wooden-boats-public-sail-peapod-family-plan.html",
+      "title": "Center for Wooden Boats Seattle: Public Sail vs. Peapod Row",
+      "heading": "Seattle’s Center for Wooden Boats: Public Sail, Peapod Row or Docks?",
+      "description": "Plan a family Lake Union visit by distinguishing the volunteer-crewed Public Sail, the self-row Peapod program and a dependable no-boat visit.",
+      "angles": [
+        "Decide who operates the boat",
+        "Ask about boarding before getting in line",
+        "Make the no-boat version a real outing",
+        "Primary sources",
+        "Keep exploring"
+      ],
+      "images": [
+        {
+          "src": "assets/nautical-dream-logo.png",
+          "alt": "Nautical Dream"
+        },
+        {
+          "src": "assets/nautical-dream-logo.png",
+          "alt": "Nautical Dream"
+        }
+      ],
+      "commercialCategories": []
+    },
+    {
+      "slug": "used-boat-engine-hours-dash-meter-serial-service-record-guide.html",
+      "title": "Used Boat Engine Hours: Dash Meter, Engine Data and Records",
+      "heading": "Used Boat Engine Hours: Verify What the Number Actually Measures",
+      "description": "Compare a used boat’s dash hour reading, engine-sourced data and service history without treating any single number as proof of condition.",
+      "angles": [
+        "Ask what ran the clock",
+        "Write down a comparable record for each engine",
+        "Use condition and documented service to make the decision",
+        "Primary sources",
+        "Keep exploring"
+      ],
+      "images": [
+        {
+          "src": "assets/nautical-dream-logo.png",
+          "alt": "Nautical Dream"
+        },
+        {
+          "src": "assets/nautical-dream-logo.png",
+          "alt": "Nautical Dream"
+        }
+      ],
+      "commercialCategories": []
+    }
+  ]
+}

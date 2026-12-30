@@ -1,5 +1,9 @@
 # Authority opportunities
 
+## 2026-12-30
+
+Added a serial-matched engine-hour evidence worksheet and a Lake Union comparison matrix that separates volunteer sail, self-rowing and the shore visit. Six reciprocal links strengthen small-boat fishing, boat-heritage trips and used-boat due diligence. No outreach sent. One qualified opportunity: Seattle’s Center for Wooden Boats (https://www.cwb.org/contact; info@cwb.org). Asset: the Public Sail, peapod rowing and docks comparison matrix. Ask whether the first-visit decision points are useful and which official page readers should check for schedule changes. Not contacted.
+
 ## 2026-12-29
 
 Added a kayak roof-fit worksheet, a launch verification matrix for drought-affected Dillon Reservoir, and a Great Lakes ice product comparison exercise. Six reciprocal links strengthen cartop transport, reservoir access and winter map literacy. No outreach sent. One qualified opportunity: Town of Frisco, Frisco Bay Marina (contact route on the town launch update at https://www.townoffrisco.com/things-to-do/frisco-bay-marina/boat-slips-moorings-storage/getting-your-boat-in-the-water/). Asset: trailer launch verification matrix. Ask whether it directs first-time visitors to the right status notice and retrieval questions. Not contacted.

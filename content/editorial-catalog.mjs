@@ -1,5 +1,6 @@
 export const catalog = {
   destinations: [
+    ["seattle-lake-union-center-wooden-boats-public-sail-peapod-family-plan.html", "Seattle’s Center for Wooden Boats: Public Sail, Peapod Row or Docks?"],
     ["dillon-reservoir-boat-launch-frisco-dillon-ramp-status-planning-guide.html", "Dillon Reservoir With a Trailer: Verify the Ramp Before You Drive"],
     ["waterbury-reservoir-boat-in-campsites-family-planning-guide.html", "Waterbury Reservoir Boat-In Camping: Plan the Landing Before the Night"],
     ["presque-isle-state-park-lagoon-launch-family-paddle-guide.html", "Presque Isle With Kids: A Lagoon Paddle, Not a Lake Erie Crossing"],
@@ -97,6 +98,7 @@ export const catalog = {
     ["erie-canal-guide.html", "Erie Canal Boating Guide"],
   ],
   guides: [
+    ["fishing-landing-net-small-boat-hoop-mesh-handle-buying-guide.html", "Fishing Landing Nets for Small Boats: Match the Hoop, Mesh and Handle"],
     ["kayak-roof-carrier-j-cradle-saddle-crossbar-fit-guide.html", "Kayak Roof Carriers: J-Cradle or Saddle, and Will It Fit?"],
     ["boat-plastic-windshield-cleaner-acrylic-polycarbonate-fit-guide.html", "Plastic Boat Windshield Cleaner: Identify the Panel Before You Buy"],
     ["boat-step-traction-tape-barefoot-abrasive-fit-guide.html", "Boat Step Traction Tape: Match the Tread to the Foot and the Surface"],
@@ -193,6 +195,7 @@ export const catalog = {
     ["best-life-jackets.html", "Best Life Jackets for Boating"],
   ],
   journal: [
+    ["used-boat-engine-hours-dash-meter-serial-service-record-guide.html", "Used Boat Engine Hours: Verify What the Number Actually Measures"],
     ["great-lakes-ice-chart-concentration-thickness-shore-reading-guide.html", "Great Lakes Ice Charts: Ice Cover Is Not Ice Thickness"],
     ["new-york-suspected-aquatic-invasive-plant-photo-report-guide.html", "Saw an Unfamiliar Lake Plant? Make a Useful New York Invasive-Species Report"],
     ["boat-rental-total-cost-quote-comparison-before-paying.html", "What Will the Boat Rental Actually Cost? A Two-Quote Worksheet"],

@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-30",
+  "pages": [
+    {
+      "slug": "fishing-landing-net-small-boat-hoop-mesh-handle-buying-guide.html",
+      "title": "Fishing Landing Nets for Small Boats: Match the Hoop, Mesh and Handle",
+      "label": "Authority-expansion"
+    },
+    {
+      "slug": "seattle-lake-union-center-wooden-boats-public-sail-peapod-family-plan.html",
+      "title": "Seattle’s Center for Wooden Boats: Public Sail, Peapod Row or Docks?",
+      "label": "Exploration"
+    },
+    {
+      "slug": "used-boat-engine-hours-dash-meter-serial-service-record-guide.html",
+      "title": "Used Boat Engine Hours: Verify What the Number Actually Measures",
+      "label": "Exploration"
+    }
+  ],
+  "hubs": [
+    "gear.html",
+    "destinations.html",
+    "journal.html"
+  ],
+  "authorityAsset": "Serial-matched used-boat engine-hour evidence worksheet"
+}
