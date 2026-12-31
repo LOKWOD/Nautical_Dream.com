@@ -1,5 +1,9 @@
 # Search Console editorial decisions
 
+## 2026-12-31
+
+The December 30 Search Console report (November 30–December 27) showed 14 impressions, zero clicks and average position 5, with 14 homepage impressions. Used only to prioritize crawl paths and homepage discovery. Ignored branded variants (four and two impressions) and one-impression hub rows. The August sitemap snapshot is not proof of current index counts. No Data-led page.
+
 ## 2026-12-30
 
 The December 23 report covered November 23–December 20. The homepage had 12 impressions, zero clicks and average position 5; used as a discovery-path signal only, not a page-selection or rewrite trigger. Ignored the 2- and 4-impression branded variants and single-impression hub rows. The report’s August sitemap snapshot is not evidence of current index counts; strengthened direct homepage, hub, sitemap and reciprocal discovery paths. No Data-led page.

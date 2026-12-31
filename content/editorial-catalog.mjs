@@ -98,6 +98,7 @@ export const catalog = {
     ["erie-canal-guide.html", "Erie Canal Boating Guide"],
   ],
   guides: [
+    ["recreational-kayak-paddle-length-blade-ferrule-fit-guide.html", "How to Size a Recreational Kayak Paddle: Width, Seat and Stroke"],
     ["fishing-landing-net-small-boat-hoop-mesh-handle-buying-guide.html", "Fishing Landing Nets for Small Boats: Match the Hoop, Mesh and Handle"],
     ["kayak-roof-carrier-j-cradle-saddle-crossbar-fit-guide.html", "Kayak Roof Carriers: J-Cradle or Saddle, and Will It Fit?"],
     ["boat-plastic-windshield-cleaner-acrylic-polycarbonate-fit-guide.html", "Plastic Boat Windshield Cleaner: Identify the Panel Before You Buy"],
@@ -195,6 +196,8 @@ export const catalog = {
     ["best-life-jackets.html", "Best Life Jackets for Boating"],
   ],
   journal: [
+    ["freshwater-jellyfish-lake-sighting-observation-guide.html", "Freshwater Jellyfish in a Lake? Make a Sighting Record, Not a Guess"],
+    ["boating-below-dam-tailwater-release-schedule-no-go-guide.html", "Boating Below a Dam: Read the Release Schedule Without Relying on It"],
     ["used-boat-engine-hours-dash-meter-serial-service-record-guide.html", "Used Boat Engine Hours: Verify What the Number Actually Measures"],
     ["great-lakes-ice-chart-concentration-thickness-shore-reading-guide.html", "Great Lakes Ice Charts: Ice Cover Is Not Ice Thickness"],
     ["new-york-suspected-aquatic-invasive-plant-photo-report-guide.html", "Saw an Unfamiliar Lake Plant? Make a Useful New York Invasive-Species Report"],

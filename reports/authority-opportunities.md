@@ -1,5 +1,9 @@
 # Authority opportunities
 
+## 2026-12-31
+
+Published a three-source tailwater no-go worksheet distinguishing plans, observations and warnings, plus a copyable lake sighting card and six reciprocal links strengthening paddle setup, waterway planning and lake observation. No outreach prospects logged or contacted.
+
 ## 2026-12-30
 
 Added a serial-matched engine-hour evidence worksheet and a Lake Union comparison matrix that separates volunteer sail, self-rowing and the shore visit. Six reciprocal links strengthen small-boat fishing, boat-heritage trips and used-boat due diligence. No outreach sent. One qualified opportunity: Seattle’s Center for Wooden Boats (https://www.cwb.org/contact; info@cwb.org). Asset: the Public Sail, peapod rowing and docks comparison matrix. Ask whether the first-visit decision points are useful and which official page readers should check for schedule changes. Not contacted.

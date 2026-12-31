@@ -1,15 +1,15 @@
 {
-  "generatedAt": "2026-12-30T16:17:35.409Z",
+  "generatedAt": "2026-12-31T16:39:15.136Z",
   "amazonConfigured": true,
   "amazonAssociateTag": "nauticaldr087-20",
   "totals": {
-    "eligiblePages": 397,
-    "commercialLinks": 610,
-    "activeAffiliateLinks": 610,
+    "eligiblePages": 400,
+    "commercialLinks": 611,
+    "activeAffiliateLinks": 611,
     "directAffiliateLinks": 0,
-    "amazonAffiliateLinks": 610,
+    "amazonAffiliateLinks": 611,
     "fallbackLinks": 0,
-    "changedPages": 197
+    "changedPages": 79
   },
   "links": [
     {
@@ -6245,6 +6245,17 @@
       "visibleText": "Check current price",
       "originalUrl": "https://www.kidde.com/home-safety/en/us/products/fire-safety/fire-extinguishers/marine-fire-extinguishers/",
       "destinationUrl": "https://www.amazon.com/s?k=Kidde+Marine+5-B%3AC+Fire+Extinguisher&tag=nauticaldr087-20",
+      "retailer": "Amazon",
+      "active": true,
+      "source": "amazon-search"
+    },
+    {
+      "page": "recreational-kayak-paddle-length-blade-ferrule-fit-guide.html",
+      "key": "recreational-kayak-paddle-length-blade-ferrule-fit-guide.html::two-piece-recreational-kayak-paddle",
+      "product": "two piece recreational kayak paddle",
+      "visibleText": "Compare two-piece recreational kayak paddles",
+      "originalUrl": "https://www.amazon.com/s?k=two%20piece%20recreational%20kayak%20paddle",
+      "destinationUrl": "https://www.amazon.com/s?k=two+piece+recreational+kayak+paddle&tag=nauticaldr087-20",
       "retailer": "Amazon",
       "active": true,
       "source": "amazon-search"

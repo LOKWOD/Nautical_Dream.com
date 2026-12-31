@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-31",
+  "pages": [
+    {
+      "slug": "recreational-kayak-paddle-length-blade-ferrule-fit-guide.html",
+      "title": "How to Size a Recreational Kayak Paddle: Width, Seat and Stroke",
+      "label": "Authority-expansion"
+    },
+    {
+      "slug": "boating-below-dam-tailwater-release-schedule-no-go-guide.html",
+      "title": "Boating Below a Dam: Read the Release Schedule Without Relying on It",
+      "label": "Authority-expansion"
+    },
+    {
+      "slug": "freshwater-jellyfish-lake-sighting-observation-guide.html",
+      "title": "Freshwater Jellyfish in a Lake? Make a Sighting Record, Not a Guess",
+      "label": "Exploration"
+    }
+  ],
+  "hubs": [
+    "gear.html",
+    "journal.html",
+    "journal.html"
+  ],
+  "authorityAsset": "Three-source tailwater no-go worksheet and freshwater sighting card"
+}

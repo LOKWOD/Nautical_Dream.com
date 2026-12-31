@@ -10174,5 +10174,83 @@
     "query": "Abstract meter and two unfilled maintenance sheets",
     "width": 1200,
     "height": 900
+  },
+  "rec-kayak-paddle-fit-hero": {
+    "localPath": "assets/editorial/rec-kayak-paddle-fit-hero.webp",
+    "title": "How to Size a Recreational Kayak Paddle: Width, Seat and Stroke",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Original diagram of a generic two-piece kayak paddle. Not a brand, product listing or sizing template.",
+    "width": 1600,
+    "height": 900
+  },
+  "rec-kayak-paddle-fit-card": {
+    "localPath": "assets/editorial/rec-kayak-paddle-fit-card.webp",
+    "title": "Size a Recreational Kayak Paddle",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Two-bladed kayak paddle outline with a central joint",
+    "width": 1200,
+    "height": 900
+  },
+  "tailwater-source-check-hero": {
+    "localPath": "assets/editorial/tailwater-source-check-hero.webp",
+    "title": "Boating Below a Dam: Read the Release Schedule Without Relying on It",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Original planning symbols. Not a dam, warning sign, release chart, map or route.",
+    "width": 1600,
+    "height": 900
+  },
+  "tailwater-source-check-card": {
+    "localPath": "assets/editorial/tailwater-source-check-card.webp",
+    "title": "Planning Below a Dam?",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Calendar outline next to a warning triangle",
+    "width": 1200,
+    "height": 900
+  },
+  "lake-jelly-sighting-notes-hero": {
+    "localPath": "assets/editorial/lake-jelly-sighting-notes-hero.webp",
+    "title": "Freshwater Jellyfish in a Lake? Make a Sighting Record, Not a Guess",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Original illustration of an observation record, not a photo, species diagram or actual sighting.",
+    "width": 1600,
+    "height": 900
+  },
+  "lake-jelly-sighting-notes-card": {
+    "localPath": "assets/editorial/lake-jelly-sighting-notes-card.webp",
+    "title": "A Jellyfish in Fresh Water?",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Field notebook and camera symbols",
+    "width": 1200,
+    "height": 900
   }
 }
