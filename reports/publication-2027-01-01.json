@@ -1,0 +1,26 @@
+{
+  "date": "2027-01-01",
+  "pages": [
+    {
+      "slug": "boat-potable-water-fill-hose-buying-guide.html",
+      "title": "Boat Drinking-Water Fill Hoses: What to Buy for a Marina Refill",
+      "label": "Authority-expansion"
+    },
+    {
+      "slug": "lake-nockamixon-family-boating-launch-choice-guide.html",
+      "title": "Lake Nockamixon With Family: Choose a Launch Before You Tow",
+      "label": "Authority-expansion"
+    },
+    {
+      "slug": "donating-a-boat-charity-title-pickup-1098-c-checklist.html",
+      "title": "Donating a Boat? Check the Charity, Title and Pickup Before You Sign",
+      "label": "Exploration"
+    }
+  ],
+  "hubs": [
+    "gear.html",
+    "destinations.html",
+    "journal.html"
+  ],
+  "authorityAsset": "Three-row boat-donation release sheet"
+}

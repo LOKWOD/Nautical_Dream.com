@@ -10252,5 +10252,83 @@
     "query": "Field notebook and camera symbols",
     "width": 1200,
     "height": 900
+  },
+  "potable-fill-hose-hero": {
+    "localPath": "assets/editorial/potable-fill-hose-hero.webp",
+    "title": "Boat Drinking-Water Fill Hoses: What to Buy for a Marina Refill",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Original category illustration. The droplet denotes the intended use, not a certification mark; no fitting or product model is depicted.",
+    "width": 1600,
+    "height": 900
+  },
+  "potable-fill-hose-card": {
+    "localPath": "assets/editorial/potable-fill-hose-card.webp",
+    "title": "Fit a Drinking-Water Fill Hose",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Coiled hose and water droplet icons",
+    "width": 1200,
+    "height": 900
+  },
+  "nockamixon-marina-launch-hero": {
+    "creator": "Dan Kirby Photography",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Nockamixon_Marina.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Lake_Nockamixon_Marina.jpg",
+    "localPath": "assets/editorial/nockamixon-marina-launch-hero.webp",
+    "title": "Lake Nockamixon Marina — hero crop",
+    "sourceLabel": "Wikimedia Commons original photograph",
+    "query": "Photographed September 9, 2012; cropped and converted to WebP; historical view, not a launch or current conditions.",
+    "width": 1600,
+    "height": 900
+  },
+  "nockamixon-marina-launch-card": {
+    "creator": "Dan Kirby Photography",
+    "license": "CC BY-SA 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Lake_Nockamixon_Marina.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Lake_Nockamixon_Marina.jpg",
+    "localPath": "assets/editorial/nockamixon-marina-launch-card.webp",
+    "title": "Lake Nockamixon Marina — card crop",
+    "sourceLabel": "Wikimedia Commons original photograph",
+    "query": "Photographed September 9, 2012; cropped and converted to WebP; historical view, not a launch or current conditions.",
+    "width": 1200,
+    "height": 900
+  },
+  "boat-donation-file-hero": {
+    "localPath": "assets/editorial/boat-donation-file-hero.webp",
+    "title": "Donating a Boat? Check the Charity, Title and Pickup Before You Sign",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Original illustration of the paperwork workflow, not a title, tax form, appraisal, or charity endorsement.",
+    "width": 1600,
+    "height": 900
+  },
+  "boat-donation-file-card": {
+    "localPath": "assets/editorial/boat-donation-file-card.webp",
+    "title": "Build a Boat Donation File",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Boat outline and two document folders",
+    "width": 1200,
+    "height": 900
   }
 }

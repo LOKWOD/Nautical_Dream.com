@@ -1,5 +1,9 @@
 # Authority opportunities
 
+## 2027-01-01
+
+Added a copyable boat-donation release sheet and linked it reciprocally from title/owner-handoff resources. Six reciprocal links also connect water-fill gear and Pennsylvania lake planning to existing guides. No outreach prospects logged or contacted.
+
 ## 2026-12-31
 
 Published a three-source tailwater no-go worksheet distinguishing plans, observations and warnings, plus a copyable lake sighting card and six reciprocal links strengthening paddle setup, waterway planning and lake observation. No outreach prospects logged or contacted.

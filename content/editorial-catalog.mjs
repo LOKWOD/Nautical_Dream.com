@@ -1,5 +1,6 @@
 export const catalog = {
   destinations: [
+    ["lake-nockamixon-family-boating-launch-choice-guide.html", "Lake Nockamixon With Family: Choose a Launch Before You Tow"],
     ["seattle-lake-union-center-wooden-boats-public-sail-peapod-family-plan.html", "Seattle’s Center for Wooden Boats: Public Sail, Peapod Row or Docks?"],
     ["dillon-reservoir-boat-launch-frisco-dillon-ramp-status-planning-guide.html", "Dillon Reservoir With a Trailer: Verify the Ramp Before You Drive"],
     ["waterbury-reservoir-boat-in-campsites-family-planning-guide.html", "Waterbury Reservoir Boat-In Camping: Plan the Landing Before the Night"],
@@ -98,6 +99,7 @@ export const catalog = {
     ["erie-canal-guide.html", "Erie Canal Boating Guide"],
   ],
   guides: [
+    ["boat-potable-water-fill-hose-buying-guide.html", "Boat Drinking-Water Fill Hoses: What to Buy for a Marina Refill"],
     ["recreational-kayak-paddle-length-blade-ferrule-fit-guide.html", "How to Size a Recreational Kayak Paddle: Width, Seat and Stroke"],
     ["fishing-landing-net-small-boat-hoop-mesh-handle-buying-guide.html", "Fishing Landing Nets for Small Boats: Match the Hoop, Mesh and Handle"],
     ["kayak-roof-carrier-j-cradle-saddle-crossbar-fit-guide.html", "Kayak Roof Carriers: J-Cradle or Saddle, and Will It Fit?"],
@@ -196,6 +198,7 @@ export const catalog = {
     ["best-life-jackets.html", "Best Life Jackets for Boating"],
   ],
   journal: [
+    ["donating-a-boat-charity-title-pickup-1098-c-checklist.html", "Donating a Boat? Check the Charity, Title and Pickup Before You Sign"],
     ["freshwater-jellyfish-lake-sighting-observation-guide.html", "Freshwater Jellyfish in a Lake? Make a Sighting Record, Not a Guess"],
     ["boating-below-dam-tailwater-release-schedule-no-go-guide.html", "Boating Below a Dam: Read the Release Schedule Without Relying on It"],
     ["used-boat-engine-hours-dash-meter-serial-service-record-guide.html", "Used Boat Engine Hours: Verify What the Number Actually Measures"],
