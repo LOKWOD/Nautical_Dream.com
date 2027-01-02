@@ -1,0 +1,26 @@
+{
+  "date": "2027-01-02",
+  "pages": [
+    {
+      "slug": "boat-cockpit-scupper-flapper-replacement-fit-guide.html",
+      "title": "Boat Scupper Flappers: Match the Drain Before Buying a Replacement",
+      "label": "Authority-expansion"
+    },
+    {
+      "slug": "marsh-creek-state-park-electric-boat-family-east-west-guide.html",
+      "title": "Marsh Creek State Park by Boat: East Rentals or a West-Side Launch?",
+      "label": "Authority-expansion"
+    },
+    {
+      "slug": "lake-erie-seiche-two-gauge-water-level-guide.html",
+      "title": "Lake Erie Seiches: Read Two Gauges Before Trusting the Harbor Water Level",
+      "label": "Exploration"
+    }
+  ],
+  "hubs": [
+    "gear.html",
+    "destinations.html",
+    "journal.html"
+  ],
+  "authorityAsset": "Lake Erie two-gauge observation card"
+}

@@ -1,5 +1,9 @@
 # Authority opportunities
 
+## 2027-01-02
+
+Added a copyable Buffalo–Toledo two-gauge observation card with timestamp, datum and local confirmation checks. Six reciprocal links connect it to Great Lakes weather and Buffalo Harbor and connect the scupper and Marsh Creek guides to established pages. No outreach prospects logged or contacted.
+
 ## 2027-01-01
 
 Added a copyable boat-donation release sheet and linked it reciprocally from title/owner-handoff resources. Six reciprocal links also connect water-fill gear and Pennsylvania lake planning to existing guides. No outreach prospects logged or contacted.

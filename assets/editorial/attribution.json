@@ -10330,5 +10330,83 @@
     "query": "Boat outline and two document folders",
     "width": 1200,
     "height": 900
+  },
+  "cockpit-scupper-fit-hero": {
+    "localPath": "assets/editorial/cockpit-scupper-fit-hero.webp",
+    "title": "Boat Scupper Flappers: Match the Drain Before Buying a Replacement",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Original category illustration. Not a particular replacement, installation drawing or depiction of the boat’s waterline.",
+    "width": 1600,
+    "height": 900
+  },
+  "cockpit-scupper-fit-card": {
+    "localPath": "assets/editorial/cockpit-scupper-fit-card.webp",
+    "title": "Match a Scupper Flapper",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Separate drain-ring and hinged-flap icons with a measurement line",
+    "width": 1200,
+    "height": 900
+  },
+  "marsh-creek-lake-west-hero": {
+    "creator": "Choess",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marsh_Creek_Lake.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Marsh_Creek_Lake.jpg",
+    "localPath": "assets/editorial/marsh-creek-lake-west-hero.webp",
+    "title": "Marsh Creek Lake looking toward West Launch — hero crop",
+    "sourceLabel": "Wikimedia Commons original photograph",
+    "query": "Photographed August 17, 2008; resized, with hero crop, and converted to WebP; historical view, not a ramp condition report.",
+    "width": 1600,
+    "height": 900
+  },
+  "marsh-creek-lake-west-card": {
+    "creator": "Choess",
+    "license": "CC BY-SA 4.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+    "sourceUrl": "https://commons.wikimedia.org/wiki/File:Marsh_Creek_Lake.jpg",
+    "originalUrl": "https://upload.wikimedia.org/wikipedia/commons/8/8a/Marsh_Creek_Lake.jpg",
+    "localPath": "assets/editorial/marsh-creek-lake-west-card.webp",
+    "title": "Marsh Creek Lake looking toward West Launch — card crop",
+    "sourceLabel": "Wikimedia Commons original photograph",
+    "query": "Photographed August 17, 2008; resized, with hero crop, and converted to WebP; historical view, not a ramp condition report.",
+    "width": 1200,
+    "height": 900
+  },
+  "lake-erie-water-level-schematic-hero": {
+    "localPath": "assets/editorial/lake-erie-water-level-schematic-hero.webp",
+    "title": "Lake Erie Seiches: Read Two Gauges Before Trusting the Harbor Water Level",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Original concept diagram. The cross sections are not a map, a measured event, a time series, or a prediction for either end of Lake Erie.",
+    "width": 1600,
+    "height": 900
+  },
+  "lake-erie-water-level-schematic-card": {
+    "localPath": "assets/editorial/lake-erie-water-level-schematic-card.webp",
+    "title": "Read a Lake Erie Seiche",
+    "creator": "Nautical Dream Editorial Desk",
+    "license": "Original editorial illustration",
+    "licenseUrl": "",
+    "sourceLabel": "Original SVG illustration",
+    "sourceUrl": "https://nauticaldream.com/editorial-policy.html",
+    "originalUrl": "",
+    "query": "Two lake cross sections with opposite surface tilts",
+    "width": 1200,
+    "height": 900
   }
 }

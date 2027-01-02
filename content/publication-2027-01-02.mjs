@@ -1,0 +1,92 @@
+const part='https://thmarinesupplies.com/collections/cockpit-drains-scuppers/products/individual-scupper-flappers';
+const assembly='https://thmarinesupplies.com/collections/all-active-products-t-h-marine-vendor/products/flush-mount-scupper-valve-assembly';
+const ball='https://thmarinesupplies.com/collections/showspecial/products/flow-max-ball-scupper';
+const park='https://www.pa.gov/agencies/dcnr/recreation/where-to-go/state-parks/find-a-park/marsh-creek-state-park';
+const pfd='https://www.pa.gov/agencies/fishandboat/boating/basics/equipment/life-jackets';
+const noaa='https://oceanservice.noaa.gov/facts/seiche.html';
+const caseStudy='https://www.weather.gov/cle/event_20190511_Lake_HighWater';
+const station=id=>'https://tidesandcurrents.noaa.gov/stationhome.html?id='+id;
+const forecast='https://www.weather.gov/marine/bufmz';
+const section=(heading,body)=>({heading,body});
+const art=(key,alt,caption)=>({key:key+'-hero',src:'assets/editorial/'+key+'-hero.webp',alt,caption});
+const card=(title,label,alt,graphic,sub)=>({title,label,alt,graphic,sub});
+const related=(guides,destinations,journal)=>({guides,destinations,journal});
+const table=(headers,rows)=>'<div class="table-wrap"><table><thead><tr>'+headers.map(h=>'<th scope="col">'+h+'</th>').join('')+'</tr></thead><tbody>'+rows.map(([h,...v])=>'<tr><th scope="row">'+h+'</th>'+v.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table></div>';
+export const photo={creator:'Choess',license:'CC BY-SA 4.0',licenseUrl:'https://creativecommons.org/licenses/by-sa/4.0/',sourceUrl:'https://commons.wikimedia.org/wiki/File:Marsh_Creek_Lake.jpg',originalUrl:'https://upload.wikimedia.org/wikipedia/commons/8/8a/Marsh_Creek_Lake.jpg'};
+export const pages=[
+{
+ slug:'boat-cockpit-scupper-flapper-replacement-fit-guide.html',
+ title:'Boat Scupper Flappers: Match the Drain Before Buying a Replacement',
+ seoTitle:'Boat Scupper Flapper Replacement: A Cockpit Drain Fit Guide',
+ description:'Identify a serviceable cockpit drain flap, record the retainer and sealing face, and know when backflow calls for a marine technician instead of a new part.',
+ eyebrow:'Authority-expansion · Boat gear',
+ dek:'Buy the flap that matches the existing drain, not the one that merely covers the hole.',
+ backHref:'gear.html',backLabel:'Back to Gear',readTime:'5 minute read',
+ hero:art('cockpit-scupper-fit','Schematic icons of a circular drain ring and separate hinged flap with a measurement line','Original category illustration. Not a particular replacement, installation drawing or depiction of the boat’s waterline.'),
+ card:card('Match a Scupper Flapper','Check the fit','Separate drain-ring and hinged-flap icons with a measurement line','Scupper flapper fit','Part / seat / clearance'),
+ facts:[['Use case','A builder-identified, externally serviceable cockpit drain flap'],['Measure separately','Drain opening, existing flap and retainer'],['First choice','Model-matched flap for an otherwise sound assembly'],['Stop','Unexplained ingress or uncertain outlet height']],
+ disclosure:'One paid category link follows the fit checks. Manufacturer references are available without shopping. No hands-on testing.',
+ lede:'A flap that looks the right size in a thumbnail can miss its sealing seat or bind against a trim tab. Before ordering, figure out whether the worn piece is actually a replaceable flap, the whole outlet fitting has failed, or the boat’s loaded trim is bringing water aboard.',
+ sections:[
+ section('Identify the outlet before you measure','<p>With the boat secured ashore, use the builder’s plumbing drawing or parts list to identify the cockpit outlet. A cockpit drain removes water from the deck; a bilge-pump discharge, motorwell drain and garboard drain serve different jobs. Two transom openings that look alike are not necessarily interchangeable. If you cannot positively trace the outlet without disturbing the boat, stop and ask the builder or a qualified marine technician.</p><p>Photograph the outlet face with a ruler, the untouched keeper or hinge, and any casting or part number. Record flap outside dimensions, keeper type, hole spacing if applicable, and the seating face. Also note external obstructions around the opening. Measure the drain separately: the outside diameter in a replacement-flap listing is not a pipe or hose size.</p>'),
+ section('Pick the least invasive approved option',table(['Option','Who it fits','What can make it wrong'],[
+  ['Flap only','The builder identifies a removable flap, the seat and retainer are sound, and the manufacturer lists a match.','Similar diameter does not establish the right hinge, material, full travel or seating geometry. Confirm whether a keeper is included.'],
+  ['Complete OEM outlet','A cracked or distorted seat, damaged keeper mount or unavailable OEM insert calls for the approved assembly and service route.','The job may disturb a hull penetration or concealed joint. Have the yard assess the fitting rather than sizing it from the visible face.'],
+  ['Different valve design','Only when the builder or a qualified technician confirms it suits the drain and its position under expected loading.','More projection can interfere with nearby gear. For example, T-H Marine specifies above-waterline installation for its Flow-Max ball scupper; that statement does not approve another model or a different installation.']
+ ])+'<p>As one concrete example, T-H Marine lists 1-9/16-inch and 1-13/16-inch flap outer diameters against different assemblies. Check its model list instead of rounding either to a nominal hose size. Don’t buy a kayak plug, household check valve, generic sheet rubber or a part advertised as universal to solve recurring cockpit flooding.</p><p><a class="affiliate-link" href="'+part+'" data-affiliate-product="boat cockpit scupper replacement flapper" rel="sponsored nofollow noopener" target="_blank">Compare boat cockpit scupper replacement flappers</a> · <a href="'+part+'">Check the manufacturer’s non-affiliate fit list</a>.</p>'),
+ section('Know when the flap is not the fault','<p>A new flap cannot correct a submerged outlet, blocked run, cracked tube or poorly draining cockpit. If water repeatedly enters with normal crew and gear aboard, or the outlet body or nearby hull moves or leaks, keep the boat out of service pending inspection. Do not plug a cockpit drain, drill a new hole or change hose routing as a workaround. Ask the technician to check the complete path and the builder’s loaded-waterline requirements.</p><p>For a documented like-for-like service part, follow the boat and fitting maker’s specific service and test instructions. Ask how to confirm unrestricted drainage and proper closure after the work. Keep the exact part number, a dated photo and confirmation that the proper check was done in your maintenance file.</p>')
+ ],
+ sources:[['T-H Marine — individual flapper dimensions and model compatibility',part],['T-H Marine — flush-mount assembly specification',assembly],['T-H Marine — Flow-Max installation limitation',ball]],
+ related:related([['boat-drain-plug-transom-garboard-guide.html','Tell a Garboard Drain from Other Outlets'],['boat-bilge-pump-discharge-hose-thru-hull-vented-loop-check-valve-fit-guide.html','Understand Bilge Discharge Fit']],[['destinations.html','Browse Family Boating Destinations']],[['boat-stop-use-tag-defect-return-to-service-record.html','Document a Stop-Use Defect'],['when-not-to-diy-boat-repair.html','Decide When to Use a Marine Technician']])
+},
+{
+ slug:'marsh-creek-state-park-electric-boat-family-east-west-guide.html',
+ title:'Marsh Creek State Park by Boat: East Rentals or a West-Side Launch?',
+ seoTitle:'Marsh Creek State Park Boating: East Rentals or West Launch',
+ description:'Plan an electric-only lake day in Chester County, Pennsylvania: choose the east rental base or west launch, verify permits and give non-boaters a shore plan.',
+ eyebrow:'Authority-expansion · Pennsylvania lake',
+ dek:'Start with the side of the lake your crew can use, not the first park address your phone suggests.',
+ backHref:'destinations.html',backLabel:'Back to Destinations',readTime:'5 minute read',
+ hero:art('marsh-creek-lake-west','Ripples and wooded shores at Marsh Creek Lake, looking toward the West Launch Area','Marsh Creek Lake looking toward the West Launch Area, August 2008, by Choess. CC BY-SA 4.0; cropped for the hero and resized for the card. Historical view, not a ramp condition report.'),
+ card:card('Plan a Marsh Creek Lake Day','Choose east or west','Rippling Marsh Creek Lake with trees in the foreground and wooded shoreline beyond'),
+ facts:[['Where','Marsh Creek State Park, Chester County, PA'],['Motor rule','Electric motors; slow, no-wake speed'],['Rentals','Seasonal concession at East Launch; confirm directly'],['West access','800 North Reeds Road, Downingtown']],
+ disclosure:'No paid links, booking endorsements or real-time launch or rental claims.',
+ lede:'A rental family and a trailer family can both choose Marsh Creek and end up on different shores. Plan where the shore crew will wait, what the water crew can safely do, and where everyone will regroup before anyone drives to the park.',
+ sections:[
+ section('Choose one side as your base',table(['Base','Best fit','Confirm before driving'],[
+  ['East side — rentals and day use','A first-time rental crew or a mixed group that wants to stay close to the day-use area. DCNR places the rental concession at East Launch.','Operating day, last return, craft capacity and fit, child rules, suitable life jackets, weather cancellation terms, and an accessible transfer if needed. Budget for the confirmed rental total, not an assumed walk-up rate.'],
+  ['West Launch — bring a boat','An owner who can launch and recover independently and is using propulsion permitted on this lake. The park lists west-side launch access at 800 North Reeds Road.','Ramp and parking access, footing, clearance, dock status, any launch restrictions, and the exact restroom or meeting place the shore crew will use. Listed access hours do not guarantee usable conditions.']
+ ])+'<p>The park office address is 580 Park Road. Save the exact launch side and current park map rather than sharing the office pin as the rendezvous. If two vehicles arrive separately, send both drivers the same meeting pin and agree on a regroup time that still works if there is no signal.</p>'),
+ section('Check propulsion and paperwork before hitching','<p>DCNR lists electric motors at slow, no-wake speed. If the boat still carries a combustion outboard, ask the park about that exact configuration; don’t assume keeping the gas engine off satisfies the rule. DCNR also lists current registration for motorboats and registration or an accepted launch or mooring permit for unpowered craft. Check credentials and requirements for your actual operator and boat.</p><p>Wear properly fitted USCG-approved life jackets suited to the activity. Pennsylvania has specific youth wear rules, and November 1–April 30 wear is mandatory while underway or at anchor for boats under 16 feet and for canoes, kayaks and paddleboards. Use the official rules for the full scope. A sunny day does not reduce cold-water risk.</p>'),
+ section('Make the short version the main plan','<p>As a fair-weather planning example, reserve the first 20–30 minutes for checkout or ramp setup, life-jacket fitting and a shore briefing. Plan a short first loop only if conditions support it, with a firm turnaround agreed before launch. Allow separate time to return the rental or clear the ramp; don’t spend all the margin on the outbound leg. Keep snacks, water, dry layers and the agreed contact with the shore group.</p><p>Check the wind at your actual launch and your return time, not at a distant town. A rental desk opening is not a go decision. If cold water, ice, access, fit or conditions make the plan unsuitable, keep everyone ashore: check the park map for a permitted walk or picnic location with the needed facilities. If there is thunder or an official warning, follow local safety guidance and skip the exposed shore as well. Never ask the shore crew to relocate to the other launch without an agreed plan.</p>')
+ ],
+ sources:[['PA DCNR — Marsh Creek motor rules, permits and East Launch rentals',park+'/boating'],['PA DCNR — maps, facility hours and West Launch access',park],['Pennsylvania Fish and Boat Commission — life-jacket requirements',pfd]],
+ related:related([['life-jackets-for-kids-guide.html','Fit Life Jackets Before Arriving']],[['beltzville-state-park-family-boat-beach-day-plan.html','Beltzville Boat and Beach Day'],['lake-nockamixon-family-boating-launch-choice-guide.html','Nockamixon’s Different Motor and Launch Rules']],[['float-plan-guide.html','Leave a Float Plan'],['family-boating-weather-plan.html','Make the Family Weather Call']])
+},
+{
+ slug:'lake-erie-seiche-two-gauge-water-level-guide.html',
+ title:'Lake Erie Seiches: Read Two Gauges Before Trusting the Harbor Water Level',
+ seoTitle:'Lake Erie Seiches: Read Buffalo and Toledo Water-Level Gauges',
+ description:'Distinguish wind setup from a seiche, compare NOAA observations at Buffalo and Toledo, and know what neither gauge can tell you about your own harbor.',
+ eyebrow:'Exploration · Great Lakes weather',
+ dek:'A familiar wall can look unusually high or low without the whole lake changing by the same amount.',
+ backHref:'journal.html',backLabel:'Back to Journal',readTime:'5 minute read',
+ hero:art('lake-erie-water-level-schematic','Two schematic lake cross sections with water tilted in opposite directions around a dashed reference level','Original concept diagram. The cross sections are not a map, a measured event, a time series, or a prediction for either end of Lake Erie.'),
+ card:card('Read a Lake Erie Seiche','Use the two-gauge check','Two lake cross sections with opposite surface tilts','Lake Erie seiche','Two gauges / one local decision'),
+ facts:[['Question','Is the observed change local or also showing at the other end?'],['Stations','NOAA Buffalo, NY and Toledo, OH'],['Compare','Matching time window, units and reference datum'],['Never infer','Depth at a ramp, harbor entrance or slip']],
+ disclosure:'No paid links. This is a shore-side observation exercise, not an advisory, pilotage instruction, or travel clearance.',
+ lede:'On a windy day, the waterline you remember from the last launch can be the least reliable thing at the dock. Lake Erie can pile water toward one end, leaving less at the other. After the forcing changes, the lake can oscillate. The useful skill is distinguishing what the instruments show from what still needs a local check.',
+ sections:[
+ section('Wind setup and seiche are related, not identical','<p>Persistent wind pushing water toward one end can raise the surface there and lower it elsewhere: that is wind setup. NOAA describes a seiche as a standing oscillation in an enclosed or partly enclosed body of water. A response can continue after the wind changes; a one-off high reading alone does not show the repeated oscillation. Don’t set a clock by the last high or low, and don’t use an ocean tide table to time a Great Lakes launch.</p><p>In its May 2019 Lake Erie case study, the National Weather Service describes strong easterly winds associated with high water toward the western basin. The example illustrates why Buffalo is not a substitute for Toledo, and neither is a universal proxy for a smaller marina.</p>'),
+ section('Copy this two-gauge observation card',table(['Check','Write down','Read it conservatively'],[
+  ['Match the clocks','Buffalo and Toledo station names; start and end time; time zone; newest sample on each plot.','Compare the same time window. Missing or old data are not steady water.'],
+  ['Match the references','Units and datum shown on each plot; if they differ, mark that prominently.','Do not subtract two absolute readings without a common reference. What matters first is the direction and timing of each station’s change.'],
+  ['Describe before you label','Which trace rises or falls, for how long, and whether the pattern reverses or repeats.','Opposite movement can be consistent with wind setup or oscillation; it is not a diagnosis from two points or a prediction of the next peak.'],
+  ['Get the local decision','Forecast zone, current warnings, and a report from the launch or harbor operator.','A gauge measures its own location. It cannot certify ramp grade, entrance depth, dock freeboard, or safe access.']
+ ])+'<p>Try it as a family shore-day exercise from home: give two readers one station each, write the timestamps and directions first, then trade notes. Leave blank data blank. For a historical comparison, start with the NWS case study below rather than inventing a common peak time.</p>'),
+ section('Decide without going down to the waterline','<p>If a launch ramp, dock or harbor entrance is unfamiliar at the observed level, wait for local confirmation or make it a shore day. Read the marine forecast and any lakeshore notices for the correct area and verify issuance times. Do not walk onto an exposed breakwall to inspect an event; high or low water can affect shore access too. If already afloat and conditions deteriorate, follow official advisories and contact the harbor operator or authorities as appropriate rather than attempting an uncertain entrance on the strength of a remote station.</p><p>For a repeat trip, save the two station links and the operator’s number alongside your weather plan. The useful note for next time is not “the lake was high.” It is which location changed, when it changed, and which local access could no longer be relied on.</p>')
+ ],
+ sources:[['NOAA Ocean Service — what a seiche is',noaa],['NWS Cleveland — May 2019 Lake Erie case study',caseStudy],['NOAA CO-OPS — Buffalo station 9063020',station('9063020')],['NOAA CO-OPS — Toledo station 9063085',station('9063085')],['National Weather Service — Buffalo marine forecast zones',forecast]],
+ related:related([['best-chartplotters.html','Understand What Your Plotter Can and Cannot Show']],[['buffalo-harbor-state-park-family-boat-launch-guide.html','Buffalo Harbor Launch Planning']],[['great-lakes-weather-planning.html','Plan Great Lakes Weather Windows'],['great-lakes-ice-chart-concentration-thickness-shore-reading-guide.html','Read a Great Lakes Ice Chart from Shore']])
+}
+].map(p=>({...p,schemaType:'Article',datePublished:'2027-01-02',dateModified:'2027-01-02'}));
